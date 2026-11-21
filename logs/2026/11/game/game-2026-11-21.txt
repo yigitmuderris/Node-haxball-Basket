@@ -1,0 +1,873 @@
+[21.11.2026 00:19:30] SCORE team=1 player=klumpi#731 stat=two_pt_made x=535 y=218 vy=-5.71 score=2-0 lastTouches=klumpi(collision)>klumpi(kick)>klumpi(collision)
+[21.11.2026 00:20:22] SCORE team=2 player=klumpi#731 stat=two_pt_own_basket x=-542 y=-160 vy=3.23 score=2-2 lastTouches=klumpi(collision)>klumpi(collision)>klumpi(collision)
+[21.11.2026 00:30:00] MATCH FINISHED score=2-5 training=true winner=[undefined] loser=[undefined] eligible=[732,731]
+[21.11.2026 00:30:00] SCORE team=2 player=Harambe#732 stat=three_pt_made x=607 y=-453 vy=4.47 score=0-0 lastTouches=Harambe(kick)>Harambe(collision)>Harambe(kick)
+[21.11.2026 00:30:17] SCORE team=1 player=Harambe#732 stat=three_pt_own_basket x=-295 y=-162 vy=4.76 score=3-0 lastTouches=Harambe(collision)>klumpi(kick)>Harambe(kick)
+[21.11.2026 00:32:03] MATCH FINISHED score=3-0 training=true winner=[undefined] loser=[undefined] eligible=[731,732]
+[21.11.2026 00:32:38] SCORE team=1 player=klumpi#731 stat=two_pt_made x=57 y=68 vy=2.97 score=2-0 lastTouches=Harambe(collision)>Harambe(collision)>klumpi(kick)
+[21.11.2026 00:34:06] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[731,732]
+[21.11.2026 00:34:40] SCORE team=2 player=Harambe#732 stat=three_pt_made x=234 y=221 vy=2.88 score=0-3 lastTouches=Harambe(collision)>Harambe(collision)>Harambe(kick)
+[21.11.2026 00:34:50] SCORE team=2 player=klumpi#731 stat=two_pt_own_basket x=-455 y=-23 vy=8.75 score=0-5 lastTouches=klumpi(collision)>klumpi(collision)>klumpi(kick)
+[21.11.2026 00:36:09] MATCH FINISHED score=0-5 training=true winner=[undefined] loser=[undefined] eligible=[732,731]
+[21.11.2026 00:39:47] MATCH FINISHED score=3-0 training=true winner=[undefined] loser=[undefined] eligible=[737,738,732,731]
+[21.11.2026 00:39:47] SCORE team=1 player=Cesc#737 stat=three_pt_made x=-355 y=-466 vy=5.76 score=0-0 lastTouches=klumpi(kick)>Harambe(kick)>Cesc(kick)
+[21.11.2026 00:40:43] SCORE team=1 player=klumpi#731 stat=two_pt_made x=461 y=128 vy=7.42 score=2-0 lastTouches=Cesc(kick)>klumpi(collision)>klumpi(kick)
+[21.11.2026 00:41:06] SCORE team=1 player=Cesc#737 stat=three_pt_made x=-527 y=-379 vy=8.77 score=5-0 lastTouches=Harambe(kick)>Cesc(collision)>Cesc(kick)
+[21.11.2026 00:41:50] MATCH FINISHED score=5-0 training=false winner=[undefined] loser=[undefined] eligible=[737,731,732,738]
+[21.11.2026 00:41:50] ELO user=1735 1138->1148 (+10)
+[21.11.2026 00:41:50] ELO user=681 1010->1019 (+9)
+[21.11.2026 00:41:50] ELO user=425 999->990 (-9)
+[21.11.2026 00:41:50] ELO user=3723 1000->984 (-16)
+[21.11.2026 00:43:19] SCORE team=2 player=Harambe#732 stat=two_pt_own_basket x=-524 y=278 vy=5.02 score=0-2 lastTouches=Laikem(kick)>Harambe(collision)>Harambe(kick)
+[21.11.2026 00:43:47] SCORE team=2 player=Laikem#738 stat=two_pt_made x=-327 y=-219 vy=3.35 score=0-4 lastTouches=klumpi(kick)>DOM(kick)>Laikem(kick)
+[21.11.2026 00:43:53] MATCH FINISHED score=0-4 training=false winner=[undefined] loser=[undefined] eligible=[738,737,731,732]
+[21.11.2026 00:43:53] ELO user=3723 984->1005 (+21)
+[21.11.2026 00:43:53] ELO user=1735 1148->1155 (+7)
+[21.11.2026 00:43:53] ELO user=681 1019->1009 (-10)
+[21.11.2026 00:43:53] ELO user=425 990->980 (-10)
+[21.11.2026 00:45:58] MATCH FINISHED score=0-3 training=false winner=[undefined] loser=[undefined] eligible=[738,732,731,739,737]
+[21.11.2026 00:45:58] SCORE team=2 player=Harambe#732 stat=three_pt_made x=20 y=-81 vy=2.37 score=0-0 lastTouches=klumpi(collision)>klumpi(kick)>Harambe(collision)
+[21.11.2026 00:45:58] ELO user=3723 1005->1024 (+19)
+[21.11.2026 00:45:58] ELO user=425 980->999 (+19)
+[21.11.2026 00:45:58] ELO user=681 1009->1020 (+11)
+[21.11.2026 00:45:58] ELO user=3186 1009->984 (-25)
+[21.11.2026 00:45:58] ELO user=1735 1155->1140 (-15)
+[21.11.2026 00:46:30] SCORE team=1 player=Harambe#732 stat=two_pt_made x=160 y=-353 vy=6.57 score=2-0 lastTouches=klumpi(collision)>klumpi(kick)>Harambe(kick)
+[21.11.2026 00:47:31] SCORE team=1 player=Cesc#737 stat=three_pt_made x=-494 y=-298 vy=7.86 score=5-0 lastTouches=klumpi(collision)>klumpi(kick)>Cesc(kick)
+[21.11.2026 00:48:01] MATCH FINISHED score=5-0 training=false winner=[undefined] loser=[undefined] eligible=[739,737,732,738,731]
+[21.11.2026 00:48:01] ELO user=3186 984->998 (+14)
+[21.11.2026 00:48:01] ELO user=1735 1140->1154 (+14)
+[21.11.2026 00:48:01] ELO user=425 999->1011 (+12)
+[21.11.2026 00:48:01] ELO user=3723 1024->1005 (-19)
+[21.11.2026 00:48:01] ELO user=681 1020->1009 (-11)
+[21.11.2026 00:48:17] SCORE team=1 player=Cesc#737 stat=three_pt_made x=-453 y=-424 vy=4.40 score=3-0 lastTouches=klumpi(kick)>Cesc(collision)>Cesc(kick)
+[21.11.2026 00:49:42] SCORE team=1 player=Cesc#737 stat=three_pt_made x=-297 y=-391 vy=3.30 score=6-0 lastTouches=DOM(kick)>Cesc(collision)>Cesc(kick)
+[21.11.2026 00:50:04] MATCH FINISHED score=6-0 training=false winner=[undefined] loser=[undefined] eligible=[737,739,731,732]
+[21.11.2026 00:50:04] ELO user=1735 1154->1166 (+12)
+[21.11.2026 00:50:04] ELO user=3186 998->1010 (+12)
+[21.11.2026 00:50:04] ELO user=681 1009->999 (-10)
+[21.11.2026 00:50:04] ELO user=425 1011->1001 (-10)
+[21.11.2026 00:50:29] SCORE team=1 player=Harambe#732 stat=two_pt_made x=575 y=210 vy=-4.76 score=2-0 lastTouches=Cesc(kick)>Harambe(collision)>Harambe(kick)
+[21.11.2026 00:51:55] SCORE team=2 player=klumpi#731 stat=two_pt_own_basket x=-264 y=113 vy=6.13 score=2-2 lastTouches=klumpi(kick)>klumpi(collision)>klumpi(kick)
+[21.11.2026 00:52:35] MATCH FINISHED score=4-2 training=false winner=[undefined] loser=[undefined] eligible=[732,731,737]
+[21.11.2026 00:52:35] SCORE team=1 player=Harambe#732 stat=two_pt_made x=398 y=-448 vy=7.42 score=0-0 lastTouches=klumpi(collision)>klumpi(kick)>Harambe(collision)
+[21.11.2026 00:52:35] ELO was not recorded: there were not enough eligible players on the teams
+[21.11.2026 00:53:30] SCORE team=2 player=Harambe#732 stat=three_pt_made x=172 y=-574 vy=-3.67 score=0-3 lastTouches=Harambe(collision)>Harambe(kick)>Harambe(kick)
+[21.11.2026 00:54:38] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[732,737]
+[21.11.2026 00:54:48] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 00:54:53] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 01:04:18] SCORE team=1 player=Hard#740 stat=two_pt_made x=310 y=85 vy=-7.29 score=2-0 lastTouches=Hard(collision)>Hard(collision)>Hard(kick)
+[21.11.2026 01:04:34] SCORE team=1 player=Hard#740 stat=two_pt_made x=484 y=109 vy=7.54 score=4-0 lastTouches=Hard(kick)>Hard(collision)>Hard(kick)
+[21.11.2026 01:05:42] SCORE team=1 player=Hard#740 stat=two_pt_made x=99 y=39 vy=1.90 score=6-0 lastTouches=Hard(collision)>Hard(kick)>Hard(kick)
+[21.11.2026 01:05:45] MATCH FINISHED score=6-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 01:22:33] SAYI takım=2 oyuncu=LAXTERS#2629 stat=three_pt_own_basket x=423 y=-47 vy=4.25 skor=0-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 01:23:53] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2629]
+[21.11.2026 01:25:42] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 01:58:35] SAYI takım=2 oyuncu=Virgil van dijk#2630 stat=two_pt_own_basket x=-558 y=168 vy=-8.91 skor=0-2 sonDokunuşlar=Virgil van dijk(çarpışma)>Virgil van dijk(çarpışma)>Virgil van dijk(vuruş)
+[21.11.2026 01:59:08] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 02:04:41] SCORE team=1 player=(͜͡͡o _͜͡o)#741 stat=two_pt_made x=478 y=129 vy=3.63 score=2-0 lastTouches=(͜͡͡o _͜͡o)(kick)>(͜͡͡o _͜͡o)(kick)>(͜͡͡o _͜͡o)(kick)
+[21.11.2026 02:05:12] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2632,2635,2631,2633]
+[21.11.2026 02:05:12] SAYI takım=2 oyuncu=efelereschotten#2635 stat=two_pt_made x=-565 y=136 vy=-7.47 skor=0-0 sonDokunuşlar=purnacı(çarpışma)>efelereschotten(çarpışma)>efelereschotten(vuruş)
+[21.11.2026 02:05:41] SAYI takım=2 oyuncu=efelereschotten#2635 stat=three_pt_made x=9 y=-22 vy=7.95 skor=0-3 sonDokunuşlar=efelereschotten(çarpışma)>efelereschotten(çarpışma)>efelereschotten(vuruş)
+[21.11.2026 02:05:50] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[741]
+[21.11.2026 02:07:15] MAÇ BİTTİ skor=0-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2632,2635,2631,2633]
+[21.11.2026 02:07:15] ELO kullanıcı=1725 1000->1017 (+17)
+[21.11.2026 02:07:15] ELO kullanıcı=3726 1000->1028 (+28)
+[21.11.2026 02:07:15] ELO kullanıcı=228 1078->1065 (-13)
+[21.11.2026 02:07:15] ELO kullanıcı=3725 1000->978 (-22)
+[21.11.2026 02:07:28] SAYI takım=1 oyuncu=b0wseR#2632 stat=two_pt_made x=240 y=-359 vy=4.28 skor=2-0 sonDokunuşlar=efelereschotten(çarpışma)>b0wseR(çarpışma)>b0wseR(vuruş)
+[21.11.2026 02:07:40] SAYI takım=1 oyuncu=LAXTERS#2631 stat=three_pt_made x=-274 y=-450 vy=9.63 skor=5-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 02:07:42] SCORE team=2 player=(͜͡͡o _͜͡o)#741 stat=two_pt_made x=-506 y=183 vy=-11.41 score=0-2 lastTouches=(͜͡͡o _͜͡o)(kick)>(͜͡͡o _͜͡o)(collision)>(͜͡͡o _͜͡o)(kick)
+[21.11.2026 02:07:54] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[741]
+[21.11.2026 02:08:37] SCORE team=2 player=(͜͡͡o _͜͡o)#741 stat=three_pt_made x=222 y=0 vy=-1.42 score=0-3 lastTouches=(͜͡͡o _͜͡o)(kick)>(͜͡͡o _͜͡o)(collision)>(͜͡͡o _͜͡o)(kick)
+[21.11.2026 02:08:41] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 02:08:50] SAYI takım=2 oyuncu=LAXTERS#2631 stat=two_pt_own_basket x=-372 y=210 vy=6.32 skor=5-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[21.11.2026 02:09:18] MAÇ BİTTİ skor=5-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2631,2632,2635,2633]
+[21.11.2026 02:09:18] ELO kullanıcı=228 1065->1075 (+10)
+[21.11.2026 02:09:18] ELO kullanıcı=1725 1017->1036 (+19)
+[21.11.2026 02:09:18] ELO kullanıcı=3726 1028->1010 (-18)
+[21.11.2026 02:09:18] ELO kullanıcı=3725 978->960 (-18)
+[21.11.2026 02:10:01] SAYI takım=1 oyuncu=purnacı#2633 stat=two_pt_own_basket x=573 y=-370 vy=2.15 skor=2-0 sonDokunuşlar=b0wseR(vuruş)>purnacı(vuruş)>purnacı(çarpışma)
+[21.11.2026 02:11:22] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2632,2635,2633,2631]
+[21.11.2026 02:11:22] ELO kullanıcı=1725 1036->1056 (+20)
+[21.11.2026 02:11:22] ELO kullanıcı=3726 1010->1030 (+20)
+[21.11.2026 02:11:22] ELO kullanıcı=3725 960->940 (-20)
+[21.11.2026 02:11:22] ELO kullanıcı=228 1075->1063 (-12)
+[21.11.2026 02:11:38] SAYI takım=2 oyuncu=efelereschotten#2635 stat=two_pt_own_basket x=-471 y=97 vy=7.55 skor=0-2 sonDokunuşlar=b0wseR(vuruş)>efelereschotten(çarpışma)>efelereschotten(vuruş)
+[21.11.2026 02:12:32] SAYI takım=2 oyuncu=LAXTERS#2631 stat=three_pt_made x=248 y=9 vy=6.40 skor=0-5 sonDokunuşlar=Nesquik(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 02:13:25] MAÇ BİTTİ skor=0-5 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2631,2632,2635,2633,2636]
+[21.11.2026 02:13:25] ELO kullanıcı=228 1063->1075 (+12)
+[21.11.2026 02:13:25] ELO kullanıcı=1725 1056->1068 (+12)
+[21.11.2026 02:13:25] ELO kullanıcı=3726 1030->1015 (-15)
+[21.11.2026 02:13:25] ELO kullanıcı=3725 940->925 (-15)
+[21.11.2026 02:13:25] ELO kullanıcı=232 964->949 (-15)
+[21.11.2026 02:14:33] SAYI takım=1 oyuncu=LAXTERS#2631 stat=two_pt_made x=235 y=-30 vy=6.00 skor=2-0 sonDokunuşlar=efelereschotten(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 02:14:53] SAYI takım=1 oyuncu=LAXTERS#2631 stat=two_pt_made x=469 y=-380 vy=6.37 skor=4-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(çarpışma)
+[21.11.2026 02:15:28] MAÇ BİTTİ skor=4-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2631,2632,2635,2636]
+[21.11.2026 02:15:28] ELO kullanıcı=228 1075->1086 (+11)
+[21.11.2026 02:15:28] ELO kullanıcı=1725 1068->1079 (+11)
+[21.11.2026 02:15:28] ELO kullanıcı=3726 1015->1000 (-15)
+[21.11.2026 02:15:28] ELO kullanıcı=232 949->934 (-15)
+[21.11.2026 02:17:54] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2637,2636]
+[21.11.2026 02:17:54] SAYI takım=1 oyuncu=hakansafi#2637 stat=two_pt_made x=297 y=-193 vy=6.52 skor=0-0 sonDokunuşlar=Nesquik(çarpışma)>Nesquik(vuruş)>hakansafi(vuruş)
+[21.11.2026 02:18:35] SAYI takım=1 oyuncu=hakansafi#2637 stat=two_pt_own_basket x=500 y=94 vy=-11.42 skor=2-0 sonDokunuşlar=Nesquik(vuruş)>hakansafi(çarpışma)>hakansafi(vuruş)
+[21.11.2026 02:19:01] SAYI takım=1 oyuncu=Nesquik#2636 stat=two_pt_made x=33 y=209 vy=7.04 skor=4-0 sonDokunuşlar=hakansafi(çarpışma)>Nesquik(çarpışma)>Nesquik(vuruş)
+[21.11.2026 02:19:57] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2636,2637]
+[21.11.2026 02:21:19] SAYI takım=2 oyuncu=Nesquik#2636 stat=two_pt_made x=-136 y=-8 vy=6.30 skor=0-2 sonDokunuşlar=Nesquik(vuruş)>hakansafi(vuruş)>Nesquik(vuruş)
+[21.11.2026 02:22:00] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2636,2637]
+[21.11.2026 02:22:45] SAYI takım=1 oyuncu=hakansafi#2637 stat=two_pt_made x=452 y=-331 vy=2.45 skor=2-0 sonDokunuşlar=hakansafi(çarpışma)>hakansafi(vuruş)>hakansafi(çarpışma)
+[21.11.2026 02:24:03] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2637,2636]
+[21.11.2026 02:26:16] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2636,2637]
+[21.11.2026 02:26:16] SAYI takım=2 oyuncu=Nesquik#2636 stat=three_pt_made x=41 y=99 vy=6.47 skor=0-0 sonDokunuşlar=Nesquik(vuruş)>Nesquik(çarpışma)>Nesquik(vuruş)
+[21.11.2026 02:26:27] SAYI takım=1 oyuncu=hakansafi#2637 stat=two_pt_made x=434 y=260 vy=4.26 skor=2-0 sonDokunuşlar=hakansafi(çarpışma)>Nesquik(çarpışma)>hakansafi(vuruş)
+[21.11.2026 02:27:54] SAYI takım=2 oyuncu=Nesquik#2636 stat=three_pt_made x=106 y=-30 vy=6.16 skor=2-3 sonDokunuşlar=hakansafi(vuruş)>Nesquik(çarpışma)>Nesquik(vuruş)
+[21.11.2026 02:28:19] MAÇ BİTTİ skor=2-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2636,2637]
+[21.11.2026 02:29:22] SAYI takım=1 oyuncu=Nesquik#2636 stat=two_pt_made x=365 y=150 vy=7.05 skor=2-0 sonDokunuşlar=Nesquik(çarpışma)>Nesquik(vuruş)>Nesquik(çarpışma)
+[21.11.2026 02:30:19] SAYI takım=2 oyuncu=hakansafi#2637 stat=two_pt_made x=-568 y=-166 vy=5.12 skor=2-2 sonDokunuşlar=hakansafi(vuruş)>hakansafi(vuruş)>hakansafi(çarpışma)
+[21.11.2026 02:33:15] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2637,2636]
+[21.11.2026 02:33:15] SAYI takım=2 oyuncu=hakansafi#2637 stat=two_pt_made x=-620 y=51 vy=-11.89 skor=0-0 sonDokunuşlar=hakansafi(vuruş)>hakansafi(çarpışma)>hakansafi(vuruş)
+[21.11.2026 02:34:00] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 02:34:04] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 07:02:01] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 07:35:59] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 10:31:50] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 10:31:59] SCORE team=2 player=jj#742 stat=three_pt_own_basket x=293 y=30 vy=3.71 score=0-3 lastTouches=jj(collision)>jj(collision)>jj(kick)
+[21.11.2026 10:32:08] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[742]
+[21.11.2026 10:32:27] SCORE team=2 player=jj#742 stat=three_pt_own_basket x=261 y=-81 vy=2.58 score=0-3 lastTouches=jj(collision)>jj(collision)>jj(kick)
+[21.11.2026 10:33:49] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 10:37:42] SAYI takım=1 oyuncu=buharlı ütü#2642 stat=three_pt_made x=-196 y=159 vy=4.15 skor=3-0 sonDokunuşlar=buharlı ütü(çarpışma)>buharlı ütü(çarpışma)>buharlı ütü(vuruş)
+[21.11.2026 10:38:25] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 10:58:53] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2644 stat=three_pt_made x=51 y=257 vy=4.28 skor=0-3 sonDokunuşlar=arvat edici arnold(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 10:59:55] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2644 stat=two_pt_made x=-306 y=-277 vy=4.71 skor=0-5 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 11:00:01] MAÇ BİTTİ skor=0-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2644,2643]
+[21.11.2026 11:00:14] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2644 stat=two_pt_made x=-44 y=-136 vy=3.99 skor=0-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 11:02:04] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2644,2643]
+[21.11.2026 11:03:08] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 11:04:24] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 11:08:04] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2643]
+[21.11.2026 11:08:04] SAYI takım=2 oyuncu=arvat edici arnold#2643 stat=two_pt_made x=-548 y=-313 vy=6.10 skor=0-0 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(çarpışma)>arvat edici arnold(çarpışma)
+[21.11.2026 11:15:39] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 11:19:47] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 11:23:42] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 12:32:03] SAYI takım=2 oyuncu=HuLaLoo#2648 stat=two_pt_own_basket x=-150 y=85 vy=1.80 skor=0-2 sonDokunuşlar=HuLaLoo(çarpışma)>HuLaLoo(çarpışma)>HuLaLoo(vuruş)
+[21.11.2026 12:32:52] SAYI takım=1 oyuncu=HuLaLoo#2648 stat=two_pt_made x=636 y=34 vy=-9.94 skor=2-2 sonDokunuşlar=HuLaLoo(çarpışma)>HuLaLoo(vuruş)>HuLaLoo(vuruş)
+[21.11.2026 12:33:00] SAYI takım=2 oyuncu=EdersonunSağEli#2649 stat=three_pt_made x=398 y=-17 vy=6.44 skor=2-5 sonDokunuşlar=EdersonunSağEli(çarpışma)>EdersonunSağEli(çarpışma)>EdersonunSağEli(vuruş)
+[21.11.2026 12:33:28] SAYI takım=2 oyuncu=EdersonunSağEli#2649 stat=three_pt_made x=475 y=-416 vy=6.75 skor=2-8 sonDokunuşlar=HuLaLoo(çarpışma)>HuLaLoo(vuruş)>EdersonunSağEli(vuruş)
+[21.11.2026 12:33:51] MAÇ BİTTİ skor=2-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2649,2648]
+[21.11.2026 12:36:40] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2648,2649]
+[21.11.2026 12:36:40] SAYI takım=2 oyuncu=EdersonunSağEli#2649 stat=two_pt_own_basket x=-645 y=-349 vy=1.99 skor=0-0 sonDokunuşlar=HuLaLoo(çarpışma)>HuLaLoo(vuruş)>EdersonunSağEli(çarpışma)
+[21.11.2026 12:37:29] SAYI takım=1 oyuncu=Professional#2651 stat=two_pt_own_basket x=152 y=-65 vy=7.62 skor=2-0 sonDokunuşlar=Professional(çarpışma)>HuLaLoo(vuruş)>Professional(çarpışma)
+[21.11.2026 12:38:43] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2649,2648,2651]
+[21.11.2026 12:41:02] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2649,2651,2648]
+[21.11.2026 12:41:02] SAYI takım=1 oyuncu=EdersonunSağEli#2649 stat=two_pt_made x=570 y=-407 vy=7.79 skor=0-0 sonDokunuşlar=cano ben tavlarım seni(çarpışma)>rwewa(vuruş)>EdersonunSağEli(çarpışma)
+[21.11.2026 12:42:03] SAYI takım=2 oyuncu=Jackie#2654 stat=two_pt_own_basket x=-580 y=-194 vy=5.59 skor=0-2 sonDokunuşlar=EdersonunSağEli(çarpışma)>EdersonunSağEli(vuruş)>Jackie(vuruş)
+[21.11.2026 12:42:32] SAYI takım=2 oyuncu=HuLaLoo#2648 stat=two_pt_made x=-586 y=-370 vy=6.57 skor=0-4 sonDokunuşlar=HuLaLoo(çarpışma)>HuLaLoo(çarpışma)>HuLaLoo(çarpışma)
+[21.11.2026 12:43:05] MAÇ BİTTİ skor=0-4 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2648,2649,2654,2651]
+[21.11.2026 12:43:05] ELO kullanıcı=3732 1000->1028 (+28)
+[21.11.2026 12:43:05] ELO kullanıcı=151 1107->1117 (+10)
+[21.11.2026 12:43:05] ELO kullanıcı=1016 1035->1021 (-14)
+[21.11.2026 12:43:05] ELO kullanıcı=1135 1167->1153 (-14)
+[21.11.2026 12:43:26] SAYI takım=1 oyuncu=HuLaLoo#2648 stat=three_pt_made x=-439 y=-72 vy=2.20 skor=3-0 sonDokunuşlar=Jackie(vuruş)>HuLaLoo(çarpışma)>HuLaLoo(vuruş)
+[21.11.2026 12:43:47] SAYI takım=2 oyuncu=Jackie#2654 stat=three_pt_own_basket x=196 y=199 vy=5.93 skor=3-3 sonDokunuşlar=HuLaLoo(vuruş)>Jackie(çarpışma)>Jackie(vuruş)
+[21.11.2026 12:46:41] MAÇ BİTTİ skor=5-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2654,2648,2649,2651]
+[21.11.2026 12:46:41] SAYI takım=1 oyuncu=Professional#2651 stat=two_pt_own_basket x=351 y=-182 vy=-13.50 skor=0-0 sonDokunuşlar=Jackie(vuruş)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 12:46:41] ELO kullanıcı=1016 1021->1033 (+12)
+[21.11.2026 12:46:41] ELO kullanıcı=3732 1028->1061 (+33)
+[21.11.2026 12:46:41] ELO kullanıcı=151 1117->1101 (-16)
+[21.11.2026 12:46:41] ELO kullanıcı=1135 1153->1137 (-16)
+[21.11.2026 12:49:05] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2648,2654,2655,2651,2649]
+[21.11.2026 12:49:05] SAYI takım=2 oyuncu=Professional#2651 stat=two_pt_own_basket x=-601 y=177 vy=-5.18 skor=0-0 sonDokunuşlar=Engoule konte(vuruş)>Ekstaz(çarpışma)>Professional(vuruş)
+[21.11.2026 12:49:05] ELO kullanıcı=3732 1061->1083 (+22)
+[21.11.2026 12:49:05] ELO kullanıcı=1016 1033->1046 (+13)
+[21.11.2026 12:49:05] ELO kullanıcı=3733 1000->978 (-22)
+[21.11.2026 12:49:05] ELO kullanıcı=1135 1137->1124 (-13)
+[21.11.2026 12:49:05] ELO kullanıcı=151 1101->1088 (-13)
+[21.11.2026 12:50:09] SAYI takım=2 oyuncu=Professional#2651 stat=three_pt_made x=573 y=-499 vy=9.44 skor=0-3 sonDokunuşlar=Professional(çarpışma)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 12:50:32] SAYI takım=2 oyuncu=Jackie#2654 stat=two_pt_own_basket x=-497 y=239 vy=-0.34 skor=0-5 sonDokunuşlar=Jackie(çarpışma)>Jackie(çarpışma)>Jackie(vuruş)
+[21.11.2026 12:50:58] SAYI takım=2 oyuncu=Ekstaz#2655 stat=two_pt_made x=-462 y=247 vy=6.97 skor=0-7 sonDokunuşlar=Ekstaz(çarpışma)>Ekstaz(çarpışma)>Ekstaz(vuruş)
+[21.11.2026 12:51:08] MAÇ BİTTİ skor=0-7 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2655,2651,2648,2654]
+[21.11.2026 12:51:08] ELO kullanıcı=3733 978->998 (+20)
+[21.11.2026 12:51:08] ELO kullanıcı=1135 1124->1137 (+13)
+[21.11.2026 12:51:08] ELO kullanıcı=3732 1083->1062 (-21)
+[21.11.2026 12:51:08] ELO kullanıcı=1016 1046->1034 (-12)
+[21.11.2026 12:56:06] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2655,2651,2648,2654]
+[21.11.2026 12:56:06] SAYI takım=1 oyuncu=Ekstaz#2655 stat=two_pt_made x=531 y=213 vy=8.41 skor=0-0 sonDokunuşlar=Ekstaz(vuruş)>Ekstaz(çarpışma)>Ekstaz(vuruş)
+[21.11.2026 12:56:06] ELO kullanıcı=3733 998->1022 (+24)
+[21.11.2026 12:56:06] ELO kullanıcı=1135 1137->1145 (+8)
+[21.11.2026 12:56:06] ELO kullanıcı=3732 1062->1043 (-19)
+[21.11.2026 12:56:06] ELO kullanıcı=1016 1034->1023 (-11)
+[21.11.2026 12:57:49] SAYI takım=1 oyuncu=Ekstaz#2655 stat=two_pt_made x=326 y=-70 vy=-10.51 skor=2-0 sonDokunuşlar=HuLaLoo(çarpışma)>Ekstaz(çarpışma)>Ekstaz(vuruş)
+[21.11.2026 12:58:09] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2651,2654,2660,2655]
+[21.11.2026 12:58:09] ELO kullanıcı=1135 1145->1154 (+9)
+[21.11.2026 12:58:09] ELO kullanıcı=1016 1023->1032 (+9)
+[21.11.2026 12:58:09] ELO kullanıcı=245 976->957 (-19)
+[21.11.2026 12:58:09] ELO kullanıcı=3733 1022->1011 (-11)
+[21.11.2026 13:00:25] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2660,2651,2655,2661]
+[21.11.2026 13:00:25] SAYI takım=2 oyuncu=cano ben tavlarım seni#2660 stat=two_pt_made x=-435 y=-436 vy=-3.66 skor=0-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(vuruş)>cano ben tavlarım seni(çarpışma)
+[21.11.2026 13:00:25] ELO kullanıcı=245 957->978 (+21)
+[21.11.2026 13:00:25] ELO kullanıcı=1135 1154->1162 (+8)
+[21.11.2026 13:00:25] ELO kullanıcı=3733 1011->994 (-17)
+[21.11.2026 13:00:25] ELO kullanıcı=3708 1000->983 (-17)
+[21.11.2026 13:01:34] SAYI takım=1 oyuncu=Ekstaz#2655 stat=two_pt_made x=397 y=11 vy=-9.11 skor=2-0 sonDokunuşlar=Professional(vuruş)>Ekstaz(çarpışma)>Ekstaz(vuruş)
+[21.11.2026 13:02:06] SAYI takım=2 oyuncu=Professional#2651 stat=two_pt_own_basket x=-484 y=-76 vy=-11.74 skor=2-2 sonDokunuşlar=cano ben tavlarım seni(çarpışma)>cano ben tavlarım seni(vuruş)>Professional(vuruş)
+[21.11.2026 13:02:14] SAYI takım=1 oyuncu=Professional#2651 stat=three_pt_made x=-386 y=-1 vy=6.66 skor=5-2 sonDokunuşlar=Professional(çarpışma)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:02:28] MAÇ BİTTİ skor=5-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2655,2661,2651,2660,2662,2663]
+[21.11.2026 13:02:28] ELO kullanıcı=3733 994->1016 (+22)
+[21.11.2026 13:02:28] ELO kullanıcı=3708 983->996 (+13)
+[21.11.2026 13:02:28] ELO kullanıcı=1135 1162->1173 (+11)
+[21.11.2026 13:02:28] ELO kullanıcı=245 978->960 (-18)
+[21.11.2026 13:02:28] ELO kullanıcı=1016 1032->1021 (-11)
+[21.11.2026 13:02:28] ELO kullanıcı=2323 1015->997 (-18)
+[21.11.2026 13:03:25] SAYI takım=1 oyuncu=diegoo#2664 stat=two_pt_made x=536 y=-156 vy=5.51 skor=2-0 sonDokunuşlar=Jackie(vuruş)>hasball(çarpışma)>diegoo(vuruş)
+[21.11.2026 13:04:31] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2661,2662,2664,2663,2651,2655]
+[21.11.2026 13:04:32] ELO kullanıcı=3708 996->1013 (+17)
+[21.11.2026 13:04:32] ELO kullanıcı=1016 1021->1031 (+10)
+[21.11.2026 13:04:32] ELO kullanıcı=3678 1000->1029 (+29)
+[21.11.2026 13:04:32] ELO kullanıcı=2323 997->974 (-23)
+[21.11.2026 13:04:32] ELO kullanıcı=1135 1173->1159 (-14)
+[21.11.2026 13:04:32] ELO kullanıcı=3733 1016->993 (-23)
+[21.11.2026 13:04:40] SAYI takım=1 oyuncu=Sinek#2661 stat=two_pt_made x=7 y=-18 vy=2.41 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:04:54] SAYI takım=1 oyuncu=Jackie#2662 stat=two_pt_made x=549 y=-265 vy=5.94 skor=4-0 sonDokunuşlar=Jackie(çarpışma)>Jackie(çarpışma)>Jackie(çarpışma)
+[21.11.2026 13:05:16] SAYI takım=1 oyuncu=Jackie#2662 stat=two_pt_made x=524 y=-289 vy=2.93 skor=6-0 sonDokunuşlar=Jackie(çarpışma)>hasball(vuruş)>Jackie(çarpışma)
+[21.11.2026 13:05:38] SAYI takım=1 oyuncu=Professional#2651 stat=two_pt_made x=557 y=-180 vy=2.06 skor=8-0 sonDokunuşlar=Professional(çarpışma)>Professional(çarpışma)>Professional(çarpışma)
+[21.11.2026 13:06:15] SAYI takım=2 oyuncu=Sinek#2661 stat=three_pt_made x=125 y=139 vy=7.04 skor=8-3 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:06:35] MAÇ BİTTİ skor=8-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2651,2661]
+[21.11.2026 13:06:35] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 13:08:24] SAYI takım=2 oyuncu=Vous sentez si bon#2666 stat=three_pt_made x=419 y=-111 vy=3.14 skor=0-3 sonDokunuşlar=Professional(vuruş)>Vous sentez si bon(çarpışma)>Vous sentez si bon(vuruş)
+[21.11.2026 13:08:38] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2661,2666,2651]
+[21.11.2026 13:09:02] SAYI takım=1 oyuncu=Sinek#2661 stat=two_pt_made x=421 y=186 vy=2.07 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:09:13] SAYI takım=1 oyuncu=Professional#2651 stat=two_pt_made x=358 y=-327 vy=-11.52 skor=4-0 sonDokunuşlar=Professional(vuruş)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:09:28] SAYI takım=1 oyuncu=Sinek#2661 stat=three_pt_made x=-281 y=158 vy=6.40 skor=7-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:10:34] SAYI takım=1 oyuncu=Sinek#2661 stat=two_pt_made x=651 y=55 vy=-13.07 skor=9-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:10:41] MAÇ BİTTİ skor=9-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2651,2661,2666,2667]
+[21.11.2026 13:10:57] SAYI takım=2 oyuncu=Sinek#2661 stat=two_pt_own_basket x=-511 y=188 vy=-6.19 skor=0-2 sonDokunuşlar=Professional(vuruş)>Professional(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:11:16] SAYI takım=2 oyuncu=Professional#2651 stat=three_pt_made x=348 y=33 vy=6.64 skor=0-5 sonDokunuşlar=Sinek(vuruş)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:11:47] SAYI takım=2 oyuncu=Professional#2651 stat=three_pt_made x=585 y=-605 vy=-1.34 skor=0-8 sonDokunuşlar=Professional(çarpışma)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:12:44] MAÇ BİTTİ skor=0-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2651,2661]
+[21.11.2026 13:13:30] SAYI takım=2 oyuncu=Professional#2651 stat=two_pt_own_basket x=-325 y=44 vy=-11.27 skor=0-2 sonDokunuşlar=Sinek(vuruş)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:14:21] SAYI takım=2 oyuncu=Sinek#2661 stat=two_pt_made x=-542 y=-188 vy=4.56 skor=0-4 sonDokunuşlar=Sinek(vuruş)>Sinek(vuruş)>Sinek(çarpışma)
+[21.11.2026 13:14:36] SAYI takım=1 oyuncu=HuLaLoo#2668 stat=two_pt_made x=560 y=-221 vy=4.90 skor=2-4 sonDokunuşlar=HuLaLoo(çarpışma)>HuLaLoo(çarpışma)>HuLaLoo(çarpışma)
+[21.11.2026 13:14:47] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2661,2651]
+[21.11.2026 13:16:01] SAYI takım=1 oyuncu=Professional#2651 stat=two_pt_own_basket x=453 y=-184 vy=3.03 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(vuruş)>Professional(çarpışma)
+[21.11.2026 13:16:50] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2668,2661,2651]
+[21.11.2026 13:17:11] SAYI takım=2 oyuncu=Sinek#2661 stat=two_pt_made x=-263 y=210 vy=-9.32 skor=0-2 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:17:54] SAYI takım=1 oyuncu=yeo#2671 stat=two_pt_made x=538 y=-295 vy=6.09 skor=2-2 sonDokunuşlar=yeo(çarpışma)>yeo(çarpışma)>yeo(çarpışma)
+[21.11.2026 13:18:09] SAYI takım=1 oyuncu=Professional#2651 stat=three_pt_made x=-187 y=-541 vy=5.30 skor=5-2 sonDokunuşlar=Professional(çarpışma)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:18:30] SAYI takım=1 oyuncu=Sinek#2661 stat=two_pt_own_basket x=568 y=73 vy=-8.80 skor=7-2 sonDokunuşlar=yeo(vuruş)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:18:53] SAYI takım=1 oyuncu=yeo#2671 stat=two_pt_made x=652 y=62 vy=-0.75 skor=9-2 sonDokunuşlar=yeo(çarpışma)>HuLaLoo(vuruş)>yeo(çarpışma)
+[21.11.2026 13:18:53] MAÇ BİTTİ skor=9-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2668,2651,2671,2661,2670]
+[21.11.2026 13:18:53] ELO kullanıcı=3732 1043->1055 (+12)
+[21.11.2026 13:18:53] ELO kullanıcı=1135 1159->1169 (+10)
+[21.11.2026 13:18:53] ELO kullanıcı=1107 1038->1049 (+11)
+[21.11.2026 13:18:53] ELO kullanıcı=3708 1013->997 (-16)
+[21.11.2026 13:18:53] ELO kullanıcı=2039 1000->984 (-16)
+[21.11.2026 13:22:16] MAÇ BİTTİ skor=3-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2651,2661]
+[21.11.2026 13:22:16] SAYI takım=1 oyuncu=Professional#2651 stat=three_pt_made x=-102 y=-559 vy=5.41 skor=0-0 sonDokunuşlar=Professional(çarpışma)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:22:16] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 13:22:39] SAYI takım=2 oyuncu=Sinek#2661 stat=two_pt_made x=-331 y=215 vy=5.65 skor=0-2 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 13:23:36] SAYI takım=1 oyuncu=penbe#2673 stat=two_pt_made x=233 y=-78 vy=2.11 skor=2-2 sonDokunuşlar=penbe(vuruş)>penbe(vuruş)>penbe(vuruş)
+[21.11.2026 13:24:02] SAYI takım=2 oyuncu=Professional#2651 stat=two_pt_own_basket x=-420 y=175 vy=5.81 skor=2-4 sonDokunuşlar=Professional(vuruş)>Professional(çarpışma)>Professional(vuruş)
+[21.11.2026 13:24:19] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2672,2661]
+[21.11.2026 13:24:33] SAYI takım=1 oyuncu=Engoule konte#2674 stat=two_pt_own_basket x=386 y=69 vy=-8.51 skor=2-0 sonDokunuşlar=Engoule konte(çarpışma)>Sinek(vuruş)>Engoule konte(vuruş)
+[21.11.2026 13:25:03] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2674]
+[21.11.2026 13:37:15] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:37:15] SAYI takım=2 oyuncu=AlpD#2675 stat=three_pt_own_basket x=136 y=-95 vy=1.92 skor=0-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:37:29] SAYI takım=1 oyuncu=AlpD#2675 stat=two_pt_made x=366 y=105 vy=3.70 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(vuruş)>AlpD(vuruş)
+[21.11.2026 13:37:38] SAYI takım=2 oyuncu=AlpD#2675 stat=three_pt_own_basket x=365 y=40 vy=2.10 skor=2-3 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:37:47] SAYI takım=1 oyuncu=AlpD#2675 stat=three_pt_made x=-390 y=-11 vy=7.34 skor=5-3 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:39:19] MAÇ BİTTİ skor=5-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2675]
+[21.11.2026 13:39:29] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-289 y=77 vy=6.60 skor=0-2 sonDokunuşlar=AlpD(çarpışma)>AlpD(vuruş)>AlpD(vuruş)
+[21.11.2026 13:39:35] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-400 y=38 vy=-11.14 skor=0-4 sonDokunuşlar=AlpD(vuruş)
+[21.11.2026 13:40:11] SAYI takım=2 oyuncu=AlpD#2675 stat=three_pt_made x=469 y=-122 vy=3.14 skor=0-7 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:40:43] MAÇ BİTTİ skor=0-7 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2675]
+[21.11.2026 13:41:02] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-540 y=-201 vy=4.47 skor=0-2 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:41:14] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-521 y=-168 vy=4.26 skor=0-4 sonDokunuşlar=AlpD(çarpışma)>AlpD(vuruş)>AlpD(çarpışma)
+[21.11.2026 13:41:23] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-504 y=-400 vy=7.02 skor=0-6 sonDokunuşlar=AlpD(vuruş)>AlpD(çarpışma)
+[21.11.2026 13:41:44] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-500 y=-158 vy=4.75 skor=0-8 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:41:52] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-617 y=102 vy=-7.89 skor=0-10 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:42:01] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-521 y=-269 vy=5.31 skor=0-12 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:42:14] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-638 y=187 vy=-8.86 skor=0-14 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:42:35] SAYI takım=2 oyuncu=AlpD#2675 stat=two_pt_made x=-536 y=-252 vy=5.50 skor=0-16 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:42:46] MAÇ BİTTİ skor=0-16 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2675]
+[21.11.2026 13:43:05] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:43:19] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=101 y=-157 vy=7.98 skor=2-0 sonDokunuşlar=AlpD(vuruş)>AlpD(vuruş)
+[21.11.2026 13:43:37] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=495 y=81 vy=3.53 skor=4-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:43:45] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=534 y=-181 vy=4.26 skor=6-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:43:54] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=539 y=-182 vy=4.29 skor=8-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:44:03] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=544 y=-180 vy=2.06 skor=10-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:44:11] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=547 y=-134 vy=3.83 skor=12-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:44:21] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=554 y=-235 vy=5.02 skor=14-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:44:59] SAYI takım=1 oyuncu=AlpD#2677 stat=two_pt_made x=543 y=-140 vy=2.33 skor=16-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:45:13] MAÇ BİTTİ skor=16-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2677]
+[21.11.2026 13:45:31] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:45:52] SAYI takım=1 oyuncu=AlpD#2678 stat=two_pt_made x=494 y=-394 vy=6.80 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(vuruş)>AlpD(çarpışma)
+[21.11.2026 13:46:08] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:46:25] SAYI takım=1 oyuncu=AlpD#2679 stat=two_pt_made x=551 y=-230 vy=5.01 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:46:48] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:47:08] SAYI takım=1 oyuncu=AlpD#2680 stat=two_pt_made x=542 y=-336 vy=4.54 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(vuruş)>AlpD(çarpışma)
+[21.11.2026 13:47:27] SAYI takım=1 oyuncu=AlpD#2680 stat=two_pt_made x=504 y=-313 vy=6.04 skor=4-0 sonDokunuşlar=AlpD(vuruş)>AlpD(vuruş)>AlpD(çarpışma)
+[21.11.2026 13:47:36] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:47:51] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:48:03] SCORE team=1 player=paden#743 stat=three_pt_made x=-445 y=199 vy=3.31 score=3-0 lastTouches=tobalinoopp(kick)>tobalinoopp(collision)>paden(kick)
+[21.11.2026 13:48:06] SAYI takım=1 oyuncu=AlpD#2682 stat=two_pt_made x=513 y=-296 vy=5.69 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:48:14] MATCH FINISHED score=3-0 training=true winner=[undefined] loser=[undefined] eligible=[743]
+[21.11.2026 13:48:15] SAYI takım=1 oyuncu=AlpD#2682 stat=two_pt_made x=523 y=-190 vy=4.43 skor=4-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:48:40] SAYI takım=1 oyuncu=AlpD#2682 stat=two_pt_made x=510 y=-189 vy=2.39 skor=6-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:49:01] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:49:17] SAYI takım=1 oyuncu=AlpD#2683 stat=two_pt_made x=607 y=55 vy=-10.96 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:49:19] SCORE team=1 player=paden#743 stat=two_pt_made x=530 y=199 vy=-7.95 score=2-0 lastTouches=paden(collision)>paden(kick)>paden(kick)
+[21.11.2026 13:49:43] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:50:04] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:50:17] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[743,744]
+[21.11.2026 13:50:22] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:50:41] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:50:54] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=15 y=-76 vy=8.49 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:51:04] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=533 y=-347 vy=6.30 skor=4-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:51:12] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=540 y=-163 vy=4.02 skor=6-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:51:44] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=495 y=-352 vy=6.66 skor=8-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:51:55] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=499 y=-456 vy=7.44 skor=10-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:52:48] MAÇ BİTTİ skor=10-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2687]
+[21.11.2026 13:52:58] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=498 y=-328 vy=5.97 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:53:07] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=542 y=-159 vy=4.03 skor=4-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:53:26] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=111 y=-109 vy=3.39 skor=6-0 sonDokunuşlar=AlpD(vuruş)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:53:38] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=552 y=-197 vy=3.04 skor=8-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:53:49] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=544 y=-255 vy=5.73 skor=10-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:53:59] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=543 y=-163 vy=4.53 skor=12-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:54:18] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=493 y=-285 vy=5.74 skor=14-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:54:28] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=626 y=60 vy=-8.04 skor=16-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:54:39] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=483 y=-300 vy=6.16 skor=18-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[21.11.2026 13:54:50] SAYI takım=1 oyuncu=AlpD#2687 stat=two_pt_made x=618 y=122 vy=-11.33 skor=20-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 13:54:52] MAÇ BİTTİ skor=20-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2687]
+[21.11.2026 13:54:59] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 13:56:25] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[743]
+[21.11.2026 13:56:25] SCORE team=1 player=paden#743 stat=two_pt_own_basket x=516 y=-168 vy=4.53 score=0-0 lastTouches=paden(collision)>paden(collision)>paden(collision)
+[21.11.2026 13:56:28] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 14:12:24] SAYI takım=1 oyuncu=Burhancan#2688 stat=two_pt_made x=3 y=88 vy=7.11 skor=2-0 sonDokunuşlar=Burhancan(çarpışma)>Burhancan(vuruş)
+[21.11.2026 14:12:57] SAYI takım=1 oyuncu=Burhancan#2688 stat=two_pt_made x=460 y=-81 vy=8.93 skor=4-0 sonDokunuşlar=Burhancan(vuruş)>Burhancan(çarpışma)>Burhancan(vuruş)
+[21.11.2026 14:14:01] SAYI takım=2 oyuncu=Burhancan#2688 stat=two_pt_own_basket x=-308 y=-203 vy=9.25 skor=4-2 sonDokunuşlar=Burhancan(vuruş)>Burhancan(çarpışma)>Burhancan(vuruş)
+[21.11.2026 14:14:03] MAÇ BİTTİ skor=4-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 14:28:02] SAYI takım=1 oyuncu=LAXTERS#2689 stat=two_pt_made x=635 y=73 vy=-10.58 skor=2-0 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 14:29:19] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689,2690]
+[21.11.2026 14:29:48] SAYI takım=2 oyuncu=LAXTERS#2689 stat=two_pt_made x=-495 y=109 vy=-12.10 skor=0-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 14:30:17] SAYI takım=2 oyuncu=LAXTERS#2689 stat=three_pt_made x=293 y=-51 vy=2.47 skor=0-5 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 14:30:40] SAYI takım=2 oyuncu=LAXTERS#2689 stat=two_pt_made x=-496 y=-463 vy=7.13 skor=0-7 sonDokunuşlar=bekobaba(çarpışma)>bekobaba(vuruş)>LAXTERS(çarpışma)
+[21.11.2026 14:31:08] SAYI takım=1 oyuncu=bekobaba#2690 stat=three_pt_made x=-479 y=-171 vy=7.35 skor=3-7 sonDokunuşlar=bekobaba(çarpışma)>bekobaba(çarpışma)>bekobaba(vuruş)
+[21.11.2026 14:31:22] MAÇ BİTTİ skor=3-7 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689,2690]
+[21.11.2026 14:31:34] SAYI takım=1 oyuncu=LAXTERS#2689 stat=three_pt_made x=-187 y=59 vy=1.89 skor=3-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 14:31:36] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689]
+[21.11.2026 14:32:40] SAYI takım=1 oyuncu=LAXTERS#2689 stat=two_pt_made x=557 y=-126 vy=3.83 skor=2-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(çarpışma)
+[21.11.2026 14:32:55] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689]
+[21.11.2026 14:33:13] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 14:33:37] SAYI takım=1 oyuncu=LAXTERS#2689 stat=two_pt_made x=439 y=72 vy=-7.17 skor=2-0 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 14:35:16] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689]
+[21.11.2026 14:36:20] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_own_basket x=26 y=148 vy=6.84 skor=0-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:37:20] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689,2693]
+[21.11.2026 14:37:29] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_own_basket x=3 y=180 vy=7.28 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:39:23] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689,2693]
+[21.11.2026 14:40:11] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_own_basket x=-505 y=-68 vy=3.77 skor=3-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:40:37] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_own_basket x=-516 y=-86 vy=3.46 skor=6-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:41:26] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689,2693]
+[21.11.2026 14:42:20] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_own_basket x=-442 y=-14 vy=-4.76 skor=0-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:43:29] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2689,2693]
+[21.11.2026 14:44:05] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_own_basket x=593 y=190 vy=-8.44 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:45:06] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_made x=13 y=-5 vy=6.88 skor=2-3 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:45:32] MAÇ BİTTİ skor=2-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2693,2694]
+[21.11.2026 14:45:50] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_made x=492 y=-234 vy=7.17 skor=0-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:46:19] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_made x=-293 y=42 vy=6.44 skor=0-5 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:46:34] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_made x=-529 y=190 vy=-6.96 skor=0-7 sonDokunuşlar=ps(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:46:37] MAÇ BİTTİ skor=0-7 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2693]
+[21.11.2026 14:47:04] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_made x=-176 y=-31 vy=6.03 skor=0-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:47:43] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_made x=-373 y=-303 vy=8.25 skor=0-4 sonDokunuşlar=s2c1(vuruş)>LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:48:06] SAYI takım=1 oyuncu=s2c1#2696 stat=three_pt_made x=-292 y=64 vy=3.69 skor=3-4 sonDokunuşlar=s2c1(çarpışma)>s2c1(çarpışma)>s2c1(vuruş)
+[21.11.2026 14:48:40] MAÇ BİTTİ skor=3-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2693,2696]
+[21.11.2026 14:48:53] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 14:52:05] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 14:52:29] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_own_basket x=532 y=234 vy=-6.36 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:52:40] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_made x=-586 y=79 vy=-9.47 skor=2-2 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:52:49] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_own_basket x=-496 y=-28 vy=3.74 skor=5-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:52:59] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_made x=554 y=-72 vy=3.98 skor=5-5 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:53:42] MAÇ BİTTİ skor=5-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 14:54:03] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_own_basket x=-544 y=-78 vy=4.64 skor=3-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:54:55] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_own_basket x=231 y=-92 vy=-8.79 skor=5-0 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:55:17] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_own_basket x=-481 y=-75 vy=2.26 skor=8-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:55:26] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=two_pt_own_basket x=546 y=-111 vy=3.12 skor=10-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)
+[21.11.2026 14:55:45] MAÇ BİTTİ skor=10-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2693]
+[21.11.2026 14:57:09] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2693 stat=three_pt_made x=-484 y=57 vy=4.68 skor=3-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 14:57:49] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2693]
+[21.11.2026 14:58:15] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 15:01:04] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2700]
+[21.11.2026 15:01:04] SAYI takım=2 oyuncu=khontkar #plaa5#2700 stat=two_pt_own_basket x=-548 y=29 vy=3.56 skor=0-0 sonDokunuşlar=khontkar #plaa5(çarpışma)>khontkar #plaa5(vuruş)>khontkar #plaa5(vuruş)
+[21.11.2026 15:01:32] SAYI takım=1 oyuncu=khontkar #plaa5#2700 stat=two_pt_made x=358 y=-148 vy=6.33 skor=2-0 sonDokunuşlar=khontkar #plaa5(çarpışma)>khontkar #plaa5(vuruş)>khontkar #plaa5(vuruş)
+[21.11.2026 15:03:08] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2700]
+[21.11.2026 15:05:08] SAYI takım=2 oyuncu=AlpD#2701 stat=two_pt_made x=-608 y=40 vy=-10.78 skor=0-2 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 15:05:11] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2701,2700]
+[21.11.2026 15:06:15] SAYI takım=2 oyuncu=AlpD#2701 stat=three_pt_made x=438 y=-178 vy=-2.91 skor=0-3 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 15:06:41] SAYI takım=2 oyuncu=AlpD#2701 stat=three_pt_made x=313 y=-87 vy=7.60 skor=0-6 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 15:07:12] SAYI takım=2 oyuncu=AlpD#2701 stat=three_pt_made x=421 y=52 vy=6.48 skor=0-9 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 15:07:15] MAÇ BİTTİ skor=0-9 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2701,2700]
+[21.11.2026 15:07:52] SAYI takım=2 oyuncu=khontkar #plaa5#2700 stat=three_pt_made x=342 y=-36 vy=4.13 skor=0-3 sonDokunuşlar=AlpD(vuruş)>khontkar #plaa5(çarpışma)>khontkar #plaa5(vuruş)
+[21.11.2026 15:08:36] SAYI takım=1 oyuncu=AlpD#2701 stat=three_pt_made x=-408 y=8 vy=5.96 skor=3-3 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[21.11.2026 15:10:27] MAÇ BİTTİ skor=3-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 15:10:56] SAYI takım=1 oyuncu=delici#2702 stat=two_pt_made x=3 y=228 vy=6.37 skor=2-0 sonDokunuşlar=delici(çarpışma)>delici(çarpışma)>delici(vuruş)
+[21.11.2026 15:12:30] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2702]
+[21.11.2026 15:12:35] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 15:21:08] SCORE team=1 player=Cesc#745 stat=two_pt_made x=383 y=-233 vy=2.72 score=2-0 lastTouches=Cesc(kick)>Cesc(collision)>Cesc(kick)
+[21.11.2026 15:21:18] SCORE team=1 player=Cesc#745 stat=two_pt_made x=486 y=-66 vy=7.64 score=4-0 lastTouches=Cesc(collision)>Cesc(kick)>Cesc(kick)
+[21.11.2026 15:21:37] SCORE team=1 player=Cesc#745 stat=three_pt_made x=-294 y=71 vy=7.06 score=7-0 lastTouches=Cesc(collision)>Cesc(collision)>Cesc(kick)
+[21.11.2026 15:22:39] SCORE team=1 player=Cesc#745 stat=two_pt_made x=652 y=107 vy=-7.18 score=9-0 lastTouches=Cesc(collision)>Cesc(collision)>Cesc(kick)
+[21.11.2026 15:22:40] MATCH FINISHED score=9-0 training=true winner=[undefined] loser=[undefined] eligible=[745]
+[21.11.2026 15:22:47] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 15:27:20] SAYI takım=2 oyuncu=794613#2703 stat=two_pt_own_basket x=-508 y=181 vy=6.62 skor=0-2 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:28:10] SAYI takım=1 oyuncu=794613#2703 stat=two_pt_made x=439 y=-139 vy=7.65 skor=2-2 sonDokunuşlar=794613(vuruş)>794613(vuruş)>794613(vuruş)
+[21.11.2026 15:29:09] MAÇ BİTTİ skor=2-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2703]
+[21.11.2026 15:29:09] SAYI takım=2 oyuncu=794613#2703 stat=three_pt_own_basket x=82 y=92 vy=7.57 skor=0-0 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:32:12] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2703]
+[21.11.2026 15:32:12] SAYI takım=2 oyuncu=794613#2703 stat=three_pt_made x=181 y=116 vy=6.66 skor=0-0 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:33:15] SAYI takım=2 oyuncu=794613#2703 stat=three_pt_made x=420 y=61 vy=1.90 skor=0-3 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:33:44] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=three_pt_made x=-154 y=112 vy=4.56 skor=3-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:35:17] MAÇ BİTTİ skor=6-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704,2703]
+[21.11.2026 15:35:17] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=three_pt_made x=-263 y=-248 vy=8.96 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:36:59] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=three_pt_made x=-249 y=6 vy=2.85 skor=3-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:37:20] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704,2703]
+[21.11.2026 15:37:39] SAYI takım=2 oyuncu=794613#2703 stat=three_pt_made x=493 y=70 vy=4.10 skor=0-3 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:38:04] SAYI takım=1 oyuncu=794613#2703 stat=two_pt_own_basket x=556 y=-232 vy=4.97 skor=2-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)>794613(çarpışma)
+[21.11.2026 15:38:27] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=51 y=106 vy=4.62 skor=4-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:38:48] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=359 y=126 vy=6.85 skor=6-3 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>794613(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:38:58] SAYI takım=2 oyuncu=794613#2703 stat=three_pt_made x=385 y=98 vy=3.24 skor=6-6 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:39:24] MAÇ BİTTİ skor=6-9 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2703,2704]
+[21.11.2026 15:39:24] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=three_pt_own_basket x=39 y=-244 vy=4.57 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:39:37] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=-106 y=133 vy=6.63 skor=0-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:40:07] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704]
+[21.11.2026 15:44:29] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704]
+[21.11.2026 15:44:29] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=-322 y=71 vy=-8.57 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:45:47] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=106 y=-348 vy=4.21 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:46:32] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704,2705]
+[21.11.2026 15:47:39] SAYI takım=2 oyuncu=794613#2705 stat=two_pt_made x=-525 y=266 vy=7.12 skor=0-2 sonDokunuşlar=794613(çarpışma)>794613(çarpışma)>794613(vuruş)
+[21.11.2026 15:48:35] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2705,2704]
+[21.11.2026 15:51:08] SCORE team=1 player=Maciej3#746 stat=two_pt_made x=477 y=47 vy=7.49 score=2-0 lastTouches=Maciej3(collision)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 15:52:24] SCORE team=1 player=Maciej3#746 stat=two_pt_made x=421 y=201 vy=4.71 score=4-0 lastTouches=Maciej3(kick)>Maciej3(kick)>Maciej3(kick)
+[21.11.2026 15:52:32] SCORE team=1 player=Maciej3#746 stat=two_pt_made x=400 y=138 vy=2.08 score=6-0 lastTouches=Maciej3(kick)>Maciej3(kick)
+[21.11.2026 15:52:55] MATCH FINISHED score=6-0 training=true winner=[undefined] loser=[undefined] eligible=[746]
+[21.11.2026 15:53:34] SCORE team=2 player=Maciej3#746 stat=three_pt_made x=468 y=-166 vy=2.03 score=0-3 lastTouches=Maciej3(collision)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 15:53:42] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704,2705]
+[21.11.2026 15:53:42] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=-94 y=218 vy=6.18 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:54:17] SCORE team=1 player=Maciej3#746 stat=two_pt_own_basket x=628 y=100 vy=-10.26 score=2-3 lastTouches=Maciej3(kick)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 15:54:35] SCORE team=1 player=Maciej3#746 stat=three_pt_own_basket x=-156 y=154 vy=6.34 score=5-3 lastTouches=Maciej3(kick)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 15:54:46] SCORE team=2 player=Maciej3#746 stat=three_pt_made x=392 y=-6 vy=-1.52 score=5-6 lastTouches=Maciej3(collision)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 15:54:55] SCORE team=1 player=Maciej3#746 stat=three_pt_own_basket x=-389 y=29 vy=3.79 score=8-6 lastTouches=Maciej3(collision)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 15:54:59] MATCH FINISHED score=8-6 training=true winner=[undefined] loser=[undefined] eligible=[746]
+[21.11.2026 15:57:13] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2705,2704,2706]
+[21.11.2026 15:57:13] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2704 stat=three_pt_made x=-93 y=-308 vy=2.17 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 15:57:33] SAYI takım=1 oyuncu=Sinek#2706 stat=two_pt_made x=322 y=26 vy=5.60 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 15:58:13] SAYI takım=1 oyuncu=buharlı ütü#2707 stat=two_pt_own_basket x=423 y=75 vy=-12.16 skor=4-0 sonDokunuşlar=buharlı ütü(çarpışma)>buharlı ütü(çarpışma)>buharlı ütü(vuruş)
+[21.11.2026 15:59:16] MAÇ BİTTİ skor=4-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2705,2706,2707,2704]
+[21.11.2026 15:59:16] ELO kullanıcı=3694 954->970 (+16)
+[21.11.2026 15:59:16] ELO kullanıcı=3708 997->1024 (+27)
+[21.11.2026 15:59:16] ELO kullanıcı=544 1000->978 (-22)
+[21.11.2026 15:59:16] ELO kullanıcı=2277 1008->995 (-13)
+[21.11.2026 15:59:39] SAYI takım=1 oyuncu=Sinek#2706 stat=two_pt_made x=549 y=-244 vy=6.10 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(çarpışma)
+[21.11.2026 16:00:56] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=-550 y=-107 vy=2.38 skor=2-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)
+[21.11.2026 16:01:21] MAÇ BİTTİ skor=2-4 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2707,2704,2706]
+[21.11.2026 16:01:21] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=-347 y=168 vy=4.70 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:01:21] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 16:01:35] SAYI takım=1 oyuncu=Sinek#2706 stat=two_pt_made x=499 y=-295 vy=5.80 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(çarpışma)
+[21.11.2026 16:03:24] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2706,2707,2704]
+[21.11.2026 16:03:24] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 16:06:44] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2704,2707,2706,2710]
+[21.11.2026 16:06:44] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2704 stat=two_pt_made x=-622 y=-381 vy=3.91 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)
+[21.11.2026 16:07:24] SAYI takım=1 oyuncu=Sinek#2706 stat=two_pt_made x=361 y=-160 vy=7.54 skor=2-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(vuruş)
+[21.11.2026 16:08:47] SAYI takım=1 oyuncu=Sinek#2706 stat=two_pt_made x=573 y=-400 vy=7.05 skor=4-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(çarpışma)>Sinek(çarpışma)
+[21.11.2026 16:08:47] MAÇ BİTTİ skor=4-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2706,2710,2704,2711]
+[21.11.2026 16:08:47] ELO kullanıcı=3708 1024->1048 (+24)
+[21.11.2026 16:08:47] ELO kullanıcı=3747 1000->1014 (+14)
+[21.11.2026 16:08:47] ELO kullanıcı=2277 995->984 (-11)
+[21.11.2026 16:08:47] ELO kullanıcı=3748 1000->981 (-19)
+[21.11.2026 16:10:14] SAYI takım=1 oyuncu=ecrin#2712 stat=two_pt_made x=494 y=-278 vy=5.96 skor=2-0 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(çarpışma)
+[21.11.2026 16:10:32] SAYI takım=1 oyuncu=Engoule konte#2710 stat=three_pt_made x=-496 y=-390 vy=6.49 skor=5-0 sonDokunuşlar=Engoule konte(vuruş)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 16:10:50] MAÇ BİTTİ skor=5-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2710,2711,2712,2704,2706]
+[21.11.2026 16:10:50] ELO kullanıcı=3747 1014->1034 (+20)
+[21.11.2026 16:10:50] ELO kullanıcı=3748 981->994 (+13)
+[21.11.2026 16:10:50] ELO kullanıcı=95 1225->1236 (+11)
+[21.11.2026 16:10:50] ELO kullanıcı=2277 984->974 (-10)
+[21.11.2026 16:10:50] ELO kullanıcı=3708 1048->1031 (-17)
+[21.11.2026 16:11:35] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 16:11:35] SCORE team=1 player=Cesc#747 stat=two_pt_made x=544 y=-111 vy=3.04 score=0-0 lastTouches=Cesc(kick)>Cesc(kick)>Cesc(collision)
+[21.11.2026 16:11:45] SAYI takım=1 oyuncu=Mercy#2713 stat=two_pt_made x=570 y=92 vy=-6.46 skor=2-0 sonDokunuşlar=Mercy(çarpışma)>Mercy(çarpışma)>Mercy(vuruş)
+[21.11.2026 16:12:52] SAYI takım=2 oyuncu=Sinek#2706 stat=two_pt_made x=-527 y=-374 vy=4.20 skor=2-2 sonDokunuşlar=Sinek(çarpışma)>Sinek(vuruş)>Sinek(çarpışma)
+[21.11.2026 16:13:04] MAÇ BİTTİ skor=2-4 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2706,2713,2710,2711]
+[21.11.2026 16:13:04] SAYI takım=2 oyuncu=sku#2714 stat=two_pt_own_basket x=-554 y=-283 vy=5.59 skor=0-0 sonDokunuşlar=Sinek(çarpışma)>Sinek(vuruş)>sku(çarpışma)
+[21.11.2026 16:13:29] SAYI takım=2 oyuncu=Engoule konte#2710 stat=three_pt_made x=264 y=188 vy=2.08 skor=0-3 sonDokunuşlar=Engoule konte(çarpışma)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 16:13:35] SCORE team=2 player=Cesc#747 stat=two_pt_made x=-449 y=-303 vy=2.18 score=0-2 lastTouches=Cesc(collision)>Cesc(kick)>Cesc(collision)
+[21.11.2026 16:13:38] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[747]
+[21.11.2026 16:13:53] SAYI takım=2 oyuncu=sku#2714 stat=two_pt_own_basket x=-576 y=-206 vy=5.62 skor=0-5 sonDokunuşlar=Mercy(çarpışma)>Mercy(vuruş)>sku(çarpışma)
+[21.11.2026 16:14:01] SCORE team=2 player=Cesc#747 stat=two_pt_made x=-30 y=224 vy=3.20 score=0-2 lastTouches=Cesc(collision)>Cesc(collision)>Cesc(kick)
+[21.11.2026 16:14:14] SAYI takım=2 oyuncu=Mercy#2713 stat=two_pt_made x=-343 y=15 vy=7.49 skor=0-7 sonDokunuşlar=Mercy(çarpışma)>Mercy(çarpışma)>Mercy(vuruş)
+[21.11.2026 16:14:21] SCORE team=2 player=Cesc#747 stat=two_pt_made x=-532 y=-221 vy=4.89 score=0-4 lastTouches=Cesc(kick)>Cesc(kick)>Cesc(collision)
+[21.11.2026 16:15:03] SCORE team=2 player=Cesc#747 stat=two_pt_made x=-538 y=-402 vy=6.86 score=0-6 lastTouches=Cesc(collision)>Cesc(kick)>Cesc(collision)
+[21.11.2026 16:15:03] SAYI takım=2 oyuncu=Mercy#2713 stat=two_pt_made x=-261 y=-121 vy=8.26 skor=0-9 sonDokunuşlar=neg6n(çarpışma)>Mercy(çarpışma)>Mercy(vuruş)
+[21.11.2026 16:15:07] MAÇ BİTTİ skor=0-9 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2713,2710,2711]
+[21.11.2026 16:15:07] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 16:15:42] MATCH FINISHED score=0-6 training=true winner=[undefined] loser=[undefined] eligible=[747]
+[21.11.2026 16:15:46] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 16:16:02] SAYI takım=1 oyuncu=Engoule konte#2710 stat=three_pt_made x=-575 y=-395 vy=9.16 skor=3-0 sonDokunuşlar=Engoule konte(vuruş)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 16:17:10] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2710,2716,2711]
+[21.11.2026 16:19:41] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2716,2718,2711]
+[21.11.2026 16:19:41] SAYI takım=2 oyuncu=beylersakin#2718 stat=two_pt_made x=-368 y=222 vy=3.03 skor=0-0 sonDokunuşlar=beylersakin(çarpışma)>beylersakin(vuruş)>beylersakin(vuruş)
+[21.11.2026 16:20:25] SAYI takım=2 oyuncu=beylersakin#2718 stat=two_pt_made x=-204 y=254 vy=4.98 skor=0-2 sonDokunuşlar=EDİN DZEKO #9(vuruş)>beylersakin(çarpışma)>beylersakin(vuruş)
+[21.11.2026 16:21:45] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2718,2711,2719,2716]
+[21.11.2026 16:21:45] ELO kullanıcı=3066 973->1000 (+27)
+[21.11.2026 16:21:45] ELO kullanıcı=3748 994->1010 (+16)
+[21.11.2026 16:21:45] ELO kullanıcı=3750 1000->979 (-21)
+[21.11.2026 16:21:45] ELO kullanıcı=72 1011->990 (-21)
+[21.11.2026 16:22:07] SAYI takım=1 oyuncu=chamell#2719 stat=two_pt_made x=146 y=-223 vy=5.46 skor=2-0 sonDokunuşlar=beylersakin(vuruş)>beylersakin(çarpışma)>chamell(çarpışma)
+[21.11.2026 16:22:53] SAYI takım=2 oyuncu=EDİN DZEKO #9#2716 stat=two_pt_own_basket x=-451 y=-289 vy=5.96 skor=2-2 sonDokunuşlar=EDİN DZEKO #9(vuruş)>neg6n(çarpışma)>EDİN DZEKO #9(çarpışma)
+[21.11.2026 16:23:35] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_own_basket x=-289 y=8 vy=-5.91 skor=2-4 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>EDİN DZEKO #9(vuruş)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:23:46] SAYI takım=1 oyuncu=chamell#2719 stat=two_pt_made x=589 y=-369 vy=16.80 skor=4-4 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>chamell(çarpışma)>chamell(vuruş)
+[21.11.2026 16:23:59] MAÇ BİTTİ skor=4-6 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2718,2711,2719,2716,2720]
+[21.11.2026 16:23:59] SAYI takım=2 oyuncu=EDİN DZEKO #9#2716 stat=two_pt_own_basket x=-190 y=168 vy=6.81 skor=0-0 sonDokunuşlar=beylersakin(çarpışma)>beylersakin(çarpışma)>EDİN DZEKO #9(vuruş)
+[21.11.2026 16:23:59] ELO kullanıcı=3066 1000->1019 (+19)
+[21.11.2026 16:23:59] ELO kullanıcı=3748 1010->1029 (+19)
+[21.11.2026 16:23:59] ELO kullanıcı=3750 979->965 (-14)
+[21.11.2026 16:23:59] ELO kullanıcı=72 990->967 (-23)
+[21.11.2026 16:23:59] ELO kullanıcı=2277 974->960 (-14)
+[21.11.2026 16:24:07] SAYI takım=2 oyuncu=chamell#2719 stat=three_pt_made x=29 y=65 vy=7.99 skor=0-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>chamell(çarpışma)>chamell(vuruş)
+[21.11.2026 16:24:39] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=543 y=-402 vy=8.31 skor=0-6 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:25:51] SAYI takım=1 oyuncu=neg6n#2711 stat=three_pt_made x=-304 y=-437 vy=8.95 skor=3-6 sonDokunuşlar=beylersakin(vuruş)>neg6n(çarpışma)>neg6n(vuruş)
+[21.11.2026 16:25:57] SAYI takım=1 oyuncu=chamell#2719 stat=two_pt_own_basket x=401 y=220 vy=-4.60 skor=5-6 sonDokunuşlar=chamell(vuruş)>chamell(çarpışma)>chamell(vuruş)
+[21.11.2026 16:26:02] MAÇ BİTTİ skor=5-6 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2719,2711,2718]
+[21.11.2026 16:26:18] SAYI takım=2 oyuncu=neg6n#2711 stat=two_pt_own_basket x=-575 y=-188 vy=6.10 skor=0-2 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>chamell(çarpışma)>neg6n(çarpışma)
+[21.11.2026 16:27:26] SCORE team=1 player=DEX#748 stat=two_pt_made x=272 y=139 vy=1.90 score=2-0 lastTouches=DEX(kick)>DEX(kick)>DEX(kick)
+[21.11.2026 16:28:03] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 16:28:05] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2719,2711,2718]
+[21.11.2026 16:28:05] ELO kullanıcı=2277 960->974 (+14)
+[21.11.2026 16:28:05] ELO kullanıcı=3750 965->989 (+24)
+[21.11.2026 16:28:05] ELO kullanıcı=3748 1029->1005 (-24)
+[21.11.2026 16:28:05] ELO kullanıcı=3066 1019->995 (-24)
+[21.11.2026 16:28:32] SAYI takım=1 oyuncu=chamell#2719 stat=two_pt_own_basket x=529 y=-159 vy=3.50 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)>chamell(çarpışma)
+[21.11.2026 16:28:50] SAYI takım=1 oyuncu=beylersakin#2718 stat=two_pt_made x=373 y=-194 vy=5.87 skor=4-0 sonDokunuşlar=neg6n(çarpışma)>neg6n(vuruş)>beylersakin(vuruş)
+[21.11.2026 16:30:08] MAÇ BİTTİ skor=4-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2718,2720,2719,2711]
+[21.11.2026 16:30:08] ELO kullanıcı=3066 995->1021 (+26)
+[21.11.2026 16:30:08] ELO kullanıcı=2277 974->983 (+9)
+[21.11.2026 16:30:08] ELO kullanıcı=3750 989->968 (-21)
+[21.11.2026 16:30:08] ELO kullanıcı=3748 1005->984 (-21)
+[21.11.2026 16:31:27] SAYI takım=1 oyuncu=neg6n#2711 stat=two_pt_own_basket x=452 y=-123 vy=-11.61 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>neg6n(çarpışma)>neg6n(vuruş)
+[21.11.2026 16:31:41] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=-384 y=-65 vy=5.76 skor=5-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:32:11] MAÇ BİTTİ skor=5-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2718,2720,2711]
+[21.11.2026 16:32:11] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 16:33:43] SAYI takım=2 oyuncu=BOSSY#2723 stat=two_pt_own_basket x=-458 y=231 vy=-5.79 skor=0-2 sonDokunuşlar=neg6n(çarpışma)>neg6n(çarpışma)>BOSSY(vuruş)
+[21.11.2026 16:34:14] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2711,2720,2718,2722,2723]
+[21.11.2026 16:34:14] ELO kullanıcı=3748 984->1011 (+27)
+[21.11.2026 16:34:14] ELO kullanıcı=2277 983->999 (+16)
+[21.11.2026 16:34:14] ELO kullanıcı=3066 1021->994 (-27)
+[21.11.2026 16:34:14] ELO kullanıcı=1 1305->1289 (-16)
+[21.11.2026 16:34:14] ELO kullanıcı=3752 1000->973 (-27)
+[21.11.2026 16:34:31] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=-428 y=-190 vy=8.22 skor=3-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:35:51] SAYI takım=2 oyuncu=BOSSY#2723 stat=two_pt_own_basket x=-547 y=178 vy=-8.25 skor=3-2 sonDokunuşlar=zavakad(çarpışma)>BOSSY(çarpışma)>BOSSY(vuruş)
+[21.11.2026 16:36:17] MAÇ BİTTİ skor=3-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2723,2711,2720,2724,2722]
+[21.11.2026 16:36:17] ELO kullanıcı=3752 973->994 (+21)
+[21.11.2026 16:36:17] ELO kullanıcı=3748 1011->1032 (+21)
+[21.11.2026 16:36:17] ELO kullanıcı=2277 999->1020 (+21)
+[21.11.2026 16:36:17] ELO kullanıcı=3753 1000->972 (-28)
+[21.11.2026 16:36:17] ELO kullanıcı=1 1289->1272 (-17)
+[21.11.2026 16:37:21] SAYI takım=2 oyuncu=zavakad#2722 stat=two_pt_made x=-557 y=182 vy=-5.77 skor=0-2 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:38:20] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2722,2711,2720,2723]
+[21.11.2026 16:38:20] ELO kullanıcı=1 1272->1281 (+9)
+[21.11.2026 16:38:20] ELO kullanıcı=3748 1032->1041 (+9)
+[21.11.2026 16:38:20] ELO kullanıcı=2277 1020->1013 (-7)
+[21.11.2026 16:38:20] ELO kullanıcı=3752 994->982 (-12)
+[21.11.2026 16:39:11] SAYI takım=2 oyuncu=zavakad#2722 stat=two_pt_made x=-655 y=129 vy=-10.18 skor=0-2 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:39:56] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_made x=-540 y=-294 vy=5.82 skor=0-4 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)
+[21.11.2026 16:40:23] SAYI takım=2 oyuncu=zavakad#2722 stat=two_pt_made x=-631 y=214 vy=-11.73 skor=0-6 sonDokunuşlar=neg6n(vuruş)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:40:23] MAÇ BİTTİ skor=0-6 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2722,2720,2711]
+[21.11.2026 16:40:23] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 16:40:42] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_made x=-531 y=120 vy=-5.50 skor=0-2 sonDokunuşlar=zavakad(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:41:18] SAYI takım=1 oyuncu=zavakad#2722 stat=three_pt_made x=-351 y=-161 vy=2.11 skor=3-2 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:41:42] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_made x=-231 y=121 vy=6.41 skor=3-4 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:41:52] SAYI takım=2 oyuncu=neg6n#2711 stat=two_pt_made x=-254 y=142 vy=6.91 skor=3-6 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>neg6n(vuruş)
+[21.11.2026 16:42:27] MAÇ BİTTİ skor=3-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2711,2722]
+[21.11.2026 16:43:30] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=336 y=-53 vy=7.72 skor=0-3 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:43:56] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=230 y=-13 vy=5.94 skor=0-6 sonDokunuşlar=zavakad(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:44:30] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2722]
+[21.11.2026 16:46:52] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2722,2720,2729]
+[21.11.2026 16:46:52] SAYI takım=1 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=-141 y=-79 vy=7.09 skor=0-0 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:47:36] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_own_basket x=-595 y=58 vy=-10.37 skor=0-2 sonDokunuşlar=LAXTERS(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:48:55] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2730,2722,2720,2729]
+[21.11.2026 16:48:55] ELO kullanıcı=228 1086->1092 (+6)
+[21.11.2026 16:48:55] ELO kullanıcı=1 1281->1287 (+6)
+[21.11.2026 16:48:55] ELO kullanıcı=2277 1013->1007 (-6)
+[21.11.2026 16:48:55] ELO kullanıcı=316 1004->998 (-6)
+[21.11.2026 16:49:51] SAYI takım=2 oyuncu=zavakad#2722 stat=two_pt_made x=-585 y=250 vy=-7.79 skor=0-2 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:50:07] SAYI takım=2 oyuncu=xXx#2729 stat=three_pt_made x=22 y=35 vy=5.39 skor=0-5 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>xXx(vuruş)
+[21.11.2026 16:50:18] SAYI takım=1 oyuncu=LAXTERS#2730 stat=three_pt_made x=-418 y=-487 vy=5.83 skor=3-5 sonDokunuşlar=zavakad(vuruş)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[21.11.2026 16:50:33] SAYI takım=2 oyuncu=xXx#2729 stat=two_pt_made x=-111 y=-32 vy=7.14 skor=3-7 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>xXx(çarpışma)>xXx(vuruş)
+[21.11.2026 16:50:58] MAÇ BİTTİ skor=3-7 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2722,2720,2729,2731,2730]
+[21.11.2026 16:50:58] ELO kullanıcı=1 1287->1297 (+10)
+[21.11.2026 16:50:58] ELO kullanıcı=2277 1007->1015 (+8)
+[21.11.2026 16:50:58] ELO kullanıcı=316 998->1011 (+13)
+[21.11.2026 16:50:58] ELO kullanıcı=3754 1000->979 (-21)
+[21.11.2026 16:50:58] ELO kullanıcı=228 1092->1084 (-8)
+[21.11.2026 16:51:52] SAYI takım=1 oyuncu=LAXTERS#2730 stat=two_pt_own_basket x=343 y=-324 vy=6.38 skor=2-0 sonDokunuşlar=kakaleyte(çarpışma)>kakaleyte(vuruş)>LAXTERS(çarpışma)
+[21.11.2026 16:52:05] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_own_basket x=-453 y=53 vy=6.57 skor=2-2 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:53:09] MAÇ BİTTİ skor=4-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2722,2729,2730]
+[21.11.2026 16:53:09] SAYI takım=1 oyuncu=zavakad#2722 stat=two_pt_made x=558 y=-226 vy=5.02 skor=0-0 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(çarpışma)
+[21.11.2026 16:53:09] ELO kullanıcı=2277 1015->1021 (+6)
+[21.11.2026 16:53:09] ELO kullanıcı=1 1297->1307 (+10)
+[21.11.2026 16:53:09] ELO kullanıcı=316 1011->1003 (-8)
+[21.11.2026 16:53:09] ELO kullanıcı=228 1084->1076 (-8)
+[21.11.2026 16:53:22] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=350 y=234 vy=5.14 skor=0-3 sonDokunuşlar=zavakad(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 16:54:37] SAYI takım=2 oyuncu=LAXTERS#2730 stat=two_pt_made x=-185 y=-203 vy=-12.61 skor=0-5 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 16:55:00] SAYI takım=1 oyuncu=zavakad#2722 stat=two_pt_made x=557 y=-225 vy=5.20 skor=2-5 sonDokunuşlar=xXx(çarpışma)>xXx(vuruş)>zavakad(çarpışma)
+[21.11.2026 16:55:12] MAÇ BİTTİ skor=2-5 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2730,2720,2722,2729]
+[21.11.2026 16:55:12] ELO kullanıcı=228 1076->1091 (+15)
+[21.11.2026 16:55:12] ELO kullanıcı=2277 1021->1037 (+16)
+[21.11.2026 16:55:12] ELO kullanıcı=1 1307->1295 (-12)
+[21.11.2026 16:55:12] ELO kullanıcı=316 1003->984 (-19)
+[21.11.2026 16:55:30] SAYI takım=1 oyuncu=zavakad#2722 stat=two_pt_made x=454 y=284 vy=-9.28 skor=2-0 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:57:15] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2722,2729,2730,2720]
+[21.11.2026 16:57:15] ELO kullanıcı=1 1295->1307 (+12)
+[21.11.2026 16:57:15] ELO kullanıcı=316 984->991 (+7)
+[21.11.2026 16:57:15] ELO kullanıcı=228 1091->1082 (-9)
+[21.11.2026 16:57:15] ELO kullanıcı=2277 1037->1028 (-9)
+[21.11.2026 16:58:01] SAYI takım=2 oyuncu=zavakad#2722 stat=three_pt_made x=2 y=2 vy=2.21 skor=0-3 sonDokunuşlar=zavakad(çarpışma)>zavakad(çarpışma)>zavakad(vuruş)
+[21.11.2026 16:59:18] MAÇ BİTTİ skor=0-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2730,2722,2729,2720]
+[21.11.2026 16:59:18] ELO kullanıcı=228 1082->1087 (+5)
+[21.11.2026 16:59:18] ELO kullanıcı=1 1307->1315 (+8)
+[21.11.2026 16:59:18] ELO kullanıcı=316 991->985 (-6)
+[21.11.2026 16:59:18] ELO kullanıcı=2277 1028->1022 (-6)
+[21.11.2026 17:01:32] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2730,2722,2729,2720]
+[21.11.2026 17:01:32] SAYI takım=2 oyuncu=LAXTERS#2730 stat=two_pt_made x=-382 y=190 vy=3.75 skor=0-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[21.11.2026 17:01:32] ELO kullanıcı=228 1087->1094 (+7)
+[21.11.2026 17:01:32] ELO kullanıcı=1 1315->1319 (+4)
+[21.11.2026 17:01:32] ELO kullanıcı=316 985->979 (-6)
+[21.11.2026 17:01:32] ELO kullanıcı=2277 1022->1016 (-6)
+[21.11.2026 17:03:21] SAYI takım=2 oyuncu=ecrin#2732 stat=two_pt_made x=-126 y=-79 vy=-5.89 skor=0-2 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:03:36] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2732,2729,2730]
+[21.11.2026 17:03:36] ELO kullanıcı=2277 1016->1023 (+7)
+[21.11.2026 17:03:36] ELO kullanıcı=95 1236->1247 (+11)
+[21.11.2026 17:03:36] ELO kullanıcı=316 979->970 (-9)
+[21.11.2026 17:03:36] ELO kullanıcı=228 1094->1085 (-9)
+[21.11.2026 17:03:43] SAYI takım=1 oyuncu=ecrin#2732 stat=two_pt_made x=9 y=11 vy=-5.56 skor=2-0 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:05:39] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2729,2720,2732,2733,2730]
+[21.11.2026 17:05:39] ELO kullanıcı=316 970->978 (+8)
+[21.11.2026 17:05:39] ELO kullanıcı=2277 1023->1031 (+8)
+[21.11.2026 17:05:39] ELO kullanıcı=95 1247->1260 (+13)
+[21.11.2026 17:05:39] ELO kullanıcı=3755 1000->982 (-18)
+[21.11.2026 17:05:39] ELO kullanıcı=228 1085->1074 (-11)
+[21.11.2026 17:05:52] SAYI takım=1 oyuncu=xXx#2729 stat=two_pt_own_basket x=613 y=-378 vy=2.53 skor=2-0 sonDokunuşlar=ecrin(çarpışma)>ecrin(vuruş)>xXx(çarpışma)
+[21.11.2026 17:06:36] SAYI takım=2 oyuncu=ecrin#2732 stat=two_pt_own_basket x=-561 y=-255 vy=5.74 skor=2-2 sonDokunuşlar=xXx(vuruş)>xXx(çarpışma)>ecrin(çarpışma)
+[21.11.2026 17:06:53] SAYI takım=2 oyuncu=xXx#2729 stat=two_pt_made x=-638 y=-392 vy=6.63 skor=2-4 sonDokunuşlar=xXx(çarpışma)>xXx(çarpışma)>xXx(çarpışma)
+[21.11.2026 17:07:34] SAYI takım=1 oyuncu=ecrin#2732 stat=three_pt_made x=-136 y=-237 vy=1.68 skor=5-4 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:07:42] MAÇ BİTTİ skor=5-4 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2732,2729,2720]
+[21.11.2026 17:07:42] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 17:08:53] SAYI takım=1 oyuncu=ecrin#2732 stat=three_pt_made x=-389 y=43 vy=4.26 skor=3-0 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:09:22] SAYI takım=2 oyuncu=ecrin#2732 stat=two_pt_own_basket x=-530 y=-37 vy=-11.43 skor=3-2 sonDokunuşlar=ecrin(vuruş)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:09:45] MAÇ BİTTİ skor=3-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2732,2729,2720,2735]
+[21.11.2026 17:10:01] SAYI takım=2 oyuncu=ecrin#2732 stat=two_pt_made x=-357 y=-249 vy=2.76 skor=0-2 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:11:07] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=218 y=94 vy=7.28 skor=0-5 sonDokunuşlar=timmy turner(vuruş)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 17:11:48] MAÇ BİTTİ skor=0-5 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2732,2729]
+[21.11.2026 17:11:48] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 17:16:53] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2732,2729]
+[21.11.2026 17:16:53] SAYI takım=1 oyuncu=ydyy#2736 stat=three_pt_made x=-225 y=-281 vy=8.38 skor=0-0 sonDokunuşlar=ecrin(vuruş)>ecrin(çarpışma)>ydyy(vuruş)
+[21.11.2026 17:18:19] SAYI takım=1 oyuncu=xXx#2729 stat=two_pt_made x=434 y=120 vy=-6.12 skor=2-0 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>xXx(çarpışma)>xXx(vuruş)
+[21.11.2026 17:18:56] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2729,2732,2720,2736]
+[21.11.2026 17:18:56] ELO kullanıcı=316 978->989 (+11)
+[21.11.2026 17:18:56] ELO kullanıcı=95 1260->1266 (+6)
+[21.11.2026 17:18:56] ELO kullanıcı=2277 1031->1022 (-9)
+[21.11.2026 17:18:56] ELO kullanıcı=3685 1000->986 (-14)
+[21.11.2026 17:19:54] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_made x=-260 y=-51 vy=2.02 skor=0-2 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 17:20:03] SAYI takım=1 oyuncu=ecrin#2732 stat=three_pt_made x=-395 y=6 vy=7.20 skor=3-2 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 17:20:49] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 17:20:57] SAYI takım=1 oyuncu=ydyy#2736 stat=three_pt_made x=-504 y=116 vy=4.16 skor=6-2 sonDokunuşlar=LÜLÜLÜLÜ(vuruş)>ydyy(çarpışma)>ydyy(vuruş)
+[21.11.2026 17:20:59] MAÇ BİTTİ skor=6-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2732,2736,2720,2729]
+[21.11.2026 17:21:16] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=three_pt_made x=246 y=-126 vy=2.78 skor=0-3 sonDokunuşlar=ecrin(çarpışma)>ecrin(vuruş)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 17:21:24] SAYI takım=2 oyuncu=LÜLÜLÜLÜ#2720 stat=two_pt_made x=-613 y=81 vy=-9.76 skor=0-5 sonDokunuşlar=LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(çarpışma)>LÜLÜLÜLÜ(vuruş)
+[21.11.2026 17:22:13] SAYI takım=2 oyuncu=ydyy#2736 stat=two_pt_own_basket x=-266 y=175 vy=7.94 skor=0-7 sonDokunuşlar=xXx(çarpışma)>ydyy(çarpışma)>ydyy(vuruş)
+[21.11.2026 17:23:02] MAÇ BİTTİ skor=0-7 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[2720,2729,2736]
+[21.11.2026 17:23:02] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[21.11.2026 17:23:18] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 17:23:38] SCORE team=1 player=Maciej3#750 stat=two_pt_made x=234 y=110 vy=1.80 score=2-0 lastTouches=Maciej3(collision)>Maciej3(collision)>Maciej3(kick)
+[21.11.2026 17:24:32] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[750]
+[21.11.2026 17:24:36] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 17:26:21] SAYI takım=1 oyuncu=ydyy#2738 stat=two_pt_made x=528 y=137 vy=-5.28 skor=2-0 sonDokunuşlar=Noyan(çarpışma)>Noyan(vuruş)>ydyy(vuruş)
+[21.11.2026 17:27:07] SAYI takım=2 oyuncu=ydyy#2738 stat=two_pt_own_basket x=-412 y=195 vy=-2.66 skor=2-2 sonDokunuşlar=ydyy(vuruş)>Noyan(çarpışma)>ydyy(vuruş)
+[21.11.2026 17:27:15] SAYI takım=2 oyuncu=Noyan#2739 stat=two_pt_made x=-605 y=51 vy=-7.86 skor=2-4 sonDokunuşlar=Noyan(vuruş)>Noyan(çarpışma)>Noyan(vuruş)
+[21.11.2026 17:27:33] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2739,2738]
+[21.11.2026 17:27:37] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 17:28:20] SAYI takım=2 oyuncu=Noyan#2739 stat=two_pt_made x=-202 y=229 vy=7.86 skor=0-2 sonDokunuşlar=Noyan(vuruş)>Noyan(çarpışma)>Noyan(vuruş)
+[21.11.2026 17:29:16] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 17:50:42] SAYI takım=1 oyuncu=ydyy#2740 stat=two_pt_made x=652 y=223 vy=-8.04 skor=2-0 sonDokunuşlar=ydyy(çarpışma)>ydyy(vuruş)>ydyy(vuruş)
+[21.11.2026 17:51:56] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2740]
+[21.11.2026 17:52:34] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 18:02:42] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 18:16:14] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 18:18:58] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2742]
+[21.11.2026 18:18:58] SAYI takım=2 oyuncu=:D#2744 stat=three_pt_made x=177 y=98 vy=3.51 skor=0-0 sonDokunuşlar=:D(çarpışma)>:D(çarpışma)>:D(vuruş)
+[21.11.2026 18:22:54] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2744,2742]
+[21.11.2026 18:22:54] SAYI takım=2 oyuncu=:D#2744 stat=two_pt_made x=-36 y=274 vy=3.64 skor=0-0 sonDokunuşlar=:D(çarpışma)>:D(çarpışma)>:D(vuruş)
+[21.11.2026 18:26:38] SCORE team=1 player=cornix#751 stat=two_pt_made x=389 y=-116 vy=8.90 score=2-0 lastTouches=flup(kick)>cornix(collision)>cornix(kick)
+[21.11.2026 18:27:01] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2744,2745]
+[21.11.2026 18:27:01] SAYI takım=2 oyuncu=Zikrullah#2745 stat=two_pt_own_basket x=-573 y=205 vy=-12.82 skor=0-0 sonDokunuşlar=:D(çarpışma)>Zikrullah(çarpışma)>Zikrullah(vuruş)
+[21.11.2026 18:27:03] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[751,752]
+[21.11.2026 18:27:25] SCORE team=2 player=flup#752 stat=two_pt_made x=-433 y=25 vy=-11.47 score=0-2 lastTouches=cornix(kick)>flup(collision)>flup(kick)
+[21.11.2026 18:27:56] SAYI takım=1 oyuncu=Zikrullah#2745 stat=two_pt_made x=369 y=-14 vy=5.23 skor=2-0 sonDokunuşlar=Zikrullah(vuruş)>Zikrullah(çarpışma)>Zikrullah(vuruş)
+[21.11.2026 18:28:31] SAYI takım=1 oyuncu=Zikrullah#2745 stat=two_pt_made x=207 y=-23 vy=3.39 skor=4-0 sonDokunuşlar=Zikrullah(çarpışma)>Zikrullah(vuruş)>Zikrullah(vuruş)
+[21.11.2026 18:29:04] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2745,2744]
+[21.11.2026 18:29:06] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[752,751]
+[21.11.2026 18:29:26] SAYI takım=1 oyuncu=Zikrullah#2745 stat=two_pt_made x=351 y=-15 vy=6.23 skor=2-0 sonDokunuşlar=Zikrullah(çarpışma)>Zikrullah(çarpışma)>Zikrullah(vuruş)
+[21.11.2026 18:29:55] SAYI takım=2 oyuncu=Zikrullah#2745 stat=two_pt_own_basket x=-86 y=-144 vy=5.83 skor=2-2 sonDokunuşlar=:D(çarpışma)>:D(vuruş)>Zikrullah(vuruş)
+[21.11.2026 18:30:18] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 18:31:00] SCORE team=2 player=cornix#751 stat=two_pt_own_basket x=-606 y=173 vy=-12.47 score=0-2 lastTouches=cornix(kick)>cornix(collision)>cornix(kick)
+[21.11.2026 18:31:01] SAYI takım=2 oyuncu=:D#2744 stat=two_pt_made x=-548 y=244 vy=-11.49 skor=2-4 sonDokunuşlar=:D(çarpışma)>:D(çarpışma)>:D(vuruş)
+[21.11.2026 18:31:07] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2744,2745]
+[21.11.2026 18:31:15] SAYI takım=2 oyuncu=ecrin#2746 stat=two_pt_made x=-12 y=43 vy=7.32 skor=0-2 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 18:32:05] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 18:32:41] SAYI takım=2 oyuncu=ecrin#2746 stat=three_pt_made x=426 y=-78 vy=5.29 skor=0-5 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[21.11.2026 18:32:55] SAYI takım=2 oyuncu=ecrin#2746 stat=two_pt_made x=-579 y=-311 vy=6.82 skor=0-7 sonDokunuşlar=ecrin(vuruş)>Zikrullah(vuruş)>ecrin(çarpışma)
+[21.11.2026 18:33:04] SAYI takım=2 oyuncu=:D#2744 stat=two_pt_own_basket x=-580 y=219 vy=-11.36 skor=0-9 sonDokunuşlar=ecrin(çarpışma)>:D(çarpışma)>:D(vuruş)
+[21.11.2026 18:33:10] MAÇ BİTTİ skor=0-9 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2746,2745,2744]
+[21.11.2026 18:33:55] SCORE team=2 player=flup#754 stat=two_pt_made x=-310 y=-67 vy=8.92 score=0-2 lastTouches=flup(collision)>flup(collision)>flup(kick)
+[21.11.2026 18:34:09] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[754,753]
+[21.11.2026 18:34:10] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 18:34:18] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 18:34:54] SCORE team=1 player=Chuvak#753 stat=three_pt_made x=-289 y=-51 vy=7.61 score=3-0 lastTouches=Chuvak(collision)>Chuvak(collision)>Chuvak(kick)
+[21.11.2026 18:36:12] MATCH FINISHED score=3-0 training=true winner=[undefined] loser=[undefined] eligible=[753,755,754]
+[21.11.2026 18:37:09] SCORE team=1 player=cornix#756 stat=two_pt_made x=35 y=15 vy=-9.24 score=2-0 lastTouches=cornix(kick)>flup(collision)>cornix(kick)
+[21.11.2026 18:37:41] SCORE team=2 player=flup#754 stat=three_pt_made x=108 y=-29 vy=7.11 score=2-3 lastTouches=cornix(kick)>flup(collision)>flup(kick)
+[21.11.2026 18:38:15] MATCH FINISHED score=2-3 training=true winner=[undefined] loser=[undefined] eligible=[754,756]
+[21.11.2026 18:40:13] SCORE team=1 player=flup#754 stat=three_pt_made x=-209 y=7 vy=5.66 score=3-0 lastTouches=cornix(collision)>cornix(kick)>flup(kick)
+[21.11.2026 18:40:18] MATCH FINISHED score=3-0 training=true winner=[undefined] loser=[undefined] eligible=[754,756]
+[21.11.2026 18:40:53] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 18:40:57] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 19:02:55] SAYI takım=1 oyuncu=ibrahima balde#2747 stat=two_pt_made x=451 y=139 vy=6.24 skor=2-0 sonDokunuşlar=ibrahima balde(çarpışma)>ibrahima balde(çarpışma)>ibrahima balde(vuruş)
+[21.11.2026 19:03:11] SAYI takım=1 oyuncu=ibrahima balde#2747 stat=three_pt_made x=-58 y=105 vy=5.09 skor=5-0 sonDokunuşlar=ibrahima balde(çarpışma)>ibrahima balde(çarpışma)>ibrahima balde(vuruş)
+[21.11.2026 19:04:03] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2747]
+[21.11.2026 19:04:48] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 19:05:22] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-559 y=-253 vy=5.89 skor=0-2 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)>Xero(çarpışma)
+[21.11.2026 19:06:06] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-541 y=-156 vy=3.93 skor=0-4 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)>Xero(çarpışma)
+[21.11.2026 19:06:15] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-556 y=-167 vy=2.04 skor=0-6 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)
+[21.11.2026 19:06:45] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-271 y=22 vy=7.37 skor=0-8 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:06:52] MAÇ BİTTİ skor=0-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2748]
+[21.11.2026 19:07:03] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-6 y=-94 vy=7.66 skor=0-2 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:07:13] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-404 y=76 vy=7.56 skor=0-4 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:07:35] SAYI takım=2 oyuncu=Xero#2748 stat=three_pt_made x=228 y=201 vy=5.85 skor=0-7 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:08:55] MAÇ BİTTİ skor=0-7 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2748]
+[21.11.2026 19:09:09] SAYI takım=1 oyuncu=Xero#2748 stat=two_pt_made x=492 y=-277 vy=3.32 skor=2-0 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(çarpışma)
+[21.11.2026 19:09:56] SAYI takım=1 oyuncu=Abdo#2749 stat=two_pt_own_basket x=512 y=-138 vy=3.70 skor=4-0 sonDokunuşlar=Xero(vuruş)>Xero(vuruş)>Abdo(çarpışma)
+[21.11.2026 19:09:56] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2748]
+[21.11.2026 19:10:13] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-615 y=121 vy=-13.04 skor=0-2 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:10:23] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-401 y=63 vy=1.89 skor=0-4 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:10:32] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-401 y=140 vy=5.85 skor=0-6 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:11:05] SAYI takım=2 oyuncu=Xero#2748 stat=two_pt_made x=-563 y=-163 vy=3.22 skor=0-8 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(çarpışma)
+[21.11.2026 19:11:23] SAYI takım=1 oyuncu=Xero#2748 stat=two_pt_own_basket x=281 y=30 vy=-7.76 skor=2-8 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[21.11.2026 19:11:28] MAÇ BİTTİ skor=2-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 19:24:59] SCORE team=2 player=lunchlycheese#757 stat=two_pt_own_basket x=-633 y=256 vy=-4.49 score=0-2 lastTouches=lunchlycheese(kick)>lunchlycheese(collision)>lunchlycheese(kick)
+[21.11.2026 19:25:51] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[757]
+[21.11.2026 19:28:04] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[757]
+[21.11.2026 19:28:04] SCORE team=2 player=lunchlycheese#757 stat=two_pt_own_basket x=-115 y=-44 vy=8.00 score=0-0 lastTouches=lunchlycheese(kick)>lunchlycheese(collision)>lunchlycheese(kick)
+[21.11.2026 19:30:53] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[757]
+[21.11.2026 19:30:53] SCORE team=1 player=lunchlycheese#757 stat=two_pt_own_basket x=570 y=252 vy=-7.83 score=0-0 lastTouches=lunchlycheese(collision)>lunchlycheese(collision)>lunchlycheese(kick)
+[21.11.2026 19:45:54] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 19:49:50] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[757]
+[21.11.2026 19:49:50] SCORE team=1 player=ballbout#759 stat=two_pt_made x=555 y=178 vy=7.81 score=0-0 lastTouches=ballbout(collision)>ballbout(collision)>ballbout(kick)
+[21.11.2026 19:50:10] SCORE team=1 player=ballbout#759 stat=two_pt_made x=553 y=-225 vy=5.26 score=2-0 lastTouches=ballbout(collision)>ballbout(kick)>ballbout(collision)
+[21.11.2026 19:50:35] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[757]
+[21.11.2026 19:56:14] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 19:57:24] SAYI takım=2 oyuncu=qresesoktumoldu#2751 stat=two_pt_own_basket x=-74 y=157 vy=7.04 skor=0-2 sonDokunuşlar=qresesoktumoldu(çarpışma)>qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 19:57:54] SAYI takım=1 oyuncu=Engoule konte#2752 stat=two_pt_own_basket x=481 y=71 vy=-12.28 skor=2-2 sonDokunuşlar=Engoule konte(çarpışma)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 19:58:23] SAYI takım=2 oyuncu=qresesoktumoldu#2751 stat=two_pt_own_basket x=-655 y=62 vy=-10.21 skor=2-4 sonDokunuşlar=qresesoktumoldu(çarpışma)>qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 19:58:30] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2752,2751]
+[21.11.2026 20:01:33] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2751,2752]
+[21.11.2026 20:01:33] SAYI takım=2 oyuncu=qresesoktumoldu#2751 stat=two_pt_made x=-567 y=127 vy=-10.92 skor=0-0 sonDokunuşlar=Engoule konte(vuruş)>qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 20:02:52] SAYI takım=1 oyuncu=qresesoktumoldu#2751 stat=three_pt_own_basket x=-272 y=-368 vy=8.92 skor=3-0 sonDokunuşlar=qresesoktumoldu(çarpışma)>qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 20:03:18] SAYI takım=1 oyuncu=Engoule konte#2752 stat=three_pt_made x=-438 y=-209 vy=6.60 skor=6-0 sonDokunuşlar=qresesoktumoldu(vuruş)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 20:03:36] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2752,2751]
+[21.11.2026 20:03:41] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 20:04:17] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 20:10:39] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[757]
+[21.11.2026 20:10:39] SCORE team=2 player=Harambe#761 stat=two_pt_own_basket x=-488 y=-487 vy=4.98 score=0-0 lastTouches=gaylord(kick)>Harambe(kick)>Harambe(collision)
+[21.11.2026 20:12:13] SCORE team=1 player=Harambe#761 stat=two_pt_made x=361 y=271 vy=-12.06 score=2-0 lastTouches=Harambe(collision)>Harambe(collision)>Harambe(kick)
+[21.11.2026 20:12:43] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[761,760]
+[21.11.2026 20:12:50] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 20:14:12] SCORE team=1 player=Harambe#761 stat=three_pt_made x=-286 y=87 vy=4.61 score=3-0 lastTouches=Harambe(collision)>Harambe(kick)>Harambe(kick)
+[21.11.2026 20:14:33] SCORE team=1 player=Harambe#761 stat=two_pt_made x=533 y=-140 vy=3.32 score=5-0 lastTouches=Harambe(collision)>Harambe(kick)>Harambe(collision)
+[21.11.2026 20:14:39] MATCH FINISHED score=5-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 20:23:32] SAYI takım=1 oyuncu=qresesoktumoldu#2753 stat=two_pt_made x=2 y=-30 vy=8.36 skor=2-0 sonDokunuşlar=qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 20:24:17] SAYI takım=2 oyuncu=qresesoktumoldu#2753 stat=two_pt_own_basket x=-458 y=71 vy=7.36 skor=2-2 sonDokunuşlar=qresesoktumoldu(çarpışma)>qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 20:24:48] SAYI takım=2 oyuncu=qresesoktumoldu#2753 stat=two_pt_own_basket x=-429 y=-206 vy=5.23 skor=2-4 sonDokunuşlar=qresesoktumoldu(vuruş)>qresesoktumoldu(çarpışma)>qresesoktumoldu(vuruş)
+[21.11.2026 20:25:25] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2753]
+[21.11.2026 20:25:30] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 20:44:15] SAYI takım=1 oyuncu=+#2754 stat=three_pt_made x=-7 y=-39 vy=7.16 skor=3-0 sonDokunuşlar=+(çarpışma)>+(çarpışma)>+(vuruş)
+[21.11.2026 20:44:57] SAYI takım=1 oyuncu=+#2754 stat=two_pt_made x=534 y=267 vy=6.25 skor=5-0 sonDokunuşlar=+(çarpışma)>+(çarpışma)>+(vuruş)
+[21.11.2026 20:44:58] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 21:48:26] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 21:48:26] SAYI takım=2 oyuncu=LAXTERS#2756 stat=two_pt_own_basket x=-242 y=241 vy=7.50 skor=0-0 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 21:48:42] SAYI takım=1 oyuncu=LAXTERS#2756 stat=two_pt_made x=259 y=-52 vy=7.21 skor=2-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 21:49:01] SAYI takım=1 oyuncu=LAXTERS#2756 stat=three_pt_made x=-474 y=104 vy=2.46 skor=5-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 21:50:09] SAYI takım=1 oyuncu=LAXTERS#2756 stat=three_pt_made x=-501 y=35 vy=4.34 skor=8-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 21:50:28] SAYI takım=2 oyuncu=LAXTERS#2756 stat=two_pt_own_basket x=-450 y=178 vy=1.82 skor=8-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[21.11.2026 21:50:30] MAÇ BİTTİ skor=8-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2756]
+[21.11.2026 21:54:17] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 22:01:42] SAYI takım=1 oyuncu=Kawa#2757 stat=two_pt_made x=626 y=98 vy=-11.36 skor=2-0 sonDokunuşlar=Kawa(vuruş)>Kawa(çarpışma)>Kawa(vuruş)
+[21.11.2026 22:02:24] SAYI takım=1 oyuncu=Kawa#2757 stat=three_pt_made x=-516 y=-75 vy=6.42 skor=5-0 sonDokunuşlar=Kawa(çarpışma)>Kawa(çarpışma)>Kawa(vuruş)
+[21.11.2026 22:02:59] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2757]
+[21.11.2026 22:05:17] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2758]
+[21.11.2026 22:05:17] SAYI takım=2 oyuncu=Harambe#2758 stat=two_pt_made x=-284 y=-319 vy=7.48 skor=0-0 sonDokunuşlar=Harambe(vuruş)>Harambe(vuruş)>Harambe(vuruş)
+[21.11.2026 22:06:43] SAYI takım=1 oyuncu=Ayran#2759 stat=three_pt_made x=-268 y=64 vy=-0.48 skor=3-0 sonDokunuşlar=Ayran(vuruş)>Ayran(çarpışma)>Ayran(vuruş)
+[21.11.2026 22:06:52] SAYI takım=2 oyuncu=Harambe#2758 stat=three_pt_made x=395 y=37 vy=2.14 skor=3-3 sonDokunuşlar=Harambe(çarpışma)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:07:54] MAÇ BİTTİ skor=3-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2758,2759]
+[21.11.2026 22:07:54] SAYI takım=2 oyuncu=Harambe#2758 stat=two_pt_made x=-497 y=166 vy=-11.61 skor=0-0 sonDokunuşlar=Harambe(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:09:35] SAYI takım=2 oyuncu=Harambe#2758 stat=three_pt_made x=327 y=-160 vy=8.41 skor=0-3 sonDokunuşlar=Ayran(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:09:52] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2758]
+[21.11.2026 22:10:09] SAYI takım=2 oyuncu=Harambe#2758 stat=two_pt_made x=-493 y=-18 vy=5.79 skor=0-2 sonDokunuşlar=Harambe(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:10:34] SAYI takım=2 oyuncu=Harambe#2758 stat=two_pt_made x=-332 y=-23 vy=8.18 skor=0-4 sonDokunuşlar=Harambe(çarpışma)>Harambe(vuruş)>Harambe(vuruş)
+[21.11.2026 22:10:43] SAYI takım=2 oyuncu=Harambe#2758 stat=two_pt_made x=-584 y=-376 vy=7.18 skor=0-6 sonDokunuşlar=Harambe(çarpışma)>Harambe(vuruş)>Harambe(çarpışma)
+[21.11.2026 22:11:28] SAYI takım=2 oyuncu=Harambe#2758 stat=two_pt_made x=-638 y=46 vy=-12.37 skor=0-8 sonDokunuşlar=Harambe(çarpışma)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:11:56] MAÇ BİTTİ skor=0-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2758]
+[21.11.2026 22:12:06] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 22:19:58] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2761,2760]
+[21.11.2026 22:19:58] SAYI takım=2 oyuncu=Harambe#2761 stat=three_pt_made x=309 y=-314 vy=4.55 skor=0-0 sonDokunuşlar=ᴅᴇᴍᴏ(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:21:24] SAYI takım=1 oyuncu=Harambe#2761 stat=two_pt_made x=324 y=199 vy=3.42 skor=2-0 sonDokunuşlar=ᴅᴇᴍᴏ(çarpışma)>ᴅᴇᴍᴏ(vuruş)>Harambe(vuruş)
+[21.11.2026 22:21:42] SAYI takım=1 oyuncu=ᴅᴇᴍᴏ#2760 stat=two_pt_own_basket x=553 y=-228 vy=5.48 skor=4-0 sonDokunuşlar=Harambe(çarpışma)>Harambe(vuruş)>ᴅᴇᴍᴏ(çarpışma)
+[21.11.2026 22:21:52] SAYI takım=2 oyuncu=ᴅᴇᴍᴏ#2760 stat=three_pt_made x=542 y=11 vy=5.23 skor=4-3 sonDokunuşlar=ᴅᴇᴍᴏ(çarpışma)>ᴅᴇᴍᴏ(vuruş)>ᴅᴇᴍᴏ(çarpışma)
+[21.11.2026 22:22:01] MAÇ BİTTİ skor=4-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2761,2760]
+[21.11.2026 22:22:15] SAYI takım=1 oyuncu=ᴅᴇᴍᴏ#2760 stat=three_pt_made x=-521 y=-237 vy=-3.22 skor=3-0 sonDokunuşlar=Harambe(vuruş)>ᴅᴇᴍᴏ(çarpışma)>ᴅᴇᴍᴏ(vuruş)
+[21.11.2026 22:23:02] SAYI takım=2 oyuncu=Harambe#2761 stat=three_pt_made x=351 y=-113 vy=7.83 skor=3-3 sonDokunuşlar=ᴅᴇᴍᴏ(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:24:16] MAÇ BİTTİ skor=3-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2761,2760]
+[21.11.2026 22:24:16] SAYI takım=2 oyuncu=Harambe#2761 stat=two_pt_made x=-528 y=232 vy=-8.79 skor=0-0 sonDokunuşlar=Harambe(çarpışma)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:26:35] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2761,2760]
+[21.11.2026 22:26:35] SAYI takım=2 oyuncu=Harambe#2761 stat=two_pt_made x=-297 y=-11 vy=-4.10 skor=0-0 sonDokunuşlar=ᴅᴇᴍᴏ(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:27:05] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 22:27:53] SAYI takım=2 oyuncu=Harambe#2761 stat=two_pt_made x=-265 y=-83 vy=6.49 skor=0-2 sonDokunuşlar=Harambe(vuruş)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:28:48] SAYI takım=2 oyuncu=Harambe#2761 stat=two_pt_made x=-575 y=-369 vy=7.89 skor=0-4 sonDokunuşlar=Harambe(çarpışma)>Harambe(vuruş)>Harambe(çarpışma)
+[21.11.2026 22:29:06] SAYI takım=2 oyuncu=Harambe#2761 stat=two_pt_made x=-542 y=111 vy=8.46 skor=0-6 sonDokunuşlar=Harambe(çarpışma)>Harambe(çarpışma)>Harambe(vuruş)
+[21.11.2026 22:29:09] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[2761]
+[21.11.2026 22:40:17] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 22:40:17] SCORE team=1 player=Cesc#763 stat=two_pt_made x=613 y=31 vy=-12.50 score=0-0 lastTouches=Cesc(collision)>Cesc(collision)>Cesc(kick)
+[21.11.2026 22:41:49] SCORE team=2 player=Cesc#763 stat=two_pt_made x=-568 y=-240 vy=5.19 score=0-2 lastTouches=Cesc(collision)>Cesc(collision)>Cesc(collision)
+[21.11.2026 22:42:21] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[763]
+[21.11.2026 22:43:02] SCORE team=2 player=Cesc#763 stat=two_pt_made x=-566 y=-157 vy=2.01 score=0-2 lastTouches=Cesc(collision)>Cesc(collision)>Cesc(collision)
+[21.11.2026 22:43:11] SCORE team=2 player=Cesc#763 stat=two_pt_made x=-400 y=31 vy=7.31 score=0-4 lastTouches=Cesc(kick)
+[21.11.2026 22:43:49] SCORE team=2 player=Cesc#763 stat=two_pt_made x=-554 y=-253 vy=2.09 score=0-6 lastTouches=Cesc(collision)>Cesc(kick)>Cesc(collision)
+[21.11.2026 22:44:24] MATCH FINISHED score=0-6 training=true winner=[undefined] loser=[undefined] eligible=[763]
+[21.11.2026 22:44:31] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 22:51:48] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 22:51:48] SCORE team=1 player= Zhang#765 stat=two_pt_made x=475 y=46 vy=7.23 score=0-0 lastTouches= Zhang(kick)> Zhang(collision)> Zhang(kick)
+[21.11.2026 22:55:30] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 22:59:00] SCORE team=2 player= Zhang#766 stat=two_pt_own_basket x=-540 y=18 vy=7.40 score=0-2 lastTouches= Zhang(kick)> Zhang(collision)> Zhang(kick)
+[21.11.2026 23:00:51] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[766]
+[21.11.2026 23:01:06] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 23:02:11] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 23:35:25] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[768]
+[21.11.2026 23:35:25] SCORE team=1 player=Martinho#768 stat=two_pt_made x=196 y=51 vy=6.82 score=0-0 lastTouches=Martinho(collision)>Martinho(kick)>Martinho(kick)
+[21.11.2026 23:36:07] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 23:36:07] SAYI takım=1 oyuncu=Engoule konte#2762 stat=two_pt_made x=552 y=243 vy=-10.74 skor=0-0 sonDokunuşlar=Engoule konte(çarpışma)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 23:37:07] SCORE team=1 player=Cesc#769 stat=two_pt_made x=26 y=44 vy=6.22 score=2-0 lastTouches=Martinho(collision)>Martinho(kick)>Cesc(kick)
+[21.11.2026 23:37:19] SAYI takım=2 oyuncu=Engoule konte#2762 stat=two_pt_made x=-579 y=176 vy=-12.04 skor=0-2 sonDokunuşlar=Engoule konte(çarpışma)>Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 23:37:27] SAYI takım=2 oyuncu=Engoule konte#2762 stat=two_pt_made x=-401 y=182 vy=-2.20 skor=0-4 sonDokunuşlar=Engoule konte(çarpışma)>Engoule konte(vuruş)
+[21.11.2026 23:37:29] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[768]
+[21.11.2026 23:37:53] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[21.11.2026 23:38:23] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 23:39:38] SCORE team=1 player=Cesc#769 stat=three_pt_made x=-508 y=-490 vy=5.34 score=3-0 lastTouches=Cesc(kick)>Cesc(collision)>Cesc(kick)
+[21.11.2026 23:40:26] MATCH FINISHED score=3-0 training=true winner=[undefined] loser=[undefined] eligible=[769]
+[21.11.2026 23:40:30] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[21.11.2026 23:46:18] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]

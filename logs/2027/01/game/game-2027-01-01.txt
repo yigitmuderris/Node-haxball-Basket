@@ -1,0 +1,829 @@
+[1.1.2027 00:57:28] SAYI takım=1 oyuncu=kanu#3108 stat=two_pt_made x=405 y=-56 vy=4.80 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 00:57:41] SAYI takım=1 oyuncu=kanu#3108 stat=two_pt_made x=557 y=225 vy=-9.63 skor=4-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 00:57:56] SAYI takım=1 oyuncu=kanu#3108 stat=two_pt_made x=653 y=174 vy=-4.12 skor=6-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 00:59:13] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3108]
+[1.1.2027 01:01:33] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3108,3109]
+[1.1.2027 01:01:33] SAYI takım=1 oyuncu=kanu#3108 stat=three_pt_made x=-280 y=0 vy=6.64 skor=0-0 sonDokunuşlar=sanatSAL(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 01:02:26] SAYI takım=1 oyuncu=sanatSAL#3109 stat=two_pt_made x=262 y=100 vy=7.26 skor=2-0 sonDokunuşlar=sanatSAL(çarpışma)>sanatSAL(çarpışma)>sanatSAL(vuruş)
+[1.1.2027 01:03:26] SAYI takım=2 oyuncu=kanu#3108 stat=three_pt_made x=442 y=-237 vy=8.53 skor=2-3 sonDokunuşlar=sanatSAL(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 01:03:36] MAÇ BİTTİ skor=2-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3108,3109]
+[1.1.2027 01:03:53] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 01:05:09] SAYI takım=1 oyuncu=kanu#3108 stat=two_pt_made x=556 y=-225 vy=4.80 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 01:05:50] SAYI takım=1 oyuncu=kanu#3108 stat=two_pt_made x=455 y=-465 vy=6.84 skor=4-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 01:05:57] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3108]
+[1.1.2027 01:07:05] SAYI takım=2 oyuncu=kanu#3108 stat=two_pt_made x=-599 y=186 vy=-10.83 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 01:07:43] SAYI takım=2 oyuncu=kanu#3108 stat=two_pt_made x=-594 y=256 vy=-2.28 skor=0-4 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 01:08:00] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3108]
+[1.1.2027 01:12:25] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3108]
+[1.1.2027 01:12:25] SAYI takım=2 oyuncu=kanu#3108 stat=two_pt_made x=-505 y=-227 vy=5.19 skor=0-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 01:37:11] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 02:24:41] SAYI takım=2 oyuncu=kanu#3111 stat=two_pt_own_basket x=-653 y=282 vy=-8.57 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 02:24:51] SAYI takım=1 oyuncu=kanu#3111 stat=three_pt_made x=-398 y=15 vy=-0.75 skor=3-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 02:25:18] SAYI takım=1 oyuncu=kanu#3111 stat=two_pt_made x=9 y=9 vy=6.83 skor=5-2 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 02:25:48] MAÇ BİTTİ skor=5-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3111,3112]
+[1.1.2027 02:28:24] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3111,3112]
+[1.1.2027 02:28:24] SAYI takım=2 oyuncu=                     >.<#3112 stat=two_pt_own_basket x=-369 y=-133 vy=8.46 skor=0-0 sonDokunuşlar=                     >.<(çarpışma)>                     >.<(çarpışma)>                     >.<(vuruş)
+[1.1.2027 02:29:55] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 02:30:36] SAYI takım=1 oyuncu=kanu#3111 stat=two_pt_made x=546 y=-346 vy=6.72 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(çarpışma)
+[1.1.2027 02:31:59] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3111]
+[1.1.2027 02:32:17] SAYI takım=1 oyuncu=Aang#3115 stat=three_pt_made x=-152 y=205 vy=5.99 skor=3-0 sonDokunuşlar=Aang(çarpışma)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:33:19] SAYI takım=1 oyuncu=kanu#3111 stat=two_pt_own_basket x=466 y=-105 vy=7.01 skor=5-0 sonDokunuşlar=Aang(vuruş)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 02:34:02] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3115,3111]
+[1.1.2027 02:38:59] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3115,3111]
+[1.1.2027 02:38:59] SAYI takım=1 oyuncu=Aang#3115 stat=two_pt_made x=542 y=92 vy=-12.97 skor=0-0 sonDokunuşlar=kanu(çarpışma)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:40:52] SAYI takım=1 oyuncu=desiba#3116 stat=three_pt_made x=-171 y=1 vy=1.76 skor=3-0 sonDokunuşlar=desiba(çarpışma)>desiba(çarpışma)>desiba(vuruş)
+[1.1.2027 02:41:02] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3115,3116,3111]
+[1.1.2027 02:41:23] SAYI takım=1 oyuncu=Aang#3115 stat=two_pt_made x=410 y=-125 vy=4.89 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>Aang(çarpışma)
+[1.1.2027 02:42:21] SAYI takım=2 oyuncu=desiba#3116 stat=two_pt_made x=-410 y=62 vy=3.49 skor=2-2 sonDokunuşlar=desiba(çarpışma)>desiba(vuruş)>desiba(vuruş)
+[1.1.2027 02:42:37] SAYI takım=1 oyuncu=Aang#3115 stat=two_pt_made x=182 y=37 vy=3.55 skor=4-2 sonDokunuşlar=kanu(vuruş)>kanu(vuruş)>Aang(çarpışma)
+[1.1.2027 02:43:05] MAÇ BİTTİ skor=4-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3115,3111,3116]
+[1.1.2027 02:43:16] SAYI takım=2 oyuncu=Aang#3115 stat=two_pt_own_basket x=-536 y=54 vy=-9.04 skor=0-2 sonDokunuşlar=Aang(vuruş)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:44:29] SAYI takım=2 oyuncu=desiba#3116 stat=two_pt_made x=-520 y=-188 vy=4.21 skor=0-4 sonDokunuşlar=Aang(vuruş)>desiba(çarpışma)>desiba(vuruş)
+[1.1.2027 02:44:54] SAYI takım=2 oyuncu=Aang#3115 stat=three_pt_own_basket x=327 y=163 vy=8.96 skor=0-7 sonDokunuşlar=kanu(vuruş)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:45:01] SAYI takım=2 oyuncu=Aang#3115 stat=two_pt_own_basket x=-528 y=227 vy=-3.98 skor=0-9 sonDokunuşlar=Aang(vuruş)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:45:08] MAÇ BİTTİ skor=0-9 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3116,3111,3115]
+[1.1.2027 02:46:24] SAYI takım=1 oyuncu=Aang#3115 stat=two_pt_made x=542 y=143 vy=-7.95 skor=2-0 sonDokunuşlar=kanu(vuruş)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:46:45] SAYI takım=1 oyuncu=kanu#3111 stat=two_pt_own_basket x=384 y=-427 vy=6.55 skor=4-0 sonDokunuşlar=desiba(çarpışma)>desiba(vuruş)>kanu(çarpışma)
+[1.1.2027 02:46:58] SAYI takım=1 oyuncu=Aang#3115 stat=two_pt_made x=384 y=-59 vy=-10.91 skor=6-0 sonDokunuşlar=Aang(vuruş)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:47:11] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3115,3116,3111]
+[1.1.2027 02:48:39] SAYI takım=2 oyuncu=Aang#3115 stat=three_pt_own_basket x=237 y=-488 vy=-5.02 skor=0-3 sonDokunuşlar=Aang(çarpışma)>Aang(çarpışma)>Aang(vuruş)
+[1.1.2027 02:49:14] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3111,3115,3116]
+[1.1.2027 02:52:11] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3116,3111]
+[1.1.2027 02:52:11] SAYI takım=2 oyuncu=desiba#3116 stat=three_pt_made x=226 y=11 vy=5.30 skor=0-0 sonDokunuşlar=desiba(çarpışma)>desiba(çarpışma)>desiba(vuruş)
+[1.1.2027 02:54:03] SAYI takım=1 oyuncu=kanu#3111 stat=two_pt_made x=16 y=247 vy=6.65 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 02:54:14] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3111,3116]
+[1.1.2027 02:54:24] SAYI takım=2 oyuncu=desiba#3116 stat=three_pt_made x=60 y=85 vy=7.05 skor=0-3 sonDokunuşlar=desiba(çarpışma)>desiba(çarpışma)>desiba(vuruş)
+[1.1.2027 02:54:39] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3116]
+[1.1.2027 02:54:57] SAYI takım=1 oyuncu=desiba#3116 stat=three_pt_made x=-398 y=-76 vy=7.78 skor=3-0 sonDokunuşlar=desiba(çarpışma)>desiba(çarpışma)>desiba(vuruş)
+[1.1.2027 02:56:03] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 03:10:32] SAYI takım=1 oyuncu=kanu#3117 stat=three_pt_made x=-352 y=-445 vy=9.42 skor=3-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 03:10:47] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3117]
+[1.1.2027 03:11:05] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_own_basket x=117 y=-381 vy=9.68 skor=2-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 03:11:51] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_own_basket x=568 y=-420 vy=7.40 skor=4-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 03:12:09] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_own_basket x=481 y=-370 vy=6.82 skor=6-0 sonDokunuşlar=kanu(vuruş)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 03:12:35] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_own_basket x=269 y=25 vy=7.24 skor=8-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 03:12:51] MAÇ BİTTİ skor=8-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3117]
+[1.1.2027 03:13:20] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=348 y=-175 vy=8.08 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 03:13:40] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=633 y=60 vy=-11.68 skor=4-0 sonDokunuşlar=kanu(vuruş)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 03:14:14] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=589 y=170 vy=-6.53 skor=6-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 03:14:31] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=329 y=-340 vy=9.02 skor=8-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 03:14:55] MAÇ BİTTİ skor=8-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3117]
+[1.1.2027 03:15:38] SAYI takım=2 oyuncu=kanu#3117 stat=two_pt_own_basket x=-341 y=228 vy=6.84 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 03:16:13] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=385 y=-99 vy=8.36 skor=2-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 03:16:22] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=506 y=-269 vy=5.87 skor=4-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 03:16:58] MAÇ BİTTİ skor=4-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3117]
+[1.1.2027 03:18:02] SAYI takım=2 oyuncu=kanu#3117 stat=two_pt_made x=-463 y=-33 vy=7.03 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 03:19:02] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3117]
+[1.1.2027 03:21:03] SAYI takım=1 oyuncu=kanu#3117 stat=two_pt_made x=323 y=-63 vy=8.22 skor=2-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 03:21:05] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3117]
+[1.1.2027 04:37:24] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 04:37:24] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=249 y=154 vy=6.61 skor=0-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:37:52] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=46 y=45 vy=8.24 skor=2-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:39:03] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=301 y=75 vy=6.55 skor=4-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:39:12] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=400 y=38 vy=7.26 skor=6-0 sonDokunuşlar=kanu(vuruş)
+[1.1.2027 04:39:23] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=575 y=-413 vy=7.44 skor=8-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(çarpışma)
+[1.1.2027 04:39:28] MAÇ BİTTİ skor=8-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 04:40:06] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=27 y=-281 vy=8.13 skor=2-0 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:41:31] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 04:43:13] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=548 y=-112 vy=3.17 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 04:43:22] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=400 y=53 vy=2.20 skor=4-0 sonDokunuşlar=kanu(vuruş)
+[1.1.2027 04:43:30] SAYI takım=2 oyuncu=kanu#3118 stat=three_pt_own_basket x=397 y=63 vy=5.32 skor=4-3 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:43:35] MAÇ BİTTİ skor=4-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 04:49:53] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 04:49:53] SAYI takım=1 oyuncu=asfas#3119 stat=two_pt_made x=535 y=78 vy=6.44 skor=0-0 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>asfas(vuruş)
+[1.1.2027 04:50:40] SAYI takım=2 oyuncu=kanu#3118 stat=three_pt_made x=117 y=240 vy=-6.71 skor=0-3 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:51:07] SAYI takım=1 oyuncu=asfas#3119 stat=two_pt_made x=541 y=274 vy=-6.86 skor=2-3 sonDokunuşlar=asfas(çarpışma)>asfas(çarpışma)>asfas(vuruş)
+[1.1.2027 04:51:22] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_own_basket x=177 y=8 vy=7.82 skor=4-3 sonDokunuşlar=asfas(çarpışma)>asfas(çarpışma)>kanu(vuruş)
+[1.1.2027 04:51:56] MAÇ BİTTİ skor=4-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3119,3118]
+[1.1.2027 04:53:04] SAYI takım=2 oyuncu=asfas#3119 stat=two_pt_made x=-48 y=21 vy=7.15 skor=0-2 sonDokunuşlar=asfas(çarpışma)>asfas(vuruş)>asfas(vuruş)
+[1.1.2027 04:53:48] SAYI takım=1 oyuncu=kanu#3118 stat=three_pt_made x=-283 y=-69 vy=6.25 skor=3-2 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 04:53:59] MAÇ BİTTİ skor=3-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118,3119]
+[1.1.2027 04:54:35] SAYI takım=2 oyuncu=asfas#3119 stat=three_pt_own_basket x=50 y=-41 vy=9.08 skor=0-3 sonDokunuşlar=kanu(vuruş)>kanu(vuruş)>asfas(vuruş)
+[1.1.2027 04:55:05] SAYI takım=2 oyuncu=kanu#3118 stat=two_pt_made x=-557 y=10 vy=6.76 skor=0-5 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 04:55:17] MAÇ BİTTİ skor=0-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 04:55:36] SAYI takım=1 oyuncu=kanu#3118 stat=two_pt_made x=366 y=-239 vy=3.88 skor=2-0 sonDokunuşlar=kanu(vuruş)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 04:57:21] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 04:57:44] SAYI takım=2 oyuncu=kanu#3118 stat=two_pt_made x=-525 y=-172 vy=2.09 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 04:59:14] SAYI takım=2 oyuncu=kanu#3118 stat=two_pt_made x=-92 y=-247 vy=5.60 skor=0-4 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(vuruş)
+[1.1.2027 04:59:24] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3118]
+[1.1.2027 05:01:56] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 05:05:07] SAYI takım=1 oyuncu=kanu#3120 stat=two_pt_made x=426 y=-474 vy=7.63 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 05:05:26] SAYI takım=1 oyuncu=kanu#3120 stat=two_pt_made x=497 y=-493 vy=4.61 skor=4-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 05:06:01] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3120]
+[1.1.2027 05:07:26] SAYI takım=2 oyuncu=kanu#3120 stat=two_pt_made x=-572 y=56 vy=1.98 skor=0-2 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 05:07:34] SAYI takım=2 oyuncu=kanu#3120 stat=two_pt_made x=-400 y=83 vy=6.19 skor=0-4 sonDokunuşlar=kanu(vuruş)
+[1.1.2027 05:07:51] SAYI takım=2 oyuncu=kanu#3120 stat=two_pt_made x=-570 y=128 vy=-8.16 skor=0-6 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 05:08:05] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3120]
+[1.1.2027 05:08:40] SAYI takım=2 oyuncu=kanu#3120 stat=two_pt_own_basket x=-548 y=-197 vy=5.49 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 05:09:17] SAYI takım=1 oyuncu=kanu#3120 stat=two_pt_made x=534 y=-314 vy=6.19 skor=2-2 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 05:09:25] SAYI takım=1 oyuncu=kanu#3120 stat=two_pt_made x=400 y=33 vy=7.52 skor=4-2 sonDokunuşlar=kanu(vuruş)
+[1.1.2027 05:09:42] MAÇ BİTTİ skor=4-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 08:52:19] SAYI takım=2 oyuncu=BBQman#3121 stat=two_pt_own_basket x=-566 y=-251 vy=5.85 skor=0-2 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(çarpışma)
+[1.1.2027 08:52:35] SAYI takım=2 oyuncu=BBQman#3121 stat=three_pt_own_basket x=80 y=105 vy=6.24 skor=0-5 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(vuruş)
+[1.1.2027 08:52:43] SAYI takım=2 oyuncu=BBQman#3121 stat=two_pt_own_basket x=-400 y=67 vy=4.89 skor=0-7 sonDokunuşlar=BBQman(vuruş)
+[1.1.2027 08:52:52] SAYI takım=2 oyuncu=BBQman#3121 stat=two_pt_own_basket x=-400 y=67 vy=6.53 skor=0-9 sonDokunuşlar=BBQman(vuruş)
+[1.1.2027 08:53:01] SAYI takım=2 oyuncu=BBQman#3121 stat=two_pt_own_basket x=-557 y=-175 vy=4.33 skor=0-11 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(çarpışma)
+[1.1.2027 08:53:15] SAYI takım=2 oyuncu=BBQman#3121 stat=two_pt_own_basket x=-482 y=-273 vy=5.55 skor=0-13 sonDokunuşlar=BBQman(vuruş)>BBQman(vuruş)>BBQman(çarpışma)
+[1.1.2027 08:54:05] MAÇ BİTTİ skor=0-13 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3121]
+[1.1.2027 08:54:51] SAYI takım=2 oyuncu=BBQman#3121 stat=three_pt_made x=181 y=-290 vy=2.99 skor=0-3 sonDokunuşlar=BBQman(vuruş)>BBQman(vuruş)>BBQman(vuruş)
+[1.1.2027 08:55:13] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 09:17:42] SAYI takım=2 oyuncu=Hands Issue#3122 stat=two_pt_own_basket x=-313 y=-212 vy=2.71 skor=0-2 sonDokunuşlar=Hands Issue(vuruş)>Hands Issue(vuruş)>Hands Issue(vuruş)
+[1.1.2027 09:18:37] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3122]
+[1.1.2027 10:02:22] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 10:02:22] SAYI takım=1 oyuncu=FORDES#3123 stat=two_pt_made x=161 y=76 vy=5.07 skor=0-0 sonDokunuşlar=FORDES(çarpışma)>FORDES(vuruş)>FORDES(vuruş)
+[1.1.2027 10:02:27] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 10:07:56] SAYI takım=1 oyuncu=InvictaTR#3124 stat=three_pt_made x=-274 y=205 vy=3.78 skor=3-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 10:09:43] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3124]
+[1.1.2027 10:10:13] SAYI takım=2 oyuncu=InvictaTR#3124 stat=two_pt_made x=-542 y=116 vy=-3.19 skor=0-2 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>InvictaTR(vuruş)
+[1.1.2027 10:10:52] SAYI takım=2 oyuncu=InvictaTR#3124 stat=two_pt_made x=-650 y=232 vy=-6.92 skor=0-4 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 10:11:18] SAYI takım=2 oyuncu=InvictaTR#3124 stat=two_pt_made x=-272 y=-11 vy=8.33 skor=0-6 sonDokunuşlar=InvictaTR(vuruş)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 10:11:36] SAYI takım=2 oyuncu=InvictaTR#3124 stat=two_pt_made x=-397 y=189 vy=6.34 skor=0-8 sonDokunuşlar=InvictaTR(vuruş)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 10:11:46] MAÇ BİTTİ skor=0-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3124]
+[1.1.2027 10:13:54] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3124]
+[1.1.2027 10:13:54] SAYI takım=1 oyuncu=InvictaTR#3124 stat=three_pt_made x=-146 y=-76 vy=2.14 skor=0-0 sonDokunuşlar=InvictaTR(vuruş)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 10:14:13] SAYI takım=1 oyuncu=InvictaTR#3124 stat=two_pt_made x=533 y=-224 vy=4.96 skor=2-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(çarpışma)
+[1.1.2027 10:15:58] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3124]
+[1.1.2027 10:16:01] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 10:47:06] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 12:00:47] SAYI takım=1 oyuncu=AeroLeX#3126 stat=two_pt_made x=55 y=138 vy=7.10 skor=2-0 sonDokunuşlar=AeroLeX(vuruş)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 12:01:19] SAYI takım=1 oyuncu=AeroLeX#3126 stat=two_pt_made x=592 y=89 vy=-9.07 skor=4-0 sonDokunuşlar=AeroLeX(vuruş)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 12:01:41] SAYI takım=1 oyuncu=AeroLeX#3126 stat=two_pt_made x=639 y=85 vy=-12.52 skor=6-0 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 12:02:08] SAYI takım=1 oyuncu=AeroLeX#3126 stat=two_pt_made x=612 y=100 vy=-12.00 skor=8-0 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 12:02:38] MAÇ BİTTİ skor=8-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3126]
+[1.1.2027 12:03:22] SAYI takım=2 oyuncu=AeroLeX#3126 stat=two_pt_made x=-553 y=45 vy=7.54 skor=0-2 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 12:03:38] SAYI takım=2 oyuncu=AeroLeX#3126 stat=two_pt_made x=-407 y=37 vy=6.57 skor=0-4 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(vuruş)>AeroLeX(vuruş)
+[1.1.2027 12:03:47] SAYI takım=2 oyuncu=AeroLeX#3126 stat=two_pt_made x=-400 y=28 vy=7.63 skor=0-6 sonDokunuşlar=AeroLeX(vuruş)
+[1.1.2027 12:04:41] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3126]
+[1.1.2027 12:05:26] SAYI takım=2 oyuncu=mina#3127 stat=two_pt_made x=-519 y=-207 vy=4.52 skor=0-2 sonDokunuşlar=mina(çarpışma)>mina(çarpışma)>mina(çarpışma)
+[1.1.2027 12:06:44] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3127,3126]
+[1.1.2027 12:07:59] SAYI takım=2 oyuncu=FORDES#3128 stat=two_pt_made x=-564 y=-461 vy=7.63 skor=0-2 sonDokunuşlar=FORDES(çarpışma)>FORDES(çarpışma)>FORDES(çarpışma)
+[1.1.2027 12:08:26] SAYI takım=1 oyuncu=AeroLeX#3126 stat=two_pt_made x=599 y=109 vy=-11.18 skor=2-2 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 12:09:14] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3128,3126]
+[1.1.2027 12:09:14] SAYI takım=2 oyuncu=FORDES#3128 stat=two_pt_made x=-313 y=-337 vy=3.05 skor=0-0 sonDokunuşlar=FORDES(çarpışma)>FORDES(çarpışma)>FORDES(vuruş)
+[1.1.2027 12:09:17] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 12:17:21] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 12:17:54] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 12:38:02] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=541 y=56 vy=4.37 skor=2-0 sonDokunuşlar=CR7(vuruş)>CR7(vuruş)>CR7(vuruş)
+[1.1.2027 12:38:18] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=262 y=39 vy=6.46 skor=4-0 sonDokunuşlar=CR7(vuruş)>CR7(vuruş)>CR7(vuruş)
+[1.1.2027 12:38:28] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=400 y=113 vy=5.13 skor=6-0 sonDokunuşlar=CR7(vuruş)
+[1.1.2027 12:38:37] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=458 y=-376 vy=6.91 skor=8-0 sonDokunuşlar=CR7(vuruş)>CR7(vuruş)>CR7(çarpışma)
+[1.1.2027 12:38:46] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=600 y=140 vy=-12.57 skor=10-0 sonDokunuşlar=CR7(vuruş)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:38:54] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=400 y=125 vy=4.75 skor=12-0 sonDokunuşlar=CR7(vuruş)
+[1.1.2027 12:39:07] MAÇ BİTTİ skor=12-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3131]
+[1.1.2027 12:39:51] SAYI takım=2 oyuncu=CR7#3131 stat=two_pt_made x=-538 y=121 vy=5.37 skor=0-2 sonDokunuşlar=CR7(vuruş)>CR7(vuruş)>CR7(vuruş)
+[1.1.2027 12:40:00] SAYI takım=2 oyuncu=CR7#3131 stat=two_pt_made x=-400 y=26 vy=1.92 skor=0-4 sonDokunuşlar=CR7(vuruş)>CR7(vuruş)
+[1.1.2027 12:40:17] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=307 y=-79 vy=7.11 skor=0-7 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:40:25] SAYI takım=2 oyuncu=CR7#3131 stat=two_pt_made x=-400 y=34 vy=7.45 skor=0-9 sonDokunuşlar=CR7(vuruş)>CR7(vuruş)
+[1.1.2027 12:41:08] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=108 y=146 vy=6.58 skor=0-12 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:41:11] MAÇ BİTTİ skor=0-12 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3131]
+[1.1.2027 12:41:53] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=413 y=183 vy=6.92 skor=2-0 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:42:16] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_made x=500 y=9 vy=6.97 skor=4-0 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:43:14] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3131]
+[1.1.2027 12:44:14] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=379 y=-15 vy=1.82 skor=0-3 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>CR7(vuruş)
+[1.1.2027 12:44:56] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=251 y=-211 vy=6.91 skor=0-6 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:45:04] SAYI takım=1 oyuncu=InvictaTR#3132 stat=three_pt_made x=-397 y=1 vy=1.86 skor=3-6 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 12:45:04] SCORE team=1 player=v#226 stat=two_pt_made x=570 y=216 vy=-9.50 score=2-0 lastTouches=v(collision)>v(collision)>v(kick)
+[1.1.2027 12:45:18] MAÇ BİTTİ skor=3-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3131,3132]
+[1.1.2027 12:45:36] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 12:45:50] SAYI takım=2 oyuncu=CR7#3131 stat=two_pt_made x=-15 y=236 vy=2.23 skor=0-2 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:46:53] SAYI takım=1 oyuncu=CR7#3131 stat=two_pt_own_basket x=517 y=119 vy=-6.53 skor=2-2 sonDokunuşlar=LosTurcos(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:47:05] MAÇ BİTTİ skor=2-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 12:47:22] SAYI takım=1 oyuncu=AlpD#3134 stat=three_pt_made x=-447 y=-425 vy=3.80 skor=3-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(vuruş)
+[1.1.2027 12:47:33] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=378 y=9 vy=6.50 skor=3-3 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:47:41] SAYI takım=2 oyuncu=AlpD#3134 stat=two_pt_own_basket x=-605 y=-425 vy=6.82 skor=3-5 sonDokunuşlar=CR7(vuruş)>AlpD(vuruş)>AlpD(çarpışma)
+[1.1.2027 12:49:08] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=452 y=34 vy=4.72 skor=3-8 sonDokunuşlar=AlpD(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:49:09] MAÇ BİTTİ skor=3-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3131,3134]
+[1.1.2027 12:51:48] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3134,3131]
+[1.1.2027 12:51:48] SAYI takım=1 oyuncu=AlpD#3134 stat=two_pt_made x=468 y=-419 vy=7.20 skor=0-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(çarpışma)>AlpD(çarpışma)
+[1.1.2027 12:52:11] SAYI takım=2 oyuncu=CR7#3131 stat=three_pt_made x=453 y=-118 vy=6.03 skor=0-3 sonDokunuşlar=CR7(çarpışma)>CR7(çarpışma)>CR7(vuruş)
+[1.1.2027 12:53:51] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3131,3135,3134]
+[1.1.2027 12:56:41] MAÇ BİTTİ skor=3-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3136,3131,3137,3135,3134]
+[1.1.2027 12:56:41] SAYI takım=1 oyuncu=EdersonunSağEli#3136 stat=three_pt_made x=-506 y=-211 vy=6.74 skor=0-0 sonDokunuşlar=AlpD(vuruş)>EdersonunSağEli(çarpışma)>EdersonunSağEli(vuruş)
+[1.1.2027 12:56:41] ELO kullanıcı=151 1070->1087 (+17)
+[1.1.2027 12:56:41] ELO kullanıcı=7288 1000->1017 (+17)
+[1.1.2027 12:56:41] ELO kullanıcı=316 939->949 (+10)
+[1.1.2027 12:56:41] ELO kullanıcı=7289 1000->977 (-23)
+[1.1.2027 12:56:41] ELO kullanıcı=1313 1094->1080 (-14)
+[1.1.2027 13:00:34] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3134,3137,3131]
+[1.1.2027 13:00:34] SAYI takım=1 oyuncu=AlpD#3134 stat=two_pt_made x=494 y=-262 vy=5.55 skor=0-0 sonDokunuşlar=AlpD(çarpışma)>AlpD(vuruş)>AlpD(çarpışma)
+[1.1.2027 13:00:34] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 13:02:30] SAYI takım=1 oyuncu=xXx#3137 stat=two_pt_made x=578 y=94 vy=-9.16 skor=2-0 sonDokunuşlar=AlpD(çarpışma)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 13:02:37] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3137,3131,3134]
+[1.1.2027 13:03:39] SAYI takım=1 oyuncu=xXx#3137 stat=two_pt_made x=547 y=-236 vy=5.20 skor=2-0 sonDokunuşlar=xXx(çarpışma)>xXx(vuruş)>xXx(çarpışma)
+[1.1.2027 13:04:40] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3137,3134]
+[1.1.2027 13:05:41] SAYI takım=1 oyuncu=xXx#3137 stat=two_pt_made x=453 y=258 vy=-9.30 skor=2-0 sonDokunuşlar=AlpD(vuruş)>xXx(vuruş)>xXx(vuruş)
+[1.1.2027 13:06:43] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3137,3134]
+[1.1.2027 13:06:50] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 13:07:36] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 13:18:04] SAYI takım=1 oyuncu=imissher#3140 stat=two_pt_made x=267 y=133 vy=7.24 skor=2-0 sonDokunuşlar=imissher(çarpışma)>imissher(çarpışma)>imissher(vuruş)
+[1.1.2027 13:19:18] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3140]
+[1.1.2027 13:19:58] SAYI takım=1 oyuncu=imissher#3140 stat=two_pt_made x=553 y=-15 vy=5.40 skor=2-0 sonDokunuşlar=imissher(vuruş)>imissher(vuruş)>imissher(vuruş)
+[1.1.2027 13:20:30] SAYI takım=1 oyuncu=imissher#3140 stat=two_pt_made x=120 y=-137 vy=3.00 skor=4-0 sonDokunuşlar=imissher(vuruş)>imissher(vuruş)>imissher(vuruş)
+[1.1.2027 13:21:17] SAYI takım=1 oyuncu=imissher#3140 stat=two_pt_made x=146 y=-77 vy=6.63 skor=6-0 sonDokunuşlar=imissher(çarpışma)>imissher(çarpışma)>imissher(vuruş)
+[1.1.2027 13:21:22] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3140]
+[1.1.2027 13:26:50] SCORE team=2 player=Sui #228 stat=three_pt_made x=166 y=32 vy=5.96 score=0-3 lastTouches=Sui (kick)>Sui (collision)>Sui (kick)
+[1.1.2027 13:27:22] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[228,227]
+[1.1.2027 13:27:40] SCORE team=2 player=Sui #228 stat=two_pt_made x=-617 y=87 vy=-10.88 score=0-2 lastTouches=Sui (collision)>Sui (collision)>Sui (kick)
+[1.1.2027 13:28:11] SCORE team=2 player=persub#229 stat=two_pt_own_basket x=-624 y=25 vy=-20.16 score=0-4 lastTouches=Sui (collision)>Sui (kick)>persub(kick)
+[1.1.2027 13:29:25] MATCH FINISHED score=0-4 training=true winner=[undefined] loser=[undefined] eligible=[228,227,229]
+[1.1.2027 13:30:46] SCORE team=1 player=Sui #228 stat=two_pt_made x=516 y=223 vy=-9.02 score=2-0 lastTouches=Sui (kick)>Sui (collision)>Sui (kick)
+[1.1.2027 13:31:28] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[228,229]
+[1.1.2027 13:32:15] SCORE team=1 player=Sui #228 stat=three_pt_made x=-48 y=212 vy=4.91 score=3-0 lastTouches=Sui (collision)>Sui (collision)>Sui (kick)
+[1.1.2027 13:32:39] SCORE team=1 player=Sui #228 stat=three_pt_made x=-440 y=-290 vy=6.38 score=6-0 lastTouches=Sui (collision)>Sui (collision)>Sui (kick)
+[1.1.2027 13:32:48] SCORE team=2 player=persub#229 stat=three_pt_made x=334 y=-349 vy=5.41 score=6-3 lastTouches=persub(kick)>persub(kick)
+[1.1.2027 13:33:01] SCORE team=1 player=persub#229 stat=two_pt_own_basket x=511 y=152 vy=-7.34 score=8-3 lastTouches=persub(collision)>persub(collision)>persub(kick)
+[1.1.2027 13:33:08] MATCH FINISHED score=8-3 training=true winner=[undefined] loser=[undefined] eligible=[229]
+[1.1.2027 13:34:38] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 13:34:38] SAYI takım=2 oyuncu=arvat edici arnold#3141 stat=two_pt_own_basket x=-650 y=198 vy=-11.41 skor=0-0 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)
+[1.1.2027 13:34:39] SCORE team=2 player=persub#229 stat=two_pt_own_basket x=-266 y=74 vy=7.77 score=0-2 lastTouches=persub(collision)>persub(collision)>persub(kick)
+[1.1.2027 13:35:09] SCORE team=2 player=persub#229 stat=two_pt_own_basket x=-494 y=-101 vy=6.13 score=0-4 lastTouches=persub(kick)>persub(kick)>persub(kick)
+[1.1.2027 13:35:11] MATCH FINISHED score=0-4 training=true winner=[undefined] loser=[undefined] eligible=[229]
+[1.1.2027 13:35:43] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 13:36:59] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3141]
+[1.1.2027 13:36:59] SAYI takım=2 oyuncu=arvat edici arnold#3141 stat=two_pt_own_basket x=-625 y=113 vy=-12.44 skor=0-0 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)
+[1.1.2027 13:37:12] SAYI takım=2 oyuncu=arvat edici arnold#3141 stat=three_pt_own_basket x=23 y=-260 vy=6.98 skor=0-3 sonDokunuşlar=arvat edici arnold(vuruş)>arvat edici arnold(vuruş)
+[1.1.2027 13:37:21] SAYI takım=2 oyuncu=arvat edici arnold#3141 stat=two_pt_own_basket x=-444 y=-357 vy=2.64 skor=0-5 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)>arvat edici arnold(çarpışma)
+[1.1.2027 13:37:34] SAYI takım=2 oyuncu=arvat edici arnold#3141 stat=two_pt_own_basket x=-519 y=-279 vy=6.21 skor=0-7 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)>arvat edici arnold(çarpışma)
+[1.1.2027 13:39:03] MAÇ BİTTİ skor=0-7 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3141]
+[1.1.2027 13:39:49] SAYI takım=2 oyuncu=arvat edici arnold#3141 stat=two_pt_made x=-627 y=262 vy=-9.83 skor=0-2 sonDokunuşlar=arvat edici arnold(çarpışma)>Bemeka(vuruş)>arvat edici arnold(vuruş)
+[1.1.2027 13:40:57] SAYI takım=1 oyuncu=Bemeka#3142 stat=three_pt_made x=-288 y=-110 vy=3.20 skor=3-2 sonDokunuşlar=arvat edici arnold(vuruş)>Bemeka(çarpışma)>Bemeka(vuruş)
+[1.1.2027 13:41:06] MAÇ BİTTİ skor=3-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3142,3141,3143]
+[1.1.2027 13:43:21] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3141,3142,3143]
+[1.1.2027 13:43:21] SAYI takım=2 oyuncu=ruh_hastasımessici#3143 stat=three_pt_own_basket x=481 y=-123 vy=4.07 skor=0-0 sonDokunuşlar=Bemeka(vuruş)>ruh_hastasımessici(çarpışma)>ruh_hastasımessici(vuruş)
+[1.1.2027 13:44:03] SAYI takım=1 oyuncu=BBQman#3144 stat=two_pt_made x=565 y=-207 vy=5.28 skor=2-0 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(çarpışma)
+[1.1.2027 13:45:25] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3142,3144,3143]
+[1.1.2027 13:45:39] SAYI takım=2 oyuncu=Bemeka#3142 stat=two_pt_own_basket x=-572 y=-230 vy=5.83 skor=0-2 sonDokunuşlar=Bemeka(çarpışma)>Bemeka(vuruş)>Bemeka(çarpışma)
+[1.1.2027 13:45:53] SAYI takım=1 oyuncu=Bemeka#3142 stat=two_pt_made x=538 y=-305 vy=6.38 skor=2-2 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)>Bemeka(çarpışma)
+[1.1.2027 13:46:21] SAYI takım=1 oyuncu=BBQman#3144 stat=two_pt_made x=560 y=-376 vy=6.30 skor=4-2 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(çarpışma)
+[1.1.2027 13:47:23] SAYI takım=1 oyuncu=BBQman#3144 stat=two_pt_made x=33 y=-121 vy=7.43 skor=6-2 sonDokunuşlar=ruh_hastasımessici(vuruş)>BBQman(çarpışma)>BBQman(vuruş)
+[1.1.2027 13:47:28] MAÇ BİTTİ skor=6-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3142,3144,3143,3145]
+[1.1.2027 13:47:28] ELO kullanıcı=7293 1000->1009 (+9)
+[1.1.2027 13:47:28] ELO kullanıcı=7294 1000->1014 (+14)
+[1.1.2027 13:47:28] ELO kullanıcı=5036 996->984 (-12)
+[1.1.2027 13:47:28] ELO kullanıcı=1116 692->685 (-7)
+[1.1.2027 13:47:50] SAYI takım=1 oyuncu=BBQman#3144 stat=two_pt_made x=562 y=-363 vy=5.59 skor=2-0 sonDokunuşlar=BBQman(vuruş)>BBQman(vuruş)>BBQman(çarpışma)
+[1.1.2027 13:49:31] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3142,3144]
+[1.1.2027 13:49:31] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 13:49:56] SAYI takım=1 oyuncu=BBQman#3144 stat=three_pt_made x=-71 y=137 vy=4.38 skor=3-0 sonDokunuşlar=BBQman(çarpışma)>BBQman(vuruş)>BBQman(vuruş)
+[1.1.2027 13:50:51] SAYI takım=1 oyuncu=BBQman#3144 stat=two_pt_made x=570 y=-226 vy=5.58 skor=5-0 sonDokunuşlar=Bemeka(vuruş)>BBQman(vuruş)>BBQman(çarpışma)
+[1.1.2027 13:51:07] SAYI takım=1 oyuncu=BBQman#3144 stat=three_pt_made x=-286 y=-91 vy=4.75 skor=8-0 sonDokunuşlar=BBQman(vuruş)>BBQman(çarpışma)>BBQman(vuruş)
+[1.1.2027 13:51:34] MAÇ BİTTİ skor=8-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3144,3142]
+[1.1.2027 13:52:48] SAYI takım=1 oyuncu=BBQman#3144 stat=three_pt_made x=-494 y=-250 vy=4.04 skor=3-0 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(vuruş)
+[1.1.2027 13:53:37] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3144,3142]
+[1.1.2027 13:54:17] SAYI takım=2 oyuncu=Bemeka#3142 stat=three_pt_made x=190 y=66 vy=5.86 skor=0-3 sonDokunuşlar=Bemeka(çarpışma)>Bemeka(çarpışma)>Bemeka(vuruş)
+[1.1.2027 13:55:40] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3142,3144]
+[1.1.2027 13:56:01] SAYI takım=2 oyuncu=Bemeka#3142 stat=three_pt_made x=439 y=-234 vy=7.32 skor=0-3 sonDokunuşlar=Bemeka(çarpışma)>Bemeka(çarpışma)>Bemeka(vuruş)
+[1.1.2027 13:56:24] SAYI takım=2 oyuncu=Bemeka#3142 stat=three_pt_made x=412 y=37 vy=5.60 skor=0-6 sonDokunuşlar=Bemeka(çarpışma)>Bemeka(çarpışma)>Bemeka(vuruş)
+[1.1.2027 13:57:43] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3142,3144,3147]
+[1.1.2027 14:01:53] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3144,3147]
+[1.1.2027 14:01:53] SAYI takım=1 oyuncu=BBQman#3144 stat=two_pt_made x=444 y=148 vy=-5.35 skor=0-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(vuruş)>BBQman(vuruş)
+[1.1.2027 14:02:43] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_made x=367 y=-260 vy=8.87 skor=0-3 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:03:12] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_own_basket x=-569 y=276 vy=5.52 skor=3-3 sonDokunuşlar=BBQman(çarpışma)>BBQman(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:06:26] MAÇ BİTTİ skor=3-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3144]
+[1.1.2027 14:06:26] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_made x=343 y=-388 vy=8.04 skor=0-0 sonDokunuşlar=IV. Murad(vuruş)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:06:31] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 14:09:10] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147]
+[1.1.2027 14:09:10] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=534 y=-266 vy=5.79 skor=0-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(çarpışma)
+[1.1.2027 14:10:20] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_made x=438 y=-361 vy=4.19 skor=0-3 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:11:14] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:11:44] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=331 y=108 vy=-9.69 skor=2-0 sonDokunuşlar=Freq(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:12:05] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=537 y=-202 vy=4.48 skor=4-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(çarpışma)
+[1.1.2027 14:12:18] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-635 y=66 vy=-12.58 skor=4-2 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:12:26] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-417 y=-45 vy=6.37 skor=7-2 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:12:55] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-49 y=13 vy=8.47 skor=10-2 sonDokunuşlar=IV. Murad(vuruş)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:13:17] MAÇ BİTTİ skor=10-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:14:39] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_own_basket x=399 y=-396 vy=5.13 skor=0-3 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:15:20] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:15:44] SAYI takım=2 oyuncu=Freq#3150 stat=three_pt_made x=186 y=-305 vy=7.56 skor=0-3 sonDokunuşlar=IV. Murad(çarpışma)>Freq(vuruş)>Freq(vuruş)
+[1.1.2027 14:15:55] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-265 y=-288 vy=1.85 skor=3-3 sonDokunuşlar=IV. Murad(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:17:32] MAÇ BİTTİ skor=5-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:17:32] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=162 y=-286 vy=1.89 skor=0-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:17:57] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-63 y=104 vy=-4.61 skor=0-2 sonDokunuşlar=IV. Murad(vuruş)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:19:20] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-655 y=276 vy=-7.52 skor=0-4 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:19:29] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-402 y=-34 vy=5.47 skor=3-4 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:19:35] MAÇ BİTTİ skor=3-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:19:51] SAYI takım=1 oyuncu=Freq#3150 stat=two_pt_made x=499 y=98 vy=6.65 skor=2-0 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:20:31] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_own_basket x=-521 y=208 vy=-9.02 skor=2-2 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(vuruş)>Freq(çarpışma)
+[1.1.2027 14:20:53] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_own_basket x=-331 y=-209 vy=-19.17 skor=2-4 sonDokunuşlar=IV. Murad(vuruş)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:21:21] SAYI takım=1 oyuncu=Freq#3150 stat=three_pt_made x=-296 y=-151 vy=-3.83 skor=5-4 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:21:38] MAÇ BİTTİ skor=5-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:21:51] SAYI takım=2 oyuncu=Freq#3150 stat=three_pt_made x=196 y=-106 vy=7.47 skor=0-3 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:22:03] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-568 y=-251 vy=5.08 skor=0-5 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(çarpışma)
+[1.1.2027 14:22:59] SAYI takım=1 oyuncu=Freq#3150 stat=two_pt_own_basket x=169 y=-168 vy=9.09 skor=2-5 sonDokunuşlar=IV. Murad(vuruş)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:23:41] MAÇ BİTTİ skor=2-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:24:37] SAYI takım=2 oyuncu=IV. Murad#3147 stat=two_pt_made x=-553 y=-164 vy=4.37 skor=0-2 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(çarpışma)
+[1.1.2027 14:25:14] SAYI takım=1 oyuncu=Freq#3150 stat=two_pt_made x=619 y=15 vy=-10.33 skor=2-2 sonDokunuşlar=IV. Murad(vuruş)>Freq(vuruş)>Freq(vuruş)
+[1.1.2027 14:26:31] MAÇ BİTTİ skor=4-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:26:31] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_own_basket x=383 y=-13 vy=-10.22 skor=0-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:27:00] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=422 y=-206 vy=4.09 skor=2-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:27:48] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=372 y=-286 vy=8.69 skor=4-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:28:01] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-95 y=-498 vy=4.87 skor=7-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:28:35] MAÇ BİTTİ skor=7-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:29:32] SAYI takım=2 oyuncu=Freq#3150 stat=three_pt_made x=293 y=46 vy=5.61 skor=0-3 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:29:49] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-358 y=243 vy=-4.15 skor=0-5 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:30:33] SAYI takım=2 oyuncu=IV. Murad#3147 stat=two_pt_own_basket x=-444 y=4 vy=2.25 skor=0-7 sonDokunuşlar=IV. Murad(vuruş)>IV. Murad(vuruş)>IV. Murad(çarpışma)
+[1.1.2027 14:30:38] MAÇ BİTTİ skor=0-7 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:30:53] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=476 y=-261 vy=1.63 skor=2-0 sonDokunuşlar=IV. Murad(vuruş)>IV. Murad(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:32:06] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-444 y=-200 vy=7.59 skor=5-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:32:41] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:35:02] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:35:02] SAYI takım=2 oyuncu=IV. Murad#3147 stat=two_pt_made x=-111 y=-340 vy=4.29 skor=0-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:35:11] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=106 y=-321 vy=3.66 skor=2-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:36:15] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-515 y=-186 vy=4.38 skor=2-2 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(çarpışma)
+[1.1.2027 14:38:58] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:38:58] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-411 y=-38 vy=9.70 skor=0-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(vuruş)>Freq(vuruş)
+[1.1.2027 14:39:37] SAYI takım=1 oyuncu=Freq#3150 stat=three_pt_made x=-522 y=-29 vy=4.92 skor=3-0 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:40:08] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_own_basket x=-266 y=-217 vy=9.74 skor=3-2 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:41:01] MAÇ BİTTİ skor=3-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:41:55] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=307 y=-114 vy=1.88 skor=2-0 sonDokunuşlar=Freq(çarpışma)>Freq(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:42:08] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_own_basket x=350 y=-35 vy=4.61 skor=2-3 sonDokunuşlar=Freq(çarpışma)>Freq(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:43:04] MAÇ BİTTİ skor=2-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:44:08] SAYI takım=1 oyuncu=Freq#3150 stat=three_pt_made x=-78 y=-60 vy=6.74 skor=3-0 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:44:52] SAYI takım=1 oyuncu=Freq#3150 stat=two_pt_made x=84 y=170 vy=6.28 skor=5-0 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:45:07] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:45:58] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_own_basket x=-558 y=157 vy=-9.64 skor=0-2 sonDokunuşlar=IV. Murad(vuruş)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:46:07] SAYI takım=1 oyuncu=Freq#3150 stat=three_pt_made x=-376 y=-60 vy=4.69 skor=3-2 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:47:10] MAÇ BİTTİ skor=3-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:47:23] SAYI takım=1 oyuncu=Freq#3150 stat=three_pt_made x=-139 y=-355 vy=9.72 skor=3-0 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:47:33] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_made x=401 y=-7 vy=-0.98 skor=3-3 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:48:53] SAYI takım=2 oyuncu=IV. Murad#3147 stat=two_pt_made x=-143 y=-406 vy=5.65 skor=3-5 sonDokunuşlar=Freq(vuruş)>IV. Murad(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:49:14] MAÇ BİTTİ skor=3-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150,3151]
+[1.1.2027 14:49:24] SAYI takım=1 oyuncu=Havai Fisek#3151 stat=two_pt_made x=508 y=19 vy=-11.69 skor=2-0 sonDokunuşlar=Havai Fisek(çarpışma)>Havai Fisek(çarpışma)>Havai Fisek(vuruş)
+[1.1.2027 14:50:08] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=514 y=-209 vy=4.72 skor=4-0 sonDokunuşlar=IV. Murad(vuruş)>IV. Murad(vuruş)>IV. Murad(çarpışma)
+[1.1.2027 14:50:47] SAYI takım=2 oyuncu=IV. Murad#3147 stat=three_pt_own_basket x=370 y=-100 vy=9.39 skor=4-3 sonDokunuşlar=Freq(çarpışma)>Freq(vuruş)>IV. Murad(vuruş)
+[1.1.2027 14:51:17] MAÇ BİTTİ skor=4-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:51:36] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-650 y=120 vy=-13.77 skor=0-2 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:52:09] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-504 y=-364 vy=6.79 skor=0-4 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(çarpışma)
+[1.1.2027 14:52:26] SAYI takım=2 oyuncu=Freq#3150 stat=two_pt_made x=-319 y=-370 vy=5.83 skor=0-6 sonDokunuşlar=Freq(çarpışma)>Freq(çarpışma)>Freq(vuruş)
+[1.1.2027 14:53:20] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3150,3147]
+[1.1.2027 14:55:18] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-319 y=-442 vy=5.33 skor=3-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:55:23] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3150]
+[1.1.2027 14:56:06] SAYI takım=1 oyuncu=IV. Murad#3147 stat=three_pt_made x=-343 y=-105 vy=6.24 skor=3-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:56:29] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=120 y=274 vy=4.69 skor=5-0 sonDokunuşlar=Sinek(vuruş)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:57:26] MAÇ BİTTİ skor=5-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3152]
+[1.1.2027 14:58:31] SAYI takım=1 oyuncu=IV. Murad#3147 stat=two_pt_made x=27 y=-288 vy=1.82 skor=2-0 sonDokunuşlar=IV. Murad(çarpışma)>IV. Murad(çarpışma)>IV. Murad(vuruş)
+[1.1.2027 14:59:29] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3147,3152,3153]
+[1.1.2027 15:01:35] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3152,3153,3147]
+[1.1.2027 15:01:35] SAYI takım=2 oyuncu=Sinek#3152 stat=three_pt_made x=581 y=180 vy=7.83 skor=0-0 sonDokunuşlar=xcmmöz(çarpışma)>xcmmöz(vuruş)>Sinek(vuruş)
+[1.1.2027 15:02:05] SAYI takım=1 oyuncu=xcmmöz#3153 stat=three_pt_own_basket x=-559 y=-445 vy=9.25 skor=3-0 sonDokunuşlar=Sinek(çarpışma)>xcmmöz(çarpışma)>xcmmöz(vuruş)
+[1.1.2027 15:03:04] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3152]
+[1.1.2027 15:03:45] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 15:10:00] SAYI takım=1 oyuncu=012704#3155 stat=two_pt_made x=56 y=51 vy=6.66 skor=2-0 sonDokunuşlar=012704(çarpışma)>012704(çarpışma)>012704(vuruş)
+[1.1.2027 15:10:13] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3155]
+[1.1.2027 15:10:26] SAYI takım=1 oyuncu=012704#3155 stat=two_pt_own_basket x=641 y=37 vy=-14.16 skor=2-0 sonDokunuşlar=012704(vuruş)>012704(çarpışma)>012704(vuruş)
+[1.1.2027 15:10:35] SAYI takım=2 oyuncu=012704#3155 stat=three_pt_made x=389 y=1 vy=6.41 skor=2-3 sonDokunuşlar=012704(çarpışma)>012704(çarpışma)>012704(vuruş)
+[1.1.2027 15:10:53] SAYI takım=2 oyuncu=012704#3155 stat=two_pt_made x=-557 y=147 vy=-9.74 skor=2-5 sonDokunuşlar=012704(çarpışma)>012704(çarpışma)>012704(vuruş)
+[1.1.2027 15:10:53] SCORE team=2 player=CR7#230 stat=three_pt_own_basket x=323 y=-230 vy=1.76 score=0-3 lastTouches=CR7(kick)>CR7(collision)>CR7(kick)
+[1.1.2027 15:11:29] SAYI takım=2 oyuncu=012704#3155 stat=three_pt_made x=115 y=48 vy=6.80 skor=2-8 sonDokunuşlar=012704(çarpışma)>012704(çarpışma)>012704(vuruş)
+[1.1.2027 15:11:34] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 15:12:16] MAÇ BİTTİ skor=2-8 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3155]
+[1.1.2027 15:13:21] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 15:17:32] SAYI takım=1 oyuncu=𝙎𝙥𝙮#3158 stat=two_pt_made x=67 y=285 vy=6.46 skor=2-0 sonDokunuşlar=𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 15:17:43] SAYI takım=1 oyuncu=𝙎𝙥𝙮#3158 stat=two_pt_made x=400 y=153 vy=-3.42 skor=4-0 sonDokunuşlar=𝙎𝙥𝙮(vuruş)
+[1.1.2027 15:17:55] SAYI takım=1 oyuncu=𝙎𝙥𝙮#3158 stat=two_pt_made x=490 y=-69 vy=-8.69 skor=6-0 sonDokunuşlar=𝙎𝙥𝙮(vuruş)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 15:17:56] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 15:22:31] SAYI takım=1 oyuncu=ecrin#3159 stat=three_pt_made x=-244 y=-172 vy=6.58 skor=3-0 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[1.1.2027 15:23:17] SAYI takım=2 oyuncu=ecrin#3159 stat=two_pt_own_basket x=-585 y=-361 vy=6.49 skor=3-2 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(çarpışma)
+[1.1.2027 15:23:26] SAYI takım=1 oyuncu=ecrin#3159 stat=three_pt_made x=-389 y=-32 vy=6.84 skor=6-2 sonDokunuşlar=ecrin(çarpışma)>ecrin(çarpışma)>ecrin(vuruş)
+[1.1.2027 15:23:42] MAÇ BİTTİ skor=6-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 15:25:22] SAYI takım=1 oyuncu=Xero#3160 stat=two_pt_made x=612 y=-401 vy=2.06 skor=2-0 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(çarpışma)
+[1.1.2027 15:26:29] SAYI takım=1 oyuncu=Xero#3160 stat=two_pt_made x=653 y=143 vy=-3.61 skor=4-0 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 15:26:57] SAYI takım=1 oyuncu=Xero#3160 stat=two_pt_made x=402 y=154 vy=2.42 skor=6-0 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 15:27:00] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 15:34:05] SAYI takım=1 oyuncu=Xero#3161 stat=two_pt_made x=156 y=100 vy=7.03 skor=2-0 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 15:34:15] SAYI takım=1 oyuncu=Xero#3161 stat=two_pt_made x=531 y=-241 vy=4.88 skor=4-0 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)
+[1.1.2027 15:35:23] SAYI takım=1 oyuncu=Xero#3161 stat=two_pt_made x=541 y=-222 vy=5.00 skor=6-0 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(çarpışma)
+[1.1.2027 15:35:53] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3161]
+[1.1.2027 15:37:38] SAYI takım=1 oyuncu=Xero#3161 stat=two_pt_made x=154 y=236 vy=7.29 skor=2-0 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)>Xero(çarpışma)
+[1.1.2027 15:37:56] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 16:07:28] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 16:37:44] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-1 y=51 vy=7.15 score=0-2 lastTouches=persub(collision)>persub(kick)
+[1.1.2027 16:37:54] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-558 y=-138 vy=5.19 score=0-4 lastTouches=persub(kick)>persub(collision)
+[1.1.2027 16:38:07] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-612 y=166 vy=-12.70 score=0-6 lastTouches=persub(collision)>persub(collision)>persub(kick)
+[1.1.2027 16:39:19] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-224 y=220 vy=7.02 score=0-8 lastTouches=persub(collision)>persub(collision)>persub(kick)
+[1.1.2027 16:39:39] MATCH FINISHED score=0-8 training=true winner=[undefined] loser=[undefined] eligible=[231]
+[1.1.2027 16:40:16] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-364 y=204 vy=1.80 score=0-2 lastTouches=persub(kick)>persub(collision)>persub(kick)
+[1.1.2027 16:41:24] SCORE team=1 player=persub#231 stat=two_pt_made x=517 y=-63 vy=6.15 score=2-2 lastTouches=persub(kick)>persub(kick)>persub(kick)
+[1.1.2027 16:41:39] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-217 y=-135 vy=6.31 score=2-4 lastTouches=persub(kick)>persub(kick)>persub(kick)
+[1.1.2027 16:41:43] MATCH FINISHED score=2-4 training=true winner=[undefined] loser=[undefined] eligible=[231]
+[1.1.2027 16:48:41] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3164]
+[1.1.2027 16:48:41] SAYI takım=1 oyuncu=jıksaww10#3164 stat=two_pt_made x=130 y=280 vy=2.63 skor=0-0 sonDokunuşlar=jıksaww10(çarpışma)>jıksaww10(çarpışma)>jıksaww10(vuruş)
+[1.1.2027 16:49:06] SAYI takım=2 oyuncu=jıksaww10#3164 stat=two_pt_own_basket x=-377 y=186 vy=-3.09 skor=0-2 sonDokunuşlar=jıksaww10(vuruş)>jıksaww10(çarpışma)>jıksaww10(vuruş)
+[1.1.2027 16:50:30] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 16:50:45] SAYI takım=2 oyuncu=AeroLeX#3165 stat=three_pt_made x=54 y=-70 vy=6.92 skor=0-5 sonDokunuşlar=jıksaww10(çarpışma)>jıksaww10(vuruş)>AeroLeX(vuruş)
+[1.1.2027 16:50:45] MAÇ BİTTİ skor=0-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3165,3164]
+[1.1.2027 16:51:26] SAYI takım=2 oyuncu=jıksaww10#3164 stat=three_pt_made x=469 y=-100 vy=2.81 skor=0-3 sonDokunuşlar=pedofiliyim(vuruş)>jıksaww10(çarpışma)>jıksaww10(vuruş)
+[1.1.2027 16:51:37] SAYI takım=2 oyuncu=AeroLeX#3165 stat=two_pt_own_basket x=-598 y=240 vy=-10.25 skor=0-5 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 16:52:48] MAÇ BİTTİ skor=0-5 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3166,3164,3167,3165]
+[1.1.2027 16:52:48] ELO kullanıcı=7303 1000->1013 (+13)
+[1.1.2027 16:52:48] ELO kullanıcı=7301 1000->1022 (+22)
+[1.1.2027 16:52:48] ELO kullanıcı=6429 1000->982 (-18)
+[1.1.2027 16:52:48] ELO kullanıcı=1270 924->906 (-18)
+[1.1.2027 16:54:07] SAYI takım=2 oyuncu=asasa#3169 stat=two_pt_own_basket x=-622 y=29 vy=-7.64 skor=0-2 sonDokunuşlar=AeroLeX(vuruş)>asasa(çarpışma)>asasa(vuruş)
+[1.1.2027 16:54:51] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3165,3170,3169,3164]
+[1.1.2027 16:54:51] ELO kullanıcı=1270 906->925 (+19)
+[1.1.2027 16:54:51] ELO kullanıcı=4701 1162->1173 (+11)
+[1.1.2027 16:54:51] ELO kullanıcı=7304 1000->981 (-19)
+[1.1.2027 16:54:51] ELO kullanıcı=7301 1022->1003 (-19)
+[1.1.2027 16:58:00] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[231]
+[1.1.2027 16:58:00] SCORE team=2 player=chujek#233 stat=two_pt_made x=-512 y=156 vy=-6.30 score=0-0 lastTouches=chujek(collision)>chujek(collision)>chujek(kick)
+[1.1.2027 16:58:01] MAÇ BİTTİ skor=0-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3170,3169,3164,3165]
+[1.1.2027 16:58:01] SAYI takım=2 oyuncu=asasa#3169 stat=three_pt_made x=2 y=252 vy=-0.65 skor=0-0 sonDokunuşlar=Xero(vuruş)>asasa(çarpışma)>asasa(vuruş)
+[1.1.2027 16:58:01] ELO kullanıcı=4701 1173->1179 (+6)
+[1.1.2027 16:58:01] ELO kullanıcı=7304 981->998 (+17)
+[1.1.2027 16:58:01] ELO kullanıcı=7301 1003->989 (-14)
+[1.1.2027 16:58:01] ELO kullanıcı=1270 925->911 (-14)
+[1.1.2027 16:58:09] SCORE team=1 player=persub#231 stat=two_pt_made x=34 y=-114 vy=5.91 score=2-0 lastTouches=persub(kick)>persub(kick)
+[1.1.2027 16:58:51] SCORE team=2 player=persub#231 stat=two_pt_own_basket x=-21 y=169 vy=7.33 score=2-2 lastTouches=persub(collision)>persub(kick)>persub(collision)
+[1.1.2027 17:00:08] MATCH FINISHED score=2-4 training=true winner=[undefined] loser=[undefined] eligible=[233,231]
+[1.1.2027 17:00:08] SCORE team=2 player=chujek#233 stat=two_pt_made x=-274 y=146 vy=6.62 score=0-0 lastTouches=chujek(collision)>chujek(collision)>chujek(kick)
+[1.1.2027 17:01:15] SCORE team=1 player=persub#231 stat=two_pt_own_basket x=545 y=-248 vy=2.06 score=2-0 lastTouches=chujek(collision)>chujek(kick)>persub(collision)
+[1.1.2027 17:01:26] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3165,3169,3170,3164]
+[1.1.2027 17:01:26] SAYI takım=1 oyuncu=asasa#3169 stat=two_pt_made x=549 y=-261 vy=5.51 skor=0-0 sonDokunuşlar=Xero(vuruş)>AeroLeX(vuruş)>asasa(çarpışma)
+[1.1.2027 17:01:26] ELO kullanıcı=1270 911->923 (+12)
+[1.1.2027 17:01:26] ELO kullanıcı=7304 998->1032 (+34)
+[1.1.2027 17:01:26] ELO kullanıcı=4701 1179->1163 (-16)
+[1.1.2027 17:01:26] ELO kullanıcı=7301 989->962 (-27)
+[1.1.2027 17:01:58] SCORE team=1 player=chujek#233 stat=two_pt_made x=269 y=-302 vy=8.43 score=4-0 lastTouches=chujek(kick)>chujek(collision)>chujek(kick)
+[1.1.2027 17:02:11] MATCH FINISHED score=4-0 training=true winner=[undefined] loser=[undefined] eligible=[233,231]
+[1.1.2027 17:03:08] SAYI takım=1 oyuncu=Xero#3170 stat=three_pt_made x=-162 y=-316 vy=7.08 skor=3-0 sonDokunuşlar=jıksaww10(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 17:03:26] SCORE team=1 player=chujek#233 stat=two_pt_made x=246 y=-4 vy=-15.96 score=2-0 lastTouches=chujek(collision)>persub(kick)>chujek(kick)
+[1.1.2027 17:03:30] MAÇ BİTTİ skor=3-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3169,3170,3164,3165]
+[1.1.2027 17:03:30] ELO kullanıcı=7304 1032->1041 (+9)
+[1.1.2027 17:03:30] ELO kullanıcı=4701 1163->1172 (+9)
+[1.1.2027 17:03:30] ELO kullanıcı=7301 962->950 (-12)
+[1.1.2027 17:03:30] ELO kullanıcı=1270 923->916 (-7)
+[1.1.2027 17:04:06] SCORE team=1 player=chujek#233 stat=three_pt_made x=-185 y=145 vy=6.70 score=5-0 lastTouches=chujek(kick)>chujek(collision)>chujek(kick)
+[1.1.2027 17:04:11] SAYI takım=1 oyuncu=Xero#3170 stat=three_pt_made x=-455 y=-15 vy=6.46 skor=3-0 sonDokunuşlar=AeroLeX(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 17:04:14] MATCH FINISHED score=5-0 training=true winner=[undefined] loser=[undefined] eligible=[233,231]
+[1.1.2027 17:04:30] SCORE team=1 player=chujek#233 stat=two_pt_made x=43 y=81 vy=7.06 score=2-0 lastTouches=chujek(collision)>chujek(collision)>chujek(kick)
+[1.1.2027 17:05:08] SCORE team=2 player=persub#231 stat=three_pt_made x=556 y=-63 vy=3.94 score=2-3 lastTouches=chujek(kick)>persub(collision)>persub(kick)
+[1.1.2027 17:05:33] MAÇ BİTTİ skor=3-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3169,3170,3164,3165]
+[1.1.2027 17:05:33] ELO kullanıcı=7304 1041->1049 (+8)
+[1.1.2027 17:05:33] ELO kullanıcı=4701 1172->1180 (+8)
+[1.1.2027 17:05:33] ELO kullanıcı=7301 950->939 (-11)
+[1.1.2027 17:05:33] ELO kullanıcı=1270 916->910 (-6)
+[1.1.2027 17:06:17] MATCH FINISHED score=2-3 training=true winner=[undefined] loser=[undefined] eligible=[231,233]
+[1.1.2027 17:06:27] SAYI takım=2 oyuncu=asasa#3169 stat=two_pt_own_basket x=-638 y=30 vy=-12.70 skor=0-2 sonDokunuşlar=asasa(vuruş)>jıksaww10(çarpışma)>asasa(vuruş)
+[1.1.2027 17:06:40] SAYI takım=1 oyuncu=AeroLeX#3165 stat=two_pt_own_basket x=93 y=-278 vy=1.96 skor=2-2 sonDokunuşlar=asasa(vuruş)>Xero(vuruş)>AeroLeX(vuruş)
+[1.1.2027 17:06:51] SAYI takım=2 oyuncu=jıksaww10#3164 stat=two_pt_made x=-628 y=26 vy=-9.64 skor=2-4 sonDokunuşlar=AeroLeX(vuruş)>asasa(vuruş)>jıksaww10(vuruş)
+[1.1.2027 17:07:30] SCORE team=2 player=Mr#234 stat=three_pt_own_basket x=427 y=-20 vy=5.23 score=0-3 lastTouches=Mr(collision)>Mr(collision)>Mr(kick)
+[1.1.2027 17:07:36] MAÇ BİTTİ skor=2-4 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3164,3165,3169,3170]
+[1.1.2027 17:07:36] ELO kullanıcı=7301 939->976 (+37)
+[1.1.2027 17:07:36] ELO kullanıcı=1270 910->923 (+13)
+[1.1.2027 17:07:36] ELO kullanıcı=7304 1049->1019 (-30)
+[1.1.2027 17:07:36] ELO kullanıcı=4701 1180->1162 (-18)
+[1.1.2027 17:08:20] MATCH FINISHED score=0-3 training=true winner=[undefined] loser=[undefined] eligible=[231,233,234]
+[1.1.2027 17:08:33] SAYI takım=1 oyuncu=Xero#3170 stat=two_pt_made x=476 y=-196 vy=2.80 skor=2-0 sonDokunuşlar=jıksaww10(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 17:08:59] SCORE team=2 player=chujek#233 stat=two_pt_made x=-369 y=114 vy=6.32 score=0-2 lastTouches=chujek(collision)>chujek(collision)>chujek(kick)
+[1.1.2027 17:09:22] SCORE team=2 player=chujek#233 stat=three_pt_made x=225 y=-32 vy=7.76 score=0-5 lastTouches=chujek(kick)>chujek(collision)>chujek(kick)
+[1.1.2027 17:09:26] MATCH FINISHED score=0-5 training=true winner=[undefined] loser=[undefined] eligible=[233]
+[1.1.2027 17:09:39] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3170,3164,3165,3169]
+[1.1.2027 17:09:39] ELO kullanıcı=4701 1162->1173 (+11)
+[1.1.2027 17:09:39] ELO kullanıcı=7301 976->987 (+11)
+[1.1.2027 17:09:39] ELO kullanıcı=1270 923->914 (-9)
+[1.1.2027 17:09:39] ELO kullanıcı=7304 1019->1004 (-15)
+[1.1.2027 17:09:40] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 17:10:58] SAYI takım=2 oyuncu=AeroLeX#3165 stat=three_pt_made x=247 y=81 vy=5.52 skor=0-3 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 17:11:32] SAYI takım=2 oyuncu=jıksaww10#3164 stat=two_pt_own_basket x=-481 y=-160 vy=3.22 skor=0-5 sonDokunuşlar=AeroLeX(vuruş)>Xero(vuruş)>jıksaww10(çarpışma)
+[1.1.2027 17:11:42] MAÇ BİTTİ skor=0-5 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3165,3169,3170,3164]
+[1.1.2027 17:11:42] ELO kullanıcı=1270 914->934 (+20)
+[1.1.2027 17:11:42] ELO kullanıcı=7304 1004->1024 (+20)
+[1.1.2027 17:11:42] ELO kullanıcı=4701 1173->1157 (-16)
+[1.1.2027 17:11:42] ELO kullanıcı=7301 987->960 (-27)
+[1.1.2027 17:13:29] SAYI takım=1 oyuncu=AeroLeX#3165 stat=two_pt_made x=496 y=11 vy=6.68 skor=2-0 sonDokunuşlar=asd(çarpışma)>AeroLeX(vuruş)>AeroLeX(vuruş)
+[1.1.2027 17:13:45] MAÇ BİTTİ skor=2-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3170,3173,3165,3169,3164]
+[1.1.2027 17:13:45] ELO kullanıcı=4701 1157->1166 (+9)
+[1.1.2027 17:13:45] ELO kullanıcı=6034 911->920 (+9)
+[1.1.2027 17:13:45] ELO kullanıcı=1270 934->949 (+15)
+[1.1.2027 17:13:45] ELO kullanıcı=7304 1024->1004 (-20)
+[1.1.2027 17:13:45] ELO kullanıcı=7301 960->940 (-20)
+[1.1.2027 17:15:29] SAYI takım=2 oyuncu=sesxeegel#3173 stat=three_pt_made x=542 y=-439 vy=8.32 skor=0-3 sonDokunuşlar=asasa(çarpışma)>Xero(vuruş)>sesxeegel(vuruş)
+[1.1.2027 17:15:48] MAÇ BİTTİ skor=0-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3169,3165,3170,3173]
+[1.1.2027 17:15:48] ELO kullanıcı=7304 1004->1028 (+24)
+[1.1.2027 17:15:48] ELO kullanıcı=1270 949->963 (+14)
+[1.1.2027 17:15:48] ELO kullanıcı=4701 1166->1148 (-18)
+[1.1.2027 17:15:48] ELO kullanıcı=6034 920->909 (-11)
+[1.1.2027 17:15:59] SAYI takım=1 oyuncu=Xero#3170 stat=two_pt_made x=524 y=-245 vy=5.15 skor=2-0 sonDokunuşlar=sesxeegel(çarpışma)>sesxeegel(vuruş)>Xero(çarpışma)
+[1.1.2027 17:16:14] SAYI takım=1 oyuncu=Xero#3170 stat=two_pt_made x=468 y=163 vy=-4.38 skor=4-0 sonDokunuşlar=AeroLeX(vuruş)>sesxeegel(çarpışma)>Xero(vuruş)
+[1.1.2027 17:17:01] SAYI takım=2 oyuncu=sesxeegel#3175 stat=three_pt_made x=371 y=-204 vy=7.91 skor=4-3 sonDokunuşlar=AeroLeX(çarpışma)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 17:17:28] SAYI takım=1 oyuncu=sesxeegel#3175 stat=two_pt_own_basket x=584 y=-378 vy=7.69 skor=6-3 sonDokunuşlar=Xero(vuruş)>asasa(vuruş)>sesxeegel(çarpışma)
+[1.1.2027 17:17:51] MAÇ BİTTİ skor=6-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3170,3165,3169]
+[1.1.2027 17:17:51] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 17:18:42] SAYI takım=2 oyuncu=Xero#3170 stat=two_pt_made x=-615 y=86 vy=-12.12 skor=0-2 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 17:19:07] SAYI takım=1 oyuncu=AeroLeX#3165 stat=two_pt_made x=530 y=7 vy=-9.46 skor=2-2 sonDokunuşlar=Xero(vuruş)>Xero(vuruş)>AeroLeX(çarpışma)
+[1.1.2027 17:19:25] SAYI takım=2 oyuncu=Xero#3170 stat=three_pt_made x=622 y=104 vy=3.38 skor=2-5 sonDokunuşlar=AeroLeX(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 17:19:54] MAÇ BİTTİ skor=2-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3170,3165]
+[1.1.2027 17:20:25] SAYI takım=1 oyuncu=AeroLeX#3165 stat=two_pt_own_basket x=505 y=149 vy=-5.06 skor=2-0 sonDokunuşlar=AeroLeX(çarpışma)>AeroLeX(çarpışma)>AeroLeX(vuruş)
+[1.1.2027 17:20:46] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3165]
+[1.1.2027 17:26:39] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 17:26:39] SAYI takım=1 oyuncu=InvictaTR#3177 stat=two_pt_made x=560 y=-219 vy=5.32 skor=0-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(çarpışma)
+[1.1.2027 17:26:49] SAYI takım=2 oyuncu=InvictaTR#3177 stat=two_pt_made x=-595 y=177 vy=-4.94 skor=0-2 sonDokunuşlar=InvictaTR(vuruş)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 17:26:59] SAYI takım=2 oyuncu=InvictaTR#3177 stat=two_pt_made x=-299 y=260 vy=-0.87 skor=0-4 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 17:27:08] SAYI takım=2 oyuncu=InvictaTR#3177 stat=two_pt_made x=-557 y=-142 vy=4.12 skor=0-6 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>InvictaTR(çarpışma)
+[1.1.2027 17:27:46] SAYI takım=2 oyuncu=InvictaTR#3177 stat=two_pt_made x=-537 y=-127 vy=2.70 skor=0-8 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(çarpışma)
+[1.1.2027 17:28:06] SAYI takım=2 oyuncu=InvictaTR#3177 stat=two_pt_made x=-505 y=144 vy=4.00 skor=0-10 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>InvictaTR(vuruş)
+[1.1.2027 17:28:27] SAYI takım=2 oyuncu=InvictaTR#3177 stat=two_pt_made x=-618 y=163 vy=-9.29 skor=0-12 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 17:28:43] MAÇ BİTTİ skor=0-12 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3177]
+[1.1.2027 17:29:11] SAYI takım=1 oyuncu=InvictaTR#3177 stat=three_pt_made x=-511 y=-12 vy=3.65 skor=3-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 17:29:27] SAYI takım=1 oyuncu=InvictaTR#3177 stat=two_pt_made x=551 y=-234 vy=5.51 skor=5-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(çarpışma)
+[1.1.2027 17:30:33] SAYI takım=1 oyuncu=XHamster#3178 stat=two_pt_own_basket x=527 y=44 vy=-1.99 skor=7-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>XHamster(çarpışma)
+[1.1.2027 17:30:42] SAYI takım=2 oyuncu=XHamster#3178 stat=three_pt_made x=396 y=-57 vy=6.69 skor=7-3 sonDokunuşlar=XHamster(çarpışma)>XHamster(çarpışma)>XHamster(vuruş)
+[1.1.2027 17:30:46] MAÇ BİTTİ skor=7-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3177]
+[1.1.2027 17:32:09] SAYI takım=1 oyuncu=XHamster#3178 stat=three_pt_made x=-375 y=112 vy=6.22 skor=3-0 sonDokunuşlar=XHamster(çarpışma)>XHamster(çarpışma)>XHamster(vuruş)
+[1.1.2027 17:32:50] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3178,3177]
+[1.1.2027 17:33:23] SAYI takım=2 oyuncu=sesxeegel#3181 stat=three_pt_made x=22 y=157 vy=5.89 skor=0-3 sonDokunuşlar=sesxeegel(çarpışma)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 17:34:53] MAÇ BİTTİ skor=0-3 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3180,3181]
+[1.1.2027 17:34:53] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 17:35:01] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 17:42:59] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 17:42:59] SAYI takım=1 oyuncu=xXx#3182 stat=two_pt_made x=249 y=-3 vy=8.24 skor=0-0 sonDokunuşlar=xXx(vuruş)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 17:43:40] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-444 y=43 vy=8.17 skor=0-2 sonDokunuşlar=xXx(vuruş)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 17:45:03] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3182]
+[1.1.2027 17:45:12] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-4 y=84 vy=3.09 skor=0-2 sonDokunuşlar=xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 17:45:54] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-247 y=16 vy=1.90 skor=0-4 sonDokunuşlar=xXx(çarpışma)>xXx(vuruş)>xXx(vuruş)
+[1.1.2027 17:47:06] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3182]
+[1.1.2027 17:47:37] SAYI takım=2 oyuncu=xXx#3182 stat=three_pt_made x=326 y=-64 vy=-2.68 skor=0-3 sonDokunuşlar=xXx(vuruş)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 17:48:07] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-81 y=-4 vy=2.71 skor=0-5 sonDokunuşlar=xXx(vuruş)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 17:48:22] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-244 y=37 vy=7.21 skor=0-7 sonDokunuşlar=xXx(çarpışma)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 17:48:40] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-564 y=-184 vy=1.69 skor=0-9 sonDokunuşlar=xXx(çarpışma)>xXx(çarpışma)>xXx(çarpışma)
+[1.1.2027 17:48:50] SAYI takım=2 oyuncu=xXx#3182 stat=two_pt_made x=-557 y=-273 vy=5.44 skor=0-11 sonDokunuşlar=xXx(çarpışma)>xXx(çarpışma)>xXx(çarpışma)
+[1.1.2027 17:49:10] MAÇ BİTTİ skor=0-11 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3182]
+[1.1.2027 17:50:05] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 17:50:47] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 17:50:54] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 17:57:21] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 17:57:28] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 18:14:19] SCORE team=1 player=SanDiego#237 stat=two_pt_made x=335 y=164 vy=2.01 score=2-0 lastTouches=SanDiego(kick)>SanDiego(kick)>SanDiego(kick)
+[1.1.2027 18:15:14] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[237]
+[1.1.2027 18:15:19] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 18:52:53] SAYI takım=2 oyuncu=FORDES#3185 stat=two_pt_own_basket x=-300 y=-192 vy=6.21 skor=0-2 sonDokunuşlar=FORDES(vuruş)>FORDES(çarpışma)>FORDES(vuruş)
+[1.1.2027 18:53:56] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3186,3185]
+[1.1.2027 18:55:55] SAYI takım=2 oyuncu=Junior Chukwubuike Adamu#3190 stat=two_pt_own_basket x=-518 y=88 vy=-6.11 skor=0-2 sonDokunuşlar=Junior Chukwubuike Adamu(çarpışma)>Junior Chukwubuike Adamu(çarpışma)>Junior Chukwubuike Adamu(vuruş)
+[1.1.2027 18:55:59] MAÇ BİTTİ skor=0-2 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3186,3185,3190]
+[1.1.2027 18:55:59] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 18:56:11] SAYI takım=1 oyuncu=Tempo#3186 stat=three_pt_made x=-501 y=-430 vy=8.82 skor=3-0 sonDokunuşlar=Tempo(çarpışma)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 18:58:02] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3186,3191,3185]
+[1.1.2027 18:59:03] SAYI takım=1 oyuncu=Halil Süleyman#3192 stat=three_pt_made x=-116 y=134 vy=7.71 skor=3-0 sonDokunuşlar=Halil Süleyman(çarpışma)>Halil Süleyman(çarpışma)>Halil Süleyman(vuruş)
+[1.1.2027 18:59:26] SAYI takım=1 oyuncu=Halil Süleyman#3192 stat=three_pt_made x=-308 y=150 vy=5.43 skor=6-0 sonDokunuşlar=-Vargas-(vuruş)>Halil Süleyman(çarpışma)>Halil Süleyman(vuruş)
+[1.1.2027 19:00:03] SAYI takım=1 oyuncu=Tempo#3186 stat=two_pt_made x=91 y=-186 vy=1.80 skor=8-0 sonDokunuşlar=-Vargas-(vuruş)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:00:05] MAÇ BİTTİ skor=8-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3186,3192,3191]
+[1.1.2027 19:00:25] SAYI takım=1 oyuncu=-Vargas-#3191 stat=two_pt_made x=511 y=172 vy=-11.72 skor=2-0 sonDokunuşlar=Halil Süleyman(çarpışma)>Halil Süleyman(vuruş)>-Vargas-(vuruş)
+[1.1.2027 19:00:56] SAYI takım=1 oyuncu=Tempo#3186 stat=three_pt_made x=-481 y=-100 vy=4.63 skor=5-0 sonDokunuşlar=Halil Süleyman(vuruş)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:01:21] SAYI takım=1 oyuncu=Tempo#3186 stat=three_pt_made x=-463 y=-375 vy=7.28 skor=8-0 sonDokunuşlar=Tempo(çarpışma)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:01:39] SAYI takım=1 oyuncu=Tempo#3186 stat=three_pt_made x=-345 y=-473 vy=4.65 skor=11-0 sonDokunuşlar=Tempo(çarpışma)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:02:08] MAÇ BİTTİ skor=11-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3186,3191,3192]
+[1.1.2027 19:02:50] SAYI takım=1 oyuncu=Tempo#3186 stat=two_pt_made x=185 y=202 vy=5.45 skor=2-0 sonDokunuşlar=Tempo(çarpışma)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:04:11] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3186,3192,3191]
+[1.1.2027 19:05:08] SAYI takım=2 oyuncu=Tempo#3186 stat=three_pt_made x=160 y=-515 vy=5.35 skor=0-3 sonDokunuşlar=Tempo(çarpışma)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:05:25] SAYI takım=1 oyuncu=Halil Süleyman#3192 stat=two_pt_made x=316 y=246 vy=3.60 skor=2-3 sonDokunuşlar=Tempo(çarpışma)>Tempo(vuruş)>Halil Süleyman(çarpışma)
+[1.1.2027 19:05:45] SAYI takım=1 oyuncu=Tempo#3186 stat=two_pt_own_basket x=585 y=42 vy=-8.19 skor=4-3 sonDokunuşlar=Tempo(çarpışma)>Tempo(çarpışma)>Tempo(vuruş)
+[1.1.2027 19:06:14] MAÇ BİTTİ skor=4-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3192,3191,3186]
+[1.1.2027 19:06:45] SAYI takım=1 oyuncu=Halil Süleyman#3192 stat=three_pt_made x=-11 y=220 vy=6.24 skor=3-0 sonDokunuşlar=-Vargas-(çarpışma)>Halil Süleyman(çarpışma)>Halil Süleyman(vuruş)
+[1.1.2027 19:08:17] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3192,3191,3186]
+[1.1.2027 19:08:34] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 19:08:38] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 19:34:57] SAYI takım=1 oyuncu=FORDES#3194 stat=two_pt_made x=480 y=146 vy=6.65 skor=2-0 sonDokunuşlar=FORDES(vuruş)>FORDES(çarpışma)>FORDES(vuruş)
+[1.1.2027 19:35:36] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3194]
+[1.1.2027 19:36:03] SAYI takım=2 oyuncu=FORDES#3194 stat=three_pt_made x=582 y=-449 vy=-4.01 skor=0-3 sonDokunuşlar=xXx(vuruş)>FORDES(çarpışma)>FORDES(vuruş)
+[1.1.2027 19:36:20] SAYI takım=1 oyuncu=xXx#3195 stat=two_pt_made x=610 y=274 vy=-10.75 skor=2-3 sonDokunuşlar=xXx(çarpışma)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 19:37:15] SAYI takım=2 oyuncu=FORDES#3194 stat=three_pt_made x=471 y=68 vy=5.19 skor=2-6 sonDokunuşlar=FORDES(çarpışma)>FORDES(çarpışma)>FORDES(vuruş)
+[1.1.2027 19:37:34] SAYI takım=1 oyuncu=FORDES#3194 stat=two_pt_own_basket x=565 y=-233 vy=5.78 skor=4-6 sonDokunuşlar=xXx(vuruş)>xXx(çarpışma)>FORDES(çarpışma)
+[1.1.2027 19:37:39] MAÇ BİTTİ skor=4-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3194,3195]
+[1.1.2027 19:37:55] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 19:38:35] SAYI takım=1 oyuncu=xXx#3195 stat=two_pt_made x=607 y=94 vy=-13.32 skor=2-0 sonDokunuşlar=xXx(çarpışma)>xXx(çarpışma)>xXx(vuruş)
+[1.1.2027 19:38:39] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 19:49:55] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 19:54:19] SAYI takım=1 oyuncu=sesxeegel#3197 stat=two_pt_made x=623 y=136 vy=-4.09 skor=2-0 sonDokunuşlar=sesxeegel(vuruş)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 19:54:47] SAYI takım=1 oyuncu=sesxeegel#3197 stat=two_pt_made x=193 y=32 vy=6.85 skor=4-0 sonDokunuşlar=sesxeegel(çarpışma)>sesxeegel(vuruş)>sesxeegel(vuruş)
+[1.1.2027 19:55:51] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3197]
+[1.1.2027 19:55:55] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 20:06:12] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3198]
+[1.1.2027 20:06:12] SAYI takım=1 oyuncu=Ahemar#3199 stat=two_pt_own_basket x=438 y=113 vy=4.17 skor=0-0 sonDokunuşlar=Ahemar(vuruş)>Ahemar(çarpışma)>Ahemar(vuruş)
+[1.1.2027 20:06:53] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 20:07:19] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 20:09:42] SAYI takım=2 oyuncu=FORDES#3202 stat=three_pt_own_basket x=85 y=-290 vy=6.88 skor=0-3 sonDokunuşlar=FORDES(çarpışma)>FORDES(vuruş)>FORDES(vuruş)
+[1.1.2027 20:09:51] SAYI takım=2 oyuncu=FORDES#3202 stat=two_pt_own_basket x=-400 y=73 vy=6.49 skor=0-5 sonDokunuşlar=FORDES(vuruş)
+[1.1.2027 20:10:17] MAÇ BİTTİ skor=0-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3202]
+[1.1.2027 20:12:05] SAYI takım=2 oyuncu=FORDES#3202 stat=two_pt_own_basket x=-337 y=173 vy=1.92 skor=0-2 sonDokunuşlar=FORDES(çarpışma)>FORDES(vuruş)>FORDES(vuruş)
+[1.1.2027 20:12:20] SAYI takım=2 oyuncu=FORDES#3202 stat=two_pt_own_basket x=-67 y=-105 vy=5.26 skor=0-4 sonDokunuşlar=FORDES(vuruş)>FORDES(vuruş)>FORDES(vuruş)
+[1.1.2027 20:12:21] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3202]
+[1.1.2027 20:12:41] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 20:37:38] SCORE team=1 player=Ivo#238 stat=two_pt_made x=340 y=-41 vy=7.82 score=2-0 lastTouches=Ivo(collision)>Ivo(kick)>Ivo(kick)
+[1.1.2027 20:38:56] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[238]
+[1.1.2027 20:42:08] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 20:44:28] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[238]
+[1.1.2027 20:44:28] SCORE team=2 player=Ivo#238 stat=two_pt_own_basket x=-140 y=43 vy=5.13 score=0-0 lastTouches=Ivo(kick)>Ivo(kick)>Ivo(collision)
+[1.1.2027 20:49:33] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 20:54:53] SAYI takım=1 oyuncu=arvat edici arnold#3204 stat=two_pt_made x=126 y=-157 vy=4.13 skor=2-0 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)>arvat edici arnold(vuruş)
+[1.1.2027 20:56:28] SAYI takım=2 oyuncu=arvat edici arnold#3204 stat=two_pt_own_basket x=-55 y=226 vy=6.81 skor=2-2 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)
+[1.1.2027 21:04:05] MAÇ BİTTİ skor=4-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3204]
+[1.1.2027 21:04:05] SAYI takım=1 oyuncu=arvat edici arnold#3204 stat=two_pt_made x=527 y=-320 vy=6.38 skor=0-0 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)>arvat edici arnold(çarpışma)
+[1.1.2027 21:06:03] SAYI takım=1 oyuncu=arvat edici arnold#3204 stat=two_pt_made x=563 y=-398 vy=7.25 skor=2-0 sonDokunuşlar=arvat edici arnold(çarpışma)>arvat edici arnold(vuruş)>arvat edici arnold(çarpışma)
+[1.1.2027 21:06:09] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3204]
+[1.1.2027 21:09:42] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3204]
+[1.1.2027 21:09:42] SAYI takım=2 oyuncu=sesxeegel#3205 stat=two_pt_made x=-331 y=27 vy=6.90 skor=0-0 sonDokunuşlar=sesxeegel(vuruş)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:09:56] SAYI takım=2 oyuncu=arvat edici arnold#3204 stat=three_pt_made x=401 y=31 vy=2.57 skor=0-3 sonDokunuşlar=sesxeegel(çarpışma)>sesxeegel(vuruş)>arvat edici arnold(vuruş)
+[1.1.2027 21:11:10] SAYI takım=1 oyuncu=Spider/b#3206 stat=two_pt_made x=648 y=83 vy=-14.33 skor=2-3 sonDokunuşlar=Spider/b(çarpışma)>Spider/b(çarpışma)>Spider/b(vuruş)
+[1.1.2027 21:11:45] MAÇ BİTTİ skor=2-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3204,3205,3206]
+[1.1.2027 21:12:00] SAYI takım=1 oyuncu=Spider/b#3206 stat=two_pt_made x=247 y=-57 vy=6.96 skor=2-0 sonDokunuşlar=Spider/b(çarpışma)>Spider/b(çarpışma)>Spider/b(vuruş)
+[1.1.2027 21:12:23] SAYI takım=2 oyuncu=sesxeegel#3205 stat=three_pt_made x=387 y=-395 vy=8.24 skor=2-3 sonDokunuşlar=Spider/b(vuruş)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:13:23] SAYI takım=2 oyuncu=InvictaTR#3207 stat=two_pt_made x=-560 y=-124 vy=2.10 skor=2-5 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(çarpışma)
+[1.1.2027 21:13:48] MAÇ BİTTİ skor=2-5 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3207,3205,3206]
+[1.1.2027 21:13:48] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 21:17:12] MAÇ BİTTİ skor=3-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3205,3207,3209,3208,3206]
+[1.1.2027 21:17:12] SAYI takım=1 oyuncu=sesxeegel#3205 stat=three_pt_made x=-510 y=-62 vy=5.86 skor=0-0 sonDokunuşlar=BBQman(çarpışma)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:17:12] ELO kullanıcı=6034 909->926 (+17)
+[1.1.2027 21:17:12] ELO kullanıcı=4097 1048->1058 (+10)
+[1.1.2027 21:17:12] ELO kullanıcı=7321 1000->1017 (+17)
+[1.1.2027 21:17:12] ELO kullanıcı=5172 1000->977 (-23)
+[1.1.2027 21:17:12] ELO kullanıcı=243 1066->1052 (-14)
+[1.1.2027 21:17:52] SAYI takım=2 oyuncu=sesxeegel#3205 stat=three_pt_made x=23 y=-454 vy=9.67 skor=0-3 sonDokunuşlar=sesxeegel(vuruş)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:18:34] SAYI takım=1 oyuncu=BBQman#3209 stat=two_pt_made x=206 y=-582 vy=4.75 skor=2-3 sonDokunuşlar=sesxeegel(vuruş)>BBQman(çarpışma)>BBQman(vuruş)
+[1.1.2027 21:19:03] SAYI takım=2 oyuncu=sesxeegel#3205 stat=three_pt_made x=174 y=-201 vy=4.16 skor=2-6 sonDokunuşlar=InvictaTR(vuruş)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:19:11] SAYI takım=1 oyuncu=sesxeegel#3205 stat=two_pt_own_basket x=458 y=-71 vy=-8.38 skor=4-6 sonDokunuşlar=BBQman(çarpışma)>BBQman(vuruş)>sesxeegel(vuruş)
+[1.1.2027 21:19:15] MAÇ BİTTİ skor=4-6 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3205,3207,3209]
+[1.1.2027 21:19:15] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 21:19:52] SAYI takım=1 oyuncu=BBQman#3209 stat=two_pt_made x=353 y=279 vy=6.43 skor=2-0 sonDokunuşlar=BBQman(çarpışma)>BBQman(çarpışma)>BBQman(vuruş)
+[1.1.2027 21:20:33] SAYI takım=1 oyuncu=BBQman#3209 stat=two_pt_made x=549 y=-251 vy=5.93 skor=4-0 sonDokunuşlar=sesxeegel(vuruş)>BBQman(çarpışma)>BBQman(çarpışma)
+[1.1.2027 21:21:12] SAYI takım=1 oyuncu=BBQman#3209 stat=two_pt_made x=569 y=-416 vy=6.74 skor=6-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>BBQman(çarpışma)
+[1.1.2027 21:21:18] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3207,3209,3205]
+[1.1.2027 21:22:27] SAYI takım=1 oyuncu=InvictaTR#3207 stat=two_pt_made x=518 y=-135 vy=-9.39 skor=2-0 sonDokunuşlar=sesxeegel(vuruş)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 21:22:58] SAYI takım=1 oyuncu=InvictaTR#3207 stat=two_pt_made x=557 y=-190 vy=2.01 skor=4-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(çarpışma)
+[1.1.2027 21:23:21] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3207,3205,3209]
+[1.1.2027 21:25:12] SAYI takım=1 oyuncu=sesxeegel#3205 stat=two_pt_own_basket x=544 y=-25 vy=-6.56 skor=2-0 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(vuruş)>sesxeegel(vuruş)
+[1.1.2027 21:25:24] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3207,3205]
+[1.1.2027 21:25:49] SAYI takım=1 oyuncu=sesxeegel#3205 stat=two_pt_made x=95 y=190 vy=4.32 skor=2-0 sonDokunuşlar=sesxeegel(çarpışma)>sesxeegel(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:25:57] SAYI takım=2 oyuncu=InvictaTR#3207 stat=three_pt_made x=396 y=14 vy=5.58 skor=2-3 sonDokunuşlar=InvictaTR(çarpışma)>InvictaTR(çarpışma)>InvictaTR(vuruş)
+[1.1.2027 21:26:14] SAYI takım=2 oyuncu=sesxeegel#3205 stat=two_pt_own_basket x=-554 y=67 vy=6.77 skor=2-5 sonDokunuşlar=InvictaTR(vuruş)>InvictaTR(çarpışma)>sesxeegel(vuruş)
+[1.1.2027 21:26:18] MAÇ BİTTİ skor=2-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3205]
+[1.1.2027 21:26:49] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 21:26:55] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 21:30:35] SCORE team=1 player=lope+#239 stat=two_pt_made x=554 y=176 vy=6.41 score=2-0 lastTouches=lope+(collision)>lope+(kick)>lope+(kick)
+[1.1.2027 21:31:08] SCORE team=1 player=lope+#239 stat=two_pt_made x=240 y=222 vy=4.27 score=4-0 lastTouches=lope+(kick)>lope+(collision)>lope+(kick)
+[1.1.2027 21:32:19] MATCH FINISHED score=4-0 training=true winner=[undefined] loser=[undefined] eligible=[239]
+[1.1.2027 21:32:59] SCORE team=2 player=lope+#239 stat=two_pt_own_basket x=-361 y=-135 vy=6.77 score=0-2 lastTouches=lope+(collision)>lope+(kick)>lope+(kick)
+[1.1.2027 21:34:22] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[239]
+[1.1.2027 21:35:23] SCORE team=2 player=lope+#239 stat=two_pt_own_basket x=-316 y=30 vy=7.32 score=0-2 lastTouches=lope+(kick)>lope+(collision)>lope+(kick)
+[1.1.2027 21:36:26] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[239]
+[1.1.2027 21:50:24] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[239]
+[1.1.2027 21:50:24] SCORE team=2 player=bryni#240 stat=two_pt_made x=-649 y=108 vy=-8.65 score=0-0 lastTouches=bryni(kick)>bryni(collision)>bryni(kick)
+[1.1.2027 21:51:45] SCORE team=2 player=bryni#240 stat=two_pt_made x=-549 y=-349 vy=4.49 score=0-2 lastTouches=bryni(collision)>bryni(kick)>bryni(collision)
+[1.1.2027 21:52:27] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[240,239]
+[1.1.2027 21:53:13] SCORE team=2 player=bryni#240 stat=two_pt_made x=-551 y=-271 vy=5.54 score=0-2 lastTouches=bryni(collision)>bryni(kick)>bryni(collision)
+[1.1.2027 21:53:26] SCORE team=2 player=bryni#240 stat=two_pt_made x=-382 y=-208 vy=9.19 score=0-4 lastTouches=bryni(collision)>bryni(collision)>bryni(kick)
+[1.1.2027 21:53:50] SCORE team=2 player=bryni#240 stat=two_pt_made x=-545 y=-285 vy=6.06 score=0-6 lastTouches=bryni(collision)>bryni(kick)>bryni(collision)
+[1.1.2027 21:54:30] MATCH FINISHED score=0-6 training=true winner=[undefined] loser=[undefined] eligible=[240,239]
+[1.1.2027 21:54:34] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 21:57:45] SAYI takım=1 oyuncu=LAXTERS#3211 stat=three_pt_made x=-271 y=39 vy=1.79 skor=3-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 21:57:56] SAYI takım=2 oyuncu=𝙎𝙥𝙮#3212 stat=three_pt_made x=387 y=79 vy=5.29 skor=3-3 sonDokunuşlar=𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 21:58:13] SAYI takım=1 oyuncu=LAXTERS#3211 stat=two_pt_made x=628 y=30 vy=-11.95 skor=5-3 sonDokunuşlar=𝙎𝙥𝙮(çarpışma)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[1.1.2027 21:58:33] SAYI takım=2 oyuncu=𝙎𝙥𝙮#3212 stat=two_pt_made x=-552 y=233 vy=-12.18 skor=5-5 sonDokunuşlar=𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 21:59:03] SAYI takım=2 oyuncu=𝙎𝙥𝙮#3212 stat=two_pt_made x=-252 y=68 vy=6.11 skor=5-7 sonDokunuşlar=LAXTERS(çarpışma)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 21:59:29] SAYI takım=1 oyuncu=LAXTERS#3211 stat=two_pt_made x=547 y=-258 vy=3.46 skor=7-7 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(çarpışma)
+[1.1.2027 22:00:06] MAÇ BİTTİ skor=7-10 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3212,3211]
+[1.1.2027 22:00:06] SAYI takım=2 oyuncu=𝙎𝙥𝙮#3212 stat=three_pt_made x=131 y=134 vy=4.91 skor=0-0 sonDokunuşlar=𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 22:00:15] SAYI takım=2 oyuncu=𝙎𝙥𝙮#3212 stat=three_pt_made x=17 y=8 vy=8.14 skor=0-3 sonDokunuşlar=𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(çarpışma)>𝙎𝙥𝙮(vuruş)
+[1.1.2027 22:01:01] SAYI takım=1 oyuncu=MertgUNOK#3215 stat=two_pt_made x=274 y=-346 vy=8.61 skor=2-3 sonDokunuşlar=𝙎𝙥𝙮(vuruş)>sesxeegel(vuruş)>MertgUNOK(vuruş)
+[1.1.2027 22:01:10] SAYI takım=1 oyuncu=LAXTERS#3211 stat=two_pt_made x=508 y=-183 vy=5.28 skor=4-3 sonDokunuşlar=zırda(vuruş)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[1.1.2027 22:01:42] SAYI takım=2 oyuncu=sesxeegel#3213 stat=two_pt_own_basket x=-364 y=20 vy=5.86 skor=4-5 sonDokunuşlar=MertgUNOK(vuruş)>zırda(vuruş)>sesxeegel(çarpışma)
+[1.1.2027 22:02:09] MAÇ BİTTİ skor=4-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3214,3215,3211,3213]
+[1.1.2027 22:02:29] SAYI takım=1 oyuncu=zırda#3214 stat=two_pt_own_basket x=460 y=-124 vy=4.60 skor=2-0 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(vuruş)>zırda(vuruş)
+[1.1.2027 22:02:52] SAYI takım=2 oyuncu=zırda#3214 stat=two_pt_made x=-545 y=-195 vy=1.91 skor=2-2 sonDokunuşlar=zırda(vuruş)>zırda(vuruş)>zırda(çarpışma)
+[1.1.2027 22:04:13] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3214,3215]
+[1.1.2027 22:04:13] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_own_basket x=-226 y=97 vy=7.09 skor=0-0 sonDokunuşlar=zırda(vuruş)>MertgUNOK(çarpışma)>MertgUNOK(vuruş)
+[1.1.2027 22:04:27] SAYI takım=1 oyuncu=zırda#3214 stat=three_pt_made x=-510 y=-271 vy=6.80 skor=3-0 sonDokunuşlar=zırda(çarpışma)>zırda(çarpışma)>zırda(vuruş)
+[1.1.2027 22:05:00] MATCH FINISHED score=0-2 training=true winner=[undefined] loser=[undefined] eligible=[239]
+[1.1.2027 22:05:00] SCORE team=2 player=Sinistra#241 stat=two_pt_made x=-583 y=161 vy=-9.26 score=0-0 lastTouches=Sinistra(collision)>Sinistra(collision)>Sinistra(kick)
+[1.1.2027 22:05:34] SAYI takım=1 oyuncu=zırda#3214 stat=three_pt_made x=-402 y=-21 vy=3.19 skor=6-0 sonDokunuşlar=zırda(çarpışma)>zırda(çarpışma)>zırda(vuruş)
+[1.1.2027 22:06:16] MAÇ BİTTİ skor=6-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3214,3215]
+[1.1.2027 22:07:00] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_made x=-563 y=-261 vy=5.84 skor=0-2 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(vuruş)>MertgUNOK(çarpışma)
+[1.1.2027 22:07:10] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_made x=-622 y=147 vy=-10.91 skor=0-4 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(çarpışma)>MertgUNOK(vuruş)
+[1.1.2027 22:07:36] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_made x=-302 y=46 vy=6.11 skor=0-6 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(vuruş)>MertgUNOK(vuruş)
+[1.1.2027 22:07:53] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=three_pt_made x=125 y=147 vy=5.12 skor=0-9 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(çarpışma)>MertgUNOK(vuruş)
+[1.1.2027 22:08:10] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[241]
+[1.1.2027 22:08:10] SCORE team=1 player=Sinistra#241 stat=two_pt_made x=529 y=184 vy=7.44 score=0-0 lastTouches=Sinistra(kick)>Sinistra(collision)>Sinistra(kick)
+[1.1.2027 22:08:19] MAÇ BİTTİ skor=0-9 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3215]
+[1.1.2027 22:09:46] SAYI takım=1 oyuncu=MertgUNOK#3215 stat=three_pt_made x=-79 y=90 vy=6.30 skor=3-0 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(çarpışma)>MertgUNOK(vuruş)
+[1.1.2027 22:10:03] SAYI takım=2 oyuncu=XHamster#3216 stat=three_pt_made x=219 y=-439 vy=8.39 skor=3-3 sonDokunuşlar=MertgUNOK(vuruş)>XHamster(vuruş)>XHamster(vuruş)
+[1.1.2027 22:10:25] MAÇ BİTTİ skor=3-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3216,3215]
+[1.1.2027 22:10:25] SAYI takım=2 oyuncu=XHamster#3216 stat=three_pt_made x=337 y=-167 vy=1.81 skor=0-0 sonDokunuşlar=XHamster(vuruş)>XHamster(çarpışma)>XHamster(vuruş)
+[1.1.2027 22:10:31] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 22:10:36] MATCH FINISHED score=2-0 training=true winner=[undefined] loser=[undefined] eligible=[241,242]
+[1.1.2027 22:10:36] SCORE team=1 player=v#242 stat=two_pt_own_basket x=610 y=123 vy=-12.42 score=0-0 lastTouches=Sinistra(kick)>v(collision)>v(kick)
+[1.1.2027 22:10:57] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_made x=-568 y=-239 vy=5.75 skor=0-2 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(vuruş)>MertgUNOK(çarpışma)
+[1.1.2027 22:11:28] SCORE team=2 player=Galdino#243 stat=two_pt_own_basket x=-638 y=71 vy=-7.72 score=0-2 lastTouches=Galdino(kick)>v(kick)>Galdino(kick)
+[1.1.2027 22:11:48] SCORE team=1 player=Galdino#243 stat=three_pt_made x=-253 y=27 vy=7.02 score=3-2 lastTouches=Galdino(collision)>Galdino(collision)>Galdino(kick)
+[1.1.2027 22:12:34] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3215]
+[1.1.2027 22:12:39] MATCH FINISHED score=3-2 training=true winner=[undefined] loser=[undefined] eligible=[243,242]
+[1.1.2027 22:12:43] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 22:12:48] MATCH FINISHED score=0-0 training=true winner=[undefined] loser=[undefined] eligible=[]
+[1.1.2027 22:12:49] SAYI takım=1 oyuncu=MertgUNOK#3215 stat=two_pt_own_basket x=417 y=154 vy=-8.25 skor=2-0 sonDokunuşlar=MertgUNOK(çarpışma)>MertgUNOK(çarpışma)>MertgUNOK(vuruş)
+[1.1.2027 22:13:22] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_made x=-518 y=4 vy=-4.28 skor=2-2 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>MertgUNOK(vuruş)
+[1.1.2027 22:14:20] SAYI takım=2 oyuncu=MertgUNOK#3215 stat=two_pt_made x=-547 y=-308 vy=2.89 skor=2-4 sonDokunuşlar=LAXTERS(çarpışma)>MertgUNOK(vuruş)>MertgUNOK(çarpışma)
+[1.1.2027 22:14:38] MAÇ BİTTİ skor=2-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3215,3217]
+[1.1.2027 22:15:08] SAYI takım=2 oyuncu=LAXTERS#3217 stat=three_pt_made x=425 y=-35 vy=1.67 skor=0-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:16:23] SAYI takım=2 oyuncu=LAXTERS#3217 stat=two_pt_made x=-371 y=-73 vy=7.25 skor=0-5 sonDokunuşlar=MertgUNOK(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:16:41] MAÇ BİTTİ skor=0-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217,3215]
+[1.1.2027 22:16:49] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 22:19:05] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:19:05] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=464 y=253 vy=-6.24 skor=0-0 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:19:37] SAYI takım=2 oyuncu=LAXTERS#3217 stat=three_pt_made x=345 y=130 vy=5.53 skor=0-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:19:50] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_own_basket x=446 y=175 vy=-8.31 skor=2-3 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:20:55] SAYI takım=1 oyuncu=LAXTERS#3217 stat=three_pt_own_basket x=-77 y=211 vy=2.93 skor=5-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:21:04] SAYI takım=2 oyuncu=LAXTERS#3217 stat=three_pt_made x=393 y=-24 vy=5.74 skor=5-6 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:21:08] MAÇ BİTTİ skor=5-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:21:37] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=14 y=273 vy=3.00 skor=2-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:21:46] SAYI takım=2 oyuncu=LAXTERS#3217 stat=three_pt_own_basket x=393 y=23 vy=5.98 skor=2-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:22:54] SAYI takım=2 oyuncu=LAXTERS#3217 stat=two_pt_own_basket x=-396 y=117 vy=2.90 skor=2-5 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[1.1.2027 22:23:12] MAÇ BİTTİ skor=2-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:23:22] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=396 y=81 vy=-8.50 skor=2-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[1.1.2027 22:24:39] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=634 y=132 vy=-10.78 skor=4-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:25:15] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:27:38] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:27:38] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=12 y=248 vy=4.50 skor=0-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:28:28] SAYI takım=1 oyuncu=LAXTERS#3217 stat=three_pt_made x=-514 y=-74 vy=3.52 skor=3-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:29:42] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:33:13] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3217]
+[1.1.2027 22:33:13] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=617 y=59 vy=-12.73 skor=0-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:33:59] SAYI takım=2 oyuncu=LAXTERS#3217 stat=two_pt_own_basket x=-197 y=-22 vy=-15.74 skor=0-2 sonDokunuşlar=TurboMax(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 22:34:32] SAYI takım=1 oyuncu=LAXTERS#3217 stat=two_pt_made x=345 y=224 vy=2.76 skor=2-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[1.1.2027 22:35:44] MAÇ BİTTİ skor=2-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 22:37:07] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 22:54:02] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 22:54:02] SAYI takım=2 oyuncu=hurtado#3220 stat=two_pt_made x=-366 y=55 vy=1.78 skor=0-0 sonDokunuşlar=hurtado(çarpışma)>meyhaba(çarpışma)>hurtado(vuruş)
+[1.1.2027 22:55:39] SAYI takım=2 oyuncu=hurtado#3220 stat=two_pt_made x=-529 y=-205 vy=3.94 skor=0-2 sonDokunuşlar=meyhaba(çarpışma)>meyhaba(vuruş)>hurtado(çarpışma)
+[1.1.2027 22:56:05] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3220,3221]
+[1.1.2027 22:58:09] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3220,3221]
+[1.1.2027 22:58:09] SAYI takım=1 oyuncu=hurtado#3220 stat=three_pt_made x=-346 y=39 vy=5.66 skor=0-0 sonDokunuşlar=hurtado(vuruş)>hurtado(çarpışma)>hurtado(vuruş)
+[1.1.2027 23:00:23] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3220,3221]
+[1.1.2027 23:00:23] SAYI takım=1 oyuncu=meyhaba#3221 stat=two_pt_own_basket x=629 y=90 vy=-12.28 skor=0-0 sonDokunuşlar=hurtado(vuruş)>meyhaba(çarpışma)>meyhaba(vuruş)
+[1.1.2027 23:02:19] SAYI takım=2 oyuncu=hurtado#3220 stat=three_pt_own_basket x=279 y=-500 vy=9.62 skor=0-3 sonDokunuşlar=meyhaba(vuruş)>hurtado(çarpışma)>hurtado(vuruş)
+[1.1.2027 23:02:26] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3221,3220]
+[1.1.2027 23:03:46] SAYI takım=2 oyuncu=hurtado#3220 stat=two_pt_made x=-614 y=25 vy=-0.37 skor=0-2 sonDokunuşlar=hurtado(çarpışma)>hurtado(çarpışma)>hurtado(vuruş)
+[1.1.2027 23:04:30] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3220,3221]
+[1.1.2027 23:05:27] SAYI takım=1 oyuncu=hurtado#3220 stat=three_pt_made x=-338 y=-17 vy=5.93 skor=3-0 sonDokunuşlar=hurtado(çarpışma)>hurtado(çarpışma)>hurtado(vuruş)
+[1.1.2027 23:06:33] MAÇ BİTTİ skor=3-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3221,3220,3223]
+[1.1.2027 23:06:58] SAYI takım=1 oyuncu=hurtado#3220 stat=three_pt_made x=-424 y=-247 vy=7.18 skor=3-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>hurtado(vuruş)
+[1.1.2027 23:07:12] SAYI takım=2 oyuncu=hurtado#3220 stat=two_pt_own_basket x=-295 y=-173 vy=5.00 skor=3-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>hurtado(çarpışma)
+[1.1.2027 23:08:36] MAÇ BİTTİ skor=3-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3220,3225,3221]
+[1.1.2027 23:08:53] SAYI takım=2 oyuncu=hurtado#3220 stat=two_pt_own_basket x=-549 y=203 vy=-9.25 skor=0-2 sonDokunuşlar=LAXTERS(çarpışma)>hurtado(çarpışma)>hurtado(vuruş)
+[1.1.2027 23:10:39] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3221,3220]
+[1.1.2027 23:10:58] SAYI takım=1 oyuncu=hurtado#3220 stat=two_pt_own_basket x=540 y=-106 vy=-6.37 skor=2-0 sonDokunuşlar=hurtado(çarpışma)>hurtado(vuruş)>hurtado(vuruş)
+[1.1.2027 23:12:41] SAYI takım=1 oyuncu=LAXTERS#3227 stat=two_pt_made x=456 y=145 vy=3.53 skor=4-0 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(vuruş)>LAXTERS(vuruş)
+[1.1.2027 23:12:42] MAÇ BİTTİ skor=4-0 antrenman=false kazanan=[undefined] kaybeden=[undefined] sayılan=[3227,3221,3220]
+[1.1.2027 23:12:42] ELO yazılmadı: takımlarda yeterli sayılan oyuncu yok
+[1.1.2027 23:12:53] SAYI takım=1 oyuncu=hurtado#3220 stat=two_pt_own_basket x=488 y=121 vy=2.81 skor=2-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>hurtado(çarpışma)
+[1.1.2027 23:14:45] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3221,3227]
+[1.1.2027 23:15:12] SAYI takım=2 oyuncu=LAXTERS#3227 stat=three_pt_made x=429 y=99 vy=6.18 skor=0-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:16:46] SAYI takım=2 oyuncu=LAXTERS#3227 stat=three_pt_made x=250 y=-427 vy=4.60 skor=0-6 sonDokunuşlar=LAXTERS(çarpışma)>meyhaba(vuruş)>LAXTERS(vuruş)
+[1.1.2027 23:16:48] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3227,3221]
+[1.1.2027 23:19:14] MAÇ BİTTİ skor=0-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3227,3221]
+[1.1.2027 23:19:14] SAYI takım=2 oyuncu=LAXTERS#3227 stat=three_pt_made x=119 y=184 vy=4.06 skor=0-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:19:58] SAYI takım=1 oyuncu=LAXTERS#3227 stat=two_pt_made x=613 y=54 vy=-13.32 skor=2-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:20:09] SAYI takım=1 oyuncu=LAXTERS#3227 stat=two_pt_made x=525 y=-338 vy=6.29 skor=4-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(vuruş)>LAXTERS(çarpışma)
+[1.1.2027 23:20:37] MAÇ BİTTİ skor=4-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3227]
+[1.1.2027 23:20:49] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 23:26:19] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3227]
+[1.1.2027 23:26:19] SAYI takım=1 oyuncu=LAXTERS#3227 stat=two_pt_own_basket x=633 y=40 vy=-12.64 skor=0-0 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:26:50] SAYI takım=2 oyuncu=LAXTERS#3227 stat=two_pt_made x=-545 y=-50 vy=-11.99 skor=0-2 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:27:39] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 23:28:48] SAYI takım=2 oyuncu=LAXTERS#3230 stat=three_pt_own_basket x=404 y=-173 vy=7.71 skor=0-3 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:30:26] SAYI takım=2 oyuncu=LAXTERS#3230 stat=three_pt_own_basket x=317 y=-44 vy=2.33 skor=0-6 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:30:34] MAÇ BİTTİ skor=0-6 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3230]
+[1.1.2027 23:31:10] SAYI takım=2 oyuncu=LAXTERS#3230 stat=two_pt_made x=-610 y=187 vy=-9.96 skor=0-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:31:44] SAYI takım=1 oyuncu=LAXTERS#3230 stat=two_pt_own_basket x=635 y=53 vy=-12.99 skor=2-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:32:16] MAÇ BİTTİ skor=2-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 23:34:00] SAYI takım=2 oyuncu=Xero#3232 stat=three_pt_made x=249 y=206 vy=2.16 skor=0-3 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 23:34:21] SAYI takım=1 oyuncu=LAXTERS#3231 stat=three_pt_made x=-518 y=26 vy=2.85 skor=3-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:35:52] MAÇ BİTTİ skor=3-5 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3232,3231]
+[1.1.2027 23:35:52] SAYI takım=2 oyuncu=Xero#3232 stat=two_pt_made x=-550 y=171 vy=-8.75 skor=0-0 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 23:36:18] SAYI takım=1 oyuncu=Xero#3232 stat=two_pt_made x=429 y=55 vy=3.22 skor=2-0 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 23:36:41] SAYI takım=1 oyuncu=Xero#3232 stat=two_pt_made x=529 y=-297 vy=5.54 skor=4-0 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)>Xero(çarpışma)
+[1.1.2027 23:37:12] SAYI takım=1 oyuncu=Xero#3232 stat=three_pt_made x=-229 y=57 vy=5.20 skor=7-0 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 23:37:55] MAÇ BİTTİ skor=7-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3232,3231]
+[1.1.2027 23:38:18] SAYI takım=1 oyuncu=Xero#3232 stat=two_pt_made x=570 y=167 vy=-6.59 skor=2-0 sonDokunuşlar=LAXTERS(vuruş)>LAXTERS(vuruş)>Xero(vuruş)
+[1.1.2027 23:39:58] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3232,3231]
+[1.1.2027 23:41:46] SAYI takım=2 oyuncu=LAXTERS#3231 stat=two_pt_own_basket x=-390 y=151 vy=6.45 skor=0-2 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:42:01] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3232,3231]
+[1.1.2027 23:42:29] SAYI takım=1 oyuncu=Xero#3232 stat=two_pt_made x=525 y=58 vy=-13.17 skor=2-0 sonDokunuşlar=Xero(vuruş)>Xero(vuruş)>Xero(vuruş)
+[1.1.2027 23:42:38] SAYI takım=2 oyuncu=LAXTERS#3231 stat=three_pt_made x=396 y=11 vy=1.98 skor=2-3 sonDokunuşlar=LAXTERS(çarpışma)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:43:17] SAYI takım=1 oyuncu=LAXTERS#3231 stat=two_pt_own_basket x=552 y=172 vy=-7.23 skor=4-3 sonDokunuşlar=Xero(çarpışma)>Xero(vuruş)>LAXTERS(vuruş)
+[1.1.2027 23:44:05] MAÇ BİTTİ skor=4-3 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3232,3231]
+[1.1.2027 23:44:15] SAYI takım=2 oyuncu=Xero#3232 stat=two_pt_made x=-530 y=-197 vy=4.39 skor=0-2 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(çarpışma)
+[1.1.2027 23:44:35] SAYI takım=2 oyuncu=Xero#3232 stat=two_pt_made x=-453 y=212 vy=6.35 skor=0-4 sonDokunuşlar=Xero(çarpışma)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 23:45:00] SAYI takım=1 oyuncu=LAXTERS#3231 stat=three_pt_made x=-287 y=-146 vy=6.70 skor=3-4 sonDokunuşlar=Xero(vuruş)>LAXTERS(çarpışma)>LAXTERS(vuruş)
+[1.1.2027 23:46:08] MAÇ BİTTİ skor=3-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3232,3231]
+[1.1.2027 23:46:39] SAYI takım=2 oyuncu=Xero#3232 stat=two_pt_made x=-181 y=30 vy=5.90 skor=0-2 sonDokunuşlar=Xero(vuruş)>Xero(çarpışma)>Xero(vuruş)
+[1.1.2027 23:47:26] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3231]
+[1.1.2027 23:51:21] MAÇ BİTTİ skor=0-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[]
+[1.1.2027 23:52:04] SAYI takım=2 oyuncu=kanu#3233 stat=two_pt_own_basket x=-401 y=2 vy=-8.64 skor=0-2 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 23:53:20] SAYI takım=2 oyuncu=kanu#3233 stat=two_pt_own_basket x=-634 y=102 vy=-9.67 skor=0-4 sonDokunuşlar=kanu(vuruş)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 23:53:26] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3233]
+[1.1.2027 23:53:36] SAYI takım=2 oyuncu=kanu#3233 stat=two_pt_made x=-4 y=-50 vy=2.55 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 23:54:58] MAÇ BİTTİ skor=0-2 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3233]
+[1.1.2027 23:56:00] SAYI takım=1 oyuncu=kanu#3233 stat=two_pt_made x=524 y=-258 vy=3.48 skor=2-0 sonDokunuşlar=kanu(çarpışma)>kanu(vuruş)>kanu(çarpışma)
+[1.1.2027 23:57:01] MAÇ BİTTİ skor=2-0 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3233]
+[1.1.2027 23:58:13] SAYI takım=2 oyuncu=kanu#3233 stat=two_pt_own_basket x=-133 y=16 vy=8.59 skor=0-2 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(vuruş)
+[1.1.2027 23:58:22] SAYI takım=2 oyuncu=kanu#3233 stat=two_pt_own_basket x=-557 y=-285 vy=4.15 skor=0-4 sonDokunuşlar=kanu(çarpışma)>kanu(çarpışma)>kanu(çarpışma)
+[1.1.2027 23:59:05] MAÇ BİTTİ skor=0-4 antrenman=true kazanan=[undefined] kaybeden=[undefined] sayılan=[3233]
